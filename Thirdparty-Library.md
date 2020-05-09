@@ -1,5 +1,5 @@
 ## Third-party Library
-The dependencies of GTree include: Qt 5, Eigen 3, libsvm, hdf5 1.10, tree 3.7, libtiff 4, glog, VTK 8, inifile.
+The dependencies of GTree include: Qt 5, Eigen 3, libsvm, hdf5 1.10, tree.hh, libtiff 4, glog, inifile, VTK 8.
 ### Qt 5
 Qt 5 is the cross-platform GUI framework for GTree. Qt 5 is free and open-source for community users. 
 Official Qt 5 installer download site is [here](http://download.qt.io/). The postfix of windows installer is .exe and that of the linux installer is .run. The installer provides pre-built binary package directly.
@@ -17,4 +17,17 @@ libsvm is a famous support vector machine computing library. [Download site](htt
 ### HDF5
 HDF5 is a kind of scientific data format standard which makes possible the management of extremely large and complex data collections.[Download Site](https://support.hdfgroup.org/ftp/HDF5/releases/). User can download our pre-built binary package compiled on VS2017: https://pan.baidu.com/s/1hFHMdUsrR_KgeOyxrufo0g code: pviw 
 
-### tree 3.7
+### tree.hh
+The tree.hh library for C++ provides an STL-like container class for n-ary trees, templated over the data stored at the nodes.[Download Site](http://tree.phi-sci.com/). Owing to C++ template technique, tree.hh just includes header files and can be directly import to C++ project.
+
+### Libtiff 4
+Libtiff provides support for the Tag Image File Format (TIFF), a widely used format for storing image data. TIFF supports 3D stack image storage, thus is the main image format introduced in GTree. [SRC](http://download.osgeo.org/libtiff/). We do not recomment users to compile libtiff themselves. For Windows vs 2017, user can get libtiff prebuilt binary package using NuGet. For ubuntu user, user can get libtiff prebuilt binary package by inputing:
+`sudo apt-get update -y`
+
+`sudo apt-get install -y libtiff-dev`
+
+### Glog
+
+### Inifile
+
+### VTK 8
