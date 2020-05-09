@@ -5,4 +5,5 @@
 4. S. Li, H. Zhou, T. Quan, J. Li, Y. Li, A. Li, Q. Luo, H. Gong, S. Zeng, SparseTracer: the Reconstruction of Discontinuous Neuronal Morphology in Noisy Images, Neuroinformatics, 15 (2017) 133-149.
 5. H. Zhou, S. Li, X. Feng, J. Han, H. Kang, Y. Chen, Y. Li, J. Li, L. Su, A. Li, H. Gong, S. Zeng, T. Quan, Q. Luo, Advanced NeuroGPS-Tree: dense reconstruction of brain-wide neuronal population close to ground truth, bioRxiv, DOI 10.1101/223834(2017) 223834.
 6. H. Zhou, S. Li, T. Quan, S. Zeng, Fast Quantifying Discrepancies Between Brain-wide Neuron Reconstructions,  International Conference on Photonics & Imaging in Biology & Medicine, 2017.
-7. S. Li, T. Quan, H. Zhou, F. Yin, A. Li, L. Fu, Q. Luo, H. Gong, S. Zeng, Identifying Weak Signals in Inhomogeneous Neuronal Images for Large-Scale Tracing of Sparsely Distributed Neurites, Neuroinformatics, 2019.
+7. H. Zhou, R. Cai, T. Quan, S. Liu, S. Li, Q. Huang, A. Ertürk, S. Zeng, 3D high resolution generative deep-learning network for fluorescence microscopy imaging, Opt Lett, 45 (2020) 1695-1698.
+8. S. Li, T. Quan, H. Zhou, F. Yin, A. Li, L. Fu, Q. Luo, H. Gong, S. Zeng, Identifying Weak Signals in Inhomogeneous Neuronal Images for Large-Scale Tracing of Sparsely Distributed Neurites, Neuroinformatics, 2019.
