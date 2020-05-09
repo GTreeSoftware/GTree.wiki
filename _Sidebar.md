@@ -16,6 +16,6 @@
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki)
 * [Build On Linux](https://github.com/GTreeSoftware/GTree/wiki)
 ## Other
-* [License](https://github.com/GTreeSoftware/GTree/wiki)
-* [Publications](https://github.com/GTreeSoftware/GTree/wiki)
-* [FAQ](https://github.com/GTreeSoftware/GTree/wiki)
+* [License](https://github.com/GTreeSoftware/GTree/wiki/License)
+* [Publications](https://github.com/GTreeSoftware/GTree/wiki/Publications)
+* [FAQ](https://github.com/GTreeSoftware/GTree/wiki/FAQ)
