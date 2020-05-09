@@ -12,7 +12,7 @@ If user download newer Qt, please note that VTk library files bind to the Qt lin
 Eigen 3 is a famous C++ template library for linear algebra. Due to the C++ template technique, Eigen 3 just includes header files. There is no need to compile to generate link library files. User can download Eigen 3 [here](http://eigen.tuxfamily.org/index.php?title=Main_Page).
 
 ### libsvm
-libsvm is a famous support vector machine computing library. [Download site](https://www.csie.ntu.edu.tw/~cjlin/libsvm/). Offcial site provide windows pre-built binary package.
+libsvm is a famous support vector machine computing library. [Download site](https://www.csie.ntu.edu.tw/~cjlin/libsvm/). Offcial site provide windows pre-built binary package. User can put svm.cpp into the project directly without pre-compiling libsvm.lib, if under authorization. That also works well.
 
 ### HDF5
 HDF5 is a kind of scientific data format standard which makes possible the management of extremely large and complex data collections.[Download Site](https://support.hdfgroup.org/ftp/HDF5/releases/). User can download our pre-built binary package compiled on VS2017: https://pan.baidu.com/s/1hFHMdUsrR_KgeOyxrufo0g code: pviw 
@@ -24,10 +24,13 @@ The tree.hh library for C++ provides an STL-like container class for n-ary trees
 Libtiff provides support for the Tag Image File Format (TIFF), a widely used format for storing image data. TIFF supports 3D stack image storage, thus is the main image format introduced in GTree. [SRC](http://download.osgeo.org/libtiff/). We do not recomment users to compile libtiff themselves. For Windows vs 2017, user can get libtiff prebuilt binary package using NuGet. For ubuntu user, user can get libtiff prebuilt binary package by inputing:
 `sudo apt-get update -y`
 
-`sudo apt-get install -y libtiff-dev`
+`sudo apt-get install -y libtiff5-dev`
 
 ### Glog
+Glog is the C++ implementation of the Google logging module.[Download Site](https://github.com/google/glog). For ordinary user, logging module is useless. User can comment the code lines in GTree which start with prefix "google::" or "LOG(". If do so, Glog can be removed from the project.
 
 ### Inifile
+Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The author has authorized users to put source code directly into the project. There is no need to pre-compile Inifile library.
 
 ### VTK 8
+
