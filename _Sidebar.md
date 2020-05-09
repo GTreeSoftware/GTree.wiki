@@ -4,6 +4,7 @@
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
+* [Soma Detect](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
 * Neuron Trace
     * [Local Automatica](https://github.com/GTreeSoftware/GTree/wiki)
     * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki)
