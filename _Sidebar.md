@@ -5,16 +5,16 @@
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
 * Neuron Trace
-    * [Local Automatically](https://github.com/GTreeSoftware/GTree/wiki)
-    * [Brain-wide Semi-automatically](https://github.com/GTreeSoftware/GTree/wiki)
+    * [Local Automatica](https://github.com/GTreeSoftware/GTree/wiki)
+    * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki)
 * Building Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
-* [Other Functions](https://github.com/GTreeSoftware/GTree/wiki)
+* [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
 ## For Developers
-* [Building Environment](https://github.com/GTreeSoftware/GTree/wiki)
-* [Third-party Library](https://github.com/GTreeSoftware/GTree/wiki)
+* [Building Environment](https://github.com/GTreeSoftware/GTree/wiki/Building-Environment)
+* [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki)
 * [Build On Linux](https://github.com/GTreeSoftware/GTree/wiki)
 ## Other
