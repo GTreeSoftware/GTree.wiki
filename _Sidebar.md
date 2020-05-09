@@ -8,6 +8,7 @@
 * Neuron Trace
     * [Local Automatica](https://github.com/GTreeSoftware/GTree/wiki)
     * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki)
+* [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
 * Building Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
