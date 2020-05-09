@@ -18,7 +18,7 @@ libsvm is a famous support vector machine computing library. [Download site](htt
 HDF5 is a kind of scientific data format standard which makes possible the management of extremely large and complex data collections.[Download Site](https://support.hdfgroup.org/ftp/HDF5/releases/). User can download our pre-built binary package compiled on VS2017: https://pan.baidu.com/s/1hFHMdUsrR_KgeOyxrufo0g code: pviw 
 
 ### tree.hh
-The tree.hh library for C++ provides an STL-like container class for n-ary trees, templated over the data stored at the nodes.[Download Site](http://tree.phi-sci.com/). Owing to C++ template technique, tree.hh just includes header files and can be directly import to C++ project.
+The tree.hh library for C++ provides an STL-like container class for n-ary trees, templated over the data stored at the nodes.[Download Site](http://tree.phi-sci.com/). Owing to C++ template technique, tree.hh just includes header files. Defaultly tree.hh has been import to C++ project directly.
 
 ### Libtiff 4
 Libtiff provides support for the Tag Image File Format (TIFF), a widely used format for storing image data. TIFF supports 3D stack image storage, thus is the main image format introduced in GTree. [SRC](http://download.osgeo.org/libtiff/). We do not recomment users to compile libtiff themselves. For Windows vs 2017, user can get libtiff prebuilt binary package using NuGet. For ubuntu user, user can get libtiff prebuilt binary package by inputing:
@@ -30,7 +30,10 @@ Libtiff provides support for the Tag Image File Format (TIFF), a widely used for
 Glog is the C++ implementation of the Google logging module.[Download Site](https://github.com/google/glog). For ordinary user, logging module is useless. User can comment the code lines in GTree which start with prefix "google::" or "LOG(". If do so, Glog can be removed from the project.
 
 ### Inifile
-Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The author has authorized users to put source code directly into the project. There is no need to pre-compile Inifile library.
+Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
 
 ### VTK 8
-
+The Visualization Toolkit (VTK) is open source software for manipulating and displaying scientific data. [Download site](https://vtk.org/download/). The version of current VTK deployed in GTree project is 8.2. VTK open-source installation project is organised with CMAKE. The latest CMAKE is needed and used to configure the VTK installation project. Please read the manual and install document in VTK archive carefully. In our long experience of using VTK, there is few errors occured in VTK building and installation. In building process, please note:
+- In CMAKE configuration, please set "OpenGL backend" to "OpenGL 2"
+- Tick "VTK_QT_Support", VTK bind to Qt. Newer VTK version is corresponding to newer Qt version.
+- Tick "Build_Shared_Library".
