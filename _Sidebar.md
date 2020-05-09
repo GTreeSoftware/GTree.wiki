@@ -15,7 +15,6 @@
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 * [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
 ## For Developers
-* [Building Environment](https://github.com/GTreeSoftware/GTree/wiki/Building-Environment)
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Windows)
 * [Build On Linux](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Linux)
