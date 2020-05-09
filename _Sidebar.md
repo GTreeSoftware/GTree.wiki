@@ -15,8 +15,8 @@
 ## For Developers
 * [Building Environment](https://github.com/GTreeSoftware/GTree/wiki/Building-Environment)
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
-* [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki)
-* [Build On Linux](https://github.com/GTreeSoftware/GTree/wiki)
+* [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Windows)
+* [Build On Linux](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Linux)
 ## Other
 * [License](https://github.com/GTreeSoftware/GTree/wiki/License)
 * [Publications](https://github.com/GTreeSoftware/GTree/wiki/Publications)
