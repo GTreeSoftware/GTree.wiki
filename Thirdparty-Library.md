@@ -1,5 +1,5 @@
 ## Third-party Library
-The dependencies of GTree include: Qt 5, Eigen 3, libsvm, hdf5 1.10, tree.hh, libtiff 4, glog, inifile, VTK 8.
+The dependencies of GTree include: Qt 5, Eigen 3, libsvm, hdf5 1.10, tree.hh, libtiff 4, glog, inifile, VTK 8. Most of them are not need to be pre-compiled to generate link library files. 
 ### Qt 5
 Qt 5 is the cross-platform GUI framework for GTree. Qt 5 is free and open-source for community users. 
 Official Qt 5 installer download site is [here](http://download.qt.io/). The postfix of windows installer is .exe and that of the linux installer is .run. The installer provides pre-built binary package directly.
