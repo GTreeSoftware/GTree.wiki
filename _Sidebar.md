@@ -1,6 +1,6 @@
 ## For Users
 * [Getting Started](https://github.com/GTreeSoftware/GTree/wiki)
-* [User Manual](https://github.com/GTreeSoftware/GTree/wiki)
+* [User Manual](https://github.com/GTreeSoftware/GTree/wiki/User-Manual)
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki)
 * Neuron Trace
