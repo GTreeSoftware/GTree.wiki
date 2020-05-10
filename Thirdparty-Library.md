@@ -33,7 +33,22 @@ Glog is the C++ implementation of the Google logging module.[Download Site](http
 Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
 
 ### VTK 8
-The Visualization Toolkit (VTK) is open source software for manipulating and displaying scientific data. [Download site](https://vtk.org/download/). The version of current VTK deployed in GTree project is 8.2. VTK open-source installation project is organised with CMAKE. The latest CMAKE is needed and used to configure the VTK installation project. Please read the manual and install document in VTK archive carefully. In our long experience of using VTK, there is few errors occured in VTK building and installation. In building process, please note:
+The Visualization Toolkit (VTK) is open source software for manipulating and displaying scientific data. [Download site](https://vtk.org/download/). The version of current VTK deployed in GTree project is 8.2. VTK open-source installation project is organised with CMAKE. The latest CMAKE is needed and used to configure the VTK installation project. Please read the manual and install document in VTK archive carefully. In our long experience of using VTK, there is few errors occured in VTK building and installation. 
+
+#### Install OpenGL Dependency
+Install OpenGL development dependencies for compiling VTK. Run
+
+`yum install -y mesa*`
+
+`yum install -y freeglut*`
+
+`yum install -y *GLEW*`
+
+#### Install CMAKE3
+Install latest cmake3 for compiling VTK. Run: "sudo yum install cmake3"
+
+#### Compiling VTK
+Following the README in source directory. In building process, please note:
 - In CMAKE configuration, please set "OpenGL backend" to "OpenGL 2"
 - Tick "VTK_QT_Support", VTK bind to Qt. Newer VTK version is corresponding to newer Qt version.
 - Tick "Build_Shared_Library".
