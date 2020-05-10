@@ -7,7 +7,7 @@
 * [Soma Detect](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
 * Neuron Trace
     * [Local Automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
-    * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki)
+    * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide-Semi-automatica)
 * [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
 * Building Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
