@@ -1,10 +1,10 @@
 ### GTree provides navigation mode to quickly screen through the brain-wide scale reconstruction. Under navigation mode, user can check and edit the errors through sub-blocks.
 
-#### step 1 
+#### Step 1 
 Load the image stack and its corresponding reconstruction: the same operations in [local automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica) step 1 and step
 2.
 
-#### step 2 
+#### Step 2 
 Navigate the reconstruction:
 
 1.Single click on right on “start traverse” button (red square in Fig 1). GTree will automatically set the start position around soma area (red arrow in Fig 2).
@@ -19,7 +19,7 @@ Navigate the reconstruction:
 ![figure 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/3.png)
 ![figure 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/4.png)
 
-#### step 3 
+#### Step 3 
 Record errors through navigation: Single click on “annotate” button (red square in Fig 5) to record an error found in the navigation. All the errors will be recorded in the check list (red square in Fig 6).
 
 ![figure 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/5.png)
@@ -32,7 +32,7 @@ Record errors through navigation: Single click on “annotate” button (red squ
 
 ![figure 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/7.png)
 
-#### step 5
+#### Step 5
 Edit the record errors in the check list:
 
 1.Choose an error in the check list. Single click on right mouse and click “Goto” (red arrow in Fig 8). GTree will show user the corresponding image sub-block and the reconstruction (Fig 9).
