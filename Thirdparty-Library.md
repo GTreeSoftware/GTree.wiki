@@ -52,4 +52,5 @@ Following the README in source directory. In building process, please note:
 - In CMAKE configuration, please set "OpenGL backend" to "OpenGL 2"
 - Tick "VTK_QT_Support", VTK bind to Qt. Newer VTK version is corresponding to newer Qt version.
 - Tick "Build_Shared_Library".
+
 Cmake may shows "Cannot Find Qt5Config.cmake". Find Qt5Config.cmake directory path (for example "/home/user/Qt5.12.8/5.12.8/gcc_64/lib/cmake/Qt5/") and fill in QT5_DIR column.
