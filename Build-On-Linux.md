@@ -13,7 +13,7 @@ Run:
 Edit ~/.bashrc and add: source /opt/rh/devtoolset-7/enable
 
 ## FAQ
-Q: libjpeg.so.8: cannot open shared object file: No such file or directory
+#### Q: libjpeg.so.8: cannot open shared object file: No such file or directory
 
 A: Run "sudo yum -y install libjpeg libjpeg-devel". If the installed version is not 8, follow the subsequent steps:
 Download jpeg8.zip from http://www.ijg.org/files/. Extract and enter the source directory. Please read the "install.txt" file. If showing "bash: ./configure: /bin/sh^M: error", run "sed -i 's/\r$//' ./*". 
@@ -33,3 +33,9 @@ export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:./:/usr/local/lib
 export  HDF5_DISABLE_VERSION_CHECK=1
 
 ./GTree
+
+#### Q: `GLIBC_2.18' not found 
+A: The reason is that some library files are compiled using different GCC version. User can copy all .so file in GTree_linux.zip to the binary directory.
+
+#### Q:Error while loading shared libraries: libnvidia-tls.so.384.130
+A: If the GPU brand of user's computer is NVidia, please install NVidia GPU driver version 384. 
