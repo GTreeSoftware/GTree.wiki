@@ -1,0 +1,35 @@
+## Build On Linux
+The environment of the tutorial is CentOS 7, GCC 7
+
+### Install newer GCC 
+Run:
+
+`sudo yum install centos-release-scl`
+
+`sudo yum install devtoolset-7` #Install GCC 7
+
+`scl enable devtoolset-7 bash`
+
+Edit ~/.bashrc and add: source /opt/rh/devtoolset-7/enable
+
+## FAQ
+Q: libjpeg.so.8: cannot open shared object file: No such file or directory
+
+A: Run "sudo yum -y install libjpeg libjpeg-devel". If the installed version is not 8, follow the subsequent steps:
+Download jpeg8.zip from http://www.ijg.org/files/. Extract and enter the source directory. Please read the "install.txt" file. If showing "bash: ./configure: /bin/sh^M: error", run "sed -i 's/\r$//' ./*". 
+
+`./configure`
+
+`make`
+
+`make test`
+
+`make install`
+
+Edit ./run_local.sh in GTree directory:
+
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:./:/usr/local/lib
+
+export  HDF5_DISABLE_VERSION_CHECK=1
+
+./GTree
