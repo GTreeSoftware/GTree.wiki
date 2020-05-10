@@ -8,6 +8,7 @@ Import image stack: Click the “open” button in the red square to import imag
 **Note 1** For best visualizing, the size of the image stack should be no more than 2000 voxel in each dimension (x, y and z).
 
 **Note 2** The video memory of the user’s computer determines the image size which can be import and visualized.
+
 ![image 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/1.png)
 
 
@@ -15,9 +16,11 @@ Import image stack: Click the “open” button in the red square to import imag
 Input the resolution of import image stack in red square, then click “accept” button.
 
 **Note** the image resolution is determined by the imaging tool that user applies to acquire image stacks.
+
 ![image 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/2.png)
 
 The imported image stack can be visualized in following figure.
+
 ![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/3.png)
 
 ### Step 3
@@ -25,9 +28,11 @@ Automatically choose soma(see [Soma Detect](https://github.com/GTreeSoftware/GTr
 
 ### Step 4 
 Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button. 
+
 ![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/5.png)
 
 The automatic reconstruction results are shown in Following figure.
+
 ![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/6.png)
 
 
