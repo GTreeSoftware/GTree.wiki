@@ -12,6 +12,17 @@ Run:
 
 Edit ~/.bashrc and add: source /opt/rh/devtoolset-7/enable
 
+## Install OpenGL Dependency
+Install OpenGL development dependencies for compiling VTK. Run
+
+`yum install -y mesa*`
+
+`yum install -y freeglut*`
+
+`yum install -y *GLEW*`
+
+
+
 ## FAQ
 #### Q: libjpeg.so.8: cannot open shared object file: No such file or directory
 
