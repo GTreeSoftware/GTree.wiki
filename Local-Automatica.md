@@ -19,7 +19,7 @@ Input the resolution of import image stack in red square, then click “accept�
 
 ![image 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/2.png)
 
-The imported image stack can be visualized in following figure.
+The imported image stack can be visualized in the following figure.
 
 ![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/3.png)
 
@@ -31,7 +31,7 @@ Automatic reconstruction: Single click on “NGTree” button in the Tool bar, a
 
 ![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/5.png)
 
-The automatic reconstruction results are shown in Following figure.
+The automatic reconstruction results are shown in the Following figure.
 
 ![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/6.png)
 
