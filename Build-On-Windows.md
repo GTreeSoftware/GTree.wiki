@@ -33,5 +33,5 @@ Windows compilation
 
 5.3rd libaries are the same as Linux version needs.
 
-
+**Note** debug and release pattern require separate settings。
 
