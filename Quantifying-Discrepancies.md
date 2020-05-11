@@ -40,7 +40,7 @@ a.Choose an error in the check list. Single click on right mouse and click “Go
 ![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/6.png)
 ![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/7.png)
 
-b.Edit the reconstruction errors in the current block. The specific edit operations can be seen in [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf)section 3.6.4
+b.Edit the reconstruction errors in the current block. The specific edit operations can be seen in [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf) section 3.6.4
 
 c.Choose the revised error in the check list, Single click on right mouse and click “Toggle Check” to change the checking status. The status of the revised error is “yes” (red square in Fig.3.4.10).
 
