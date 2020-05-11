@@ -28,11 +28,13 @@ Open GTree software and use creat HDF5 function：click “Creat HDF5” button 
 
 #### Step 3
 Click the “Select Tiff” button and import the whole obtained pictures in step 1.
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/2.png)
+
+![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/3.png)
 
 #### Step 4
 Import HDF5 format data(“.h5” format):the same as [local automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica) step 1. 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/2.png)
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/3.png)
+
 
 #### Step 5
 Select image range and apply read：the image range options(blue square) can not exceed original image. At last,we need to click the "Apply Read" button to do local observation.
