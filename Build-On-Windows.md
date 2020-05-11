@@ -17,14 +17,17 @@ Windows compilation
 1.Open GTree.sln in Visual Studio 2017
 
 2.Change including path
-Change the default path to corresponding path.
 
-fig 1 
+   a.Open the properties of GTree project by short cut "alt + Enter"
 
-3.Change linker path
-Change the default path to corresponding path.
+   b.Change the default path to corresponding path.
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/1.png)
 
-fig 2
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/2.png)
+
+3.Change linker path(similar to including path)
+
+![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/3.png)
 
 4.Just compile in x64 compilation mode.
 
