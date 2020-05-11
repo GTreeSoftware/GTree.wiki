@@ -18,16 +18,17 @@ Windows compilation
 
 2.Change including path
 Change the default path to corresponding path.
+
 fig 1 
 
 3.Change linker path
 Change the default path to corresponding path.
+
 fig 2
 
 4.Just compile in x64 compilation mode.
 
 5.3rd libaries are the same as Linux version needs.
-
 
 
 
