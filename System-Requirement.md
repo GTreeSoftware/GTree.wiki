@@ -12,7 +12,7 @@ configurations of computing system are listed in the following table.
   </tr>
   <tr>
     <td>OS</td>
-    <td colspan="2">Windows 7/8/10 <b>x64, Ubuntu Linux 16.04 or higher</b></td>
+    <td colspan="2">Windows 7/8/10 <b>x64, Ubuntu 16.04/ Centos 7 Linux  or higher </b></td>
   </tr>
   <tr>
     <td>CPU</td>
