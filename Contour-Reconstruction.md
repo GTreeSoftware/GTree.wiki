@@ -1,7 +1,7 @@
 GTree provides contour reconstruction mode to quickly build contour of neurites according to the caliber data.
 
 #### Step 1 
-Choose target neurites：Press shortcut key “C” to enter **Choose_Branch** mode. Then Click target neurites.
+Choose target neurites：Press shortcut key “C” to enter **Choose_Branch** mode. Then Click target neurites(red line).
 
 ![figure 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Contour-R/1.png)
 
