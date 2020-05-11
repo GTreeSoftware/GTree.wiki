@@ -15,7 +15,7 @@ Edit ~/.bashrc and add: source /opt/rh/devtoolset-7/enable
 ### Open Project
 Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. Set INCLUDE_PATH and LIBS to your library path. Configure other project setting following QtCreator tutorial and then click build.
 
-![](https://github.com/GTreeSoftware/GTree/blob/master/Linux/20200511114817.png)
+![snapshot](https://github.com/GTreeSoftware/GTree/blob/master/Linux/20200511114817.png)
 
 
 ## FAQ
