@@ -33,5 +33,5 @@ Windows compilation
 
 5.3rd libaries are the same as Linux version needs.
 
-**Note** debug and release pattern require separate settings。
+**Note** debug and release configuration requires corresponding 3rd link library files. i.e. there are Debug and Release modes when compiling VTK. Debug and Release link library files will be generated seperately. If configuring GTree Debug mode, please set path to VTK debug directory and fill corresponding debug link library files.
 
