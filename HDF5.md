@@ -43,5 +43,7 @@ Select image range and apply read：the image range options(blue square) can not
 
 **Note**: you can select the image range in advance.
 
+**Note**: HDF5 is not efficiency for large scale data more than hundred GB. Please applying TDat.
+
 
 
