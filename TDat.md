@@ -42,7 +42,7 @@ block type //just comment text
 
 3. TDat creator is based on OpenMP. The generating speed will be improved after equiping with high speed CPU, SSD/RAID.
 
-4. The TDat creator can be run on PC(windows) and distributed computing system(linux).
+4. The TDat creator can be run on PC and distributed computing system(linux).
 
 
 1. Y. Li, H. Gong, X. Yang, J. Yuan, T. Jiang, X. Li, Q. Sun, D. Zhu, Z. Wang, Q. Luo, A. Li, TDat: An Efficient Platform for Processing Petabyte-Scale Whole-Brain Volumetric Images, Frontiers in Neural Circuits, 11 (2017) 51.
