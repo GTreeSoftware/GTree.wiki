@@ -15,7 +15,7 @@
 * [Quantifying Discrepancies](https://github.com/GTreeSoftware/GTree/wiki/Quantifying-Discrepancies)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 * [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
-* [Tree Structure Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/[Tree-Structure-Reconstruction)
+* [Tree Structure Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Windows)
