@@ -58,7 +58,7 @@ We can express the structure of any neurite in the form of a multi-branched tree
 
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/4.png) 
 
-3.[Tree structure reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction)
+3.Tree structure reconstruction：We can use some functions such as [Set_Tree_Root](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root), Sperate_Branch, Merge_2_Trees(https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees) and Draw_Line(https://github.com/GTreeSoftware/GTree/wiki/Draw_Line) to change tree structure.
 
 
  
