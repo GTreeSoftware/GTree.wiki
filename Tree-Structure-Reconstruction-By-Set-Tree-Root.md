@@ -19,3 +19,13 @@ Take the result of "Set_Head_As_Root" as an example.
 
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/4.png)
 
+#### Note1: The change of root node is accompanied by the change of tree structure. The saved swc files will also change.
+
+![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/6.png)
+![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/7.png)
+
+#### Note2 : Swc format file change correspondingly
+
+![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/8.png)
+
+
