@@ -15,8 +15,7 @@ GTree provides set tree root function to reorganize tree structure of tracked da
 #### Step 3
 **Observe the new root**：Press the "Show_Root" button and the new root is shown by a red solid circle.
 
-figure 4 is the result of "Set_Head_As_Root" 
+Take the result of "Set_Head_As_Root" as an example.
+
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/4.png)
 
-figure 5 is the result of "Set_Tail_As_Root" 
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization/5.png)
