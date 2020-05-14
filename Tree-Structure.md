@@ -58,6 +58,8 @@ We can express the structure of any neurite in the form of a multi-branched tree
 
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/4.png) 
 
+3.[Tree structure reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction)
+
 
  
 
