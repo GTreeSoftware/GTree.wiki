@@ -22,7 +22,7 @@ Single click on right mouse in visualization window, and choose “Choose_Line�
 
 ![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/3.png)
 
-2.**Sperate_Branch**： The operating type of the selected neurite will be changed to “Tree” type.
+2.**Sperate_Branch**： The selected branch will be sperated from the initial tree and become an independent tree.
 
 3.**Conj_Child_Curve**: Connect two separate neurites (end to end) to a single neurite.
 
