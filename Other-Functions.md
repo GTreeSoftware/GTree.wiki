@@ -43,6 +43,8 @@ Single click on right mouse in visualization window, and choose “Choose_Tree�
 
 2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
 
+3.**Merge_2_Trees**：If a distance between the root node of a tree and a branch of another tree is less than 2-3 voxels. The branch can be assigned to the former tree. As a result, two trees are merged as a single tree(see [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees)).
+
 
 
 
