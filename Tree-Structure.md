@@ -1,10 +1,64 @@
 GTree provides swc format file to save the tracked data, and the data has tree structure which is consistent with swc format file.
 
 #### Swc format file instruction
-In swc files, information such as annotation is usually added in the first few lines, and the annotation begin with "#".
-The annotation information is followed by a series of point data, and each row is the information of one point.
+In swc files, information such as annotation is usually added in the first few lines, and the annotation begin with "#". The annotation information is followed by a series of point data, and each row is the information of one point. Each point has seven parameters， they are n,type,x,y,z,radius and parent.
 
-|  表头   | 表头  |
-|  ----  | ----  |
-| 单元格  | 单元格 |
-| 单元格  | 单元格 | 
+<table>
+      <tr>
+        <td>n</td>
+        <td>Current point number</td>
+      </tr>
+      <tr>
+        <td>type</td>
+        <td>Current point number</td>
+      </tr>
+      <tr>
+        <td>x</td>
+        <td>X coordinate</td>
+      </tr>
+      </tr>
+      <tr>
+        <td>y</td>
+        <td>Y coordinate</td>
+      </tr>
+      </tr>
+      <tr>
+        <td>z</td>
+        <td>Z coordinate</td>
+      </tr>
+      </tr>
+      <tr>
+        <td>radius</td>
+        <td>neurite radius</td>
+      </tr>
+      <tr>
+        <td>parent</td>
+        <td>Parent node number</td>
+      </tr>
+    </table>
+The following is an example and the root's parent node number is -1.
+
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/1.png)
+
+#### Tree structure of neurites
+The structure of neurites is consistent with that of multi-branched trees. We can regard the neuron cell body as the root node of the multi-branch tree, and the branches as sub-nodes. We can label each branch and process the data. The following is an example of tree structure and a corresponding multi-branch tree.
+
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
+
+Reference numeral 2 represents the entire purple branch.
+
+We can express the structure of any neurite in the form of a multi-branched tree, and the label and depth of each branch are known information.
+
+#### Examples in GTree
+1.Yellow and blue squares represent points, green and red lines represent branches, and the entire data has tree structure.
+
+![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/3.png)
+
+2.Enter Choose_Tree mode, we can choose every single tree which has tree structure. 
+
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/4.png) 
+
+
+ 
+
+
