@@ -7,7 +7,7 @@ The results of automatic tracking include errors in connection relationships suc
 
 #### Step 1 
 **Check and set root point**：Check the root of first selected tree. If the root is not ideal, please [reset the root](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root).
-Merge function can be performed under the conditions shown in the following figure.
+Merge function can be performed under the conditions shown in the following figure(the green line is the first selected tree and the pink one is the second).
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/1.png)
 
