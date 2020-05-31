@@ -39,7 +39,7 @@ Import HDF5 format data(“.h5” format):the same as [local automatica](https:/
 #### Step 5
 Select image range and apply read：the image range options(blue square) can not exceed original image. At last,we need to click the "Apply Read" button to do local observation.
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/4.png)
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/5.png)
 
 **Note**: you can select the image range in advance.
 
