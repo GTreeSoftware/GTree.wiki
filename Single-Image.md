@@ -13,13 +13,13 @@ Import image stack: Click the “open” button in the red square as shown below
 
 
 ### Step 2 
-Input the resolution of import image stack in red square, then click “accept” button.
+Input the resolution of imported image stack in red square, then click “accept” button.
 
 **Note** the image resolution is determined by the imaging tool that user applies to acquire image stacks.
 
 ![image 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/2.png)
 
-The imported image stack can be visualized in the following figure.
+The imported image stack can be visualized as shown in the following figure.
 
 ![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/3.png)
 
