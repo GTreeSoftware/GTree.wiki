@@ -12,7 +12,7 @@ Navigate the reconstruction:
 ![figure 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/1.png)
 ![figure 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/2.png)
 
-2.Single click on right on “next” button (red square in Fig 3). User can check along the reconstructions. The checked reconstructions are labelled in pink.(Fig 4)
+2.Single click on “next” button in "Editor"(red square in Fig 3). User can check along the reconstructions. The checked reconstructions are labeled in pink.(Fig 4)
 
 **Note** “back” button is used for back to previous sub-block.
 
