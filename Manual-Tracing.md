@@ -17,7 +17,7 @@ GTree provides draw mode to draw the branches that are missed in auto tracing. T
 
 ![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/draw%20line/2.png)
 
-**Note 1**: When draw line, the first traced point should be close to the end of traced reconstruction. If user wants to undo his tracing, press key “U”.
+**Note 1**: When draw line, the first manually traced point should be close to the end of automatically traced line. If you want to undo your manual tracing, press key “U”.
 
 **Note 2**: The “Draw_Line” operation can be helpful when confronted with the problem that the automated tacing cannot successfully tracing such as a prompt in Fig.3.6.22..
 
