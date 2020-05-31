@@ -33,7 +33,7 @@ Click the “Select Tiff” button and import the whole obtained pictures in ste
 ![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/3.png)
 
 #### Step 4
-Import HDF5 format data(“.h5” format):the same as [local automatica](https://github.com/GTreeSoftware/GTree/wiki/Single-Image) step 1. 
+Import HDF5 format data(“.h5” format):the same as [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image) step 1. 
 
 
 #### Step 5
