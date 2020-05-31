@@ -28,7 +28,7 @@ Record errors through navigation: Single click on “annotate” button (red squ
 #### Step 4 
 **Quit navigate mode**: Single click on “stop traverse” button (red square in Fig 7) to quit navigate mode.
 
-**Note** : the navigated reconstructions will be labelled in pink (see white arrow in Fig 7).
+**Note** : the navigated reconstructions will be labeled in pink (see white arrow in Fig 7).
 
 ![figure 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/7.png)
 
