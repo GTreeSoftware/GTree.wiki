@@ -1,3 +1,3 @@
 ## User Manual
-[User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) has been provided for GTree 2019 version. We have changed GUI and added some new function. The older version are still useful because almost all of the kernel functions have been developed. 
+[User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) has been provided for GTree 2019 version. We have changed GUI and added some new functions. The older version are still useful because almost all of the kernel functions have been developed. 
 The user manual is easy to read. Most of practical functions are described in user manual. If you do need help, send us an email.
