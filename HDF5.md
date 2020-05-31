@@ -1,5 +1,5 @@
 ### WHY HDF5？
-In order to do local observation on larger images，whose thickness of picture is more than 512 pixels. GTree can creat HDF5 format data according to tif format data.
+In order to do local observation on larger images，whose thickness is more than 512 pixels. GTree can creat HDF5 format data for large tif format data.
 
 #### Step 1
 Cut the tif format data from the z direction. The reference codes(python) are as follows.
