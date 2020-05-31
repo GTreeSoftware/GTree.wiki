@@ -4,12 +4,12 @@
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
-* [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
-* Neuron Trace
-    * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
-    * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide-Semi-automatica)
+* [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)
+* Neuron Tracing
+    * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image)
+    * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)
 * [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
-* Building Big-Data
+* Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
 * [Quantifying Discrepancies](https://github.com/GTreeSoftware/GTree/wiki/Quantifying-Discrepancies)
