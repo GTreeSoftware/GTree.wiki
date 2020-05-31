@@ -27,11 +27,11 @@ The imported image stack can be visualized as shown in the following figure.
 Automatically choose soma(see [Soma Detect](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect) for more details).
 
 ### Step 4 
-Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button. 
+Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square as shown below. 
 
 ![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/5.png)
 
-The automatic reconstruction results are shown in the Following figure.
+The automatic reconstruction results are shown in the following figure.
 
 ![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/6.png)
 
