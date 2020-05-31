@@ -7,7 +7,7 @@ Load the image stack and its corresponding reconstruction: the same operations i
 #### Step 2 
 Navigate the reconstruction:
 
-1.Single click on "Editor" and click on “start traverse” button (red square in Fig 1). GTree will automatically set the start position around soma area (red arrow in Fig 2).
+1.Single click on "Editor" and then click on “start traverse” button (red square in Fig 1). GTree will automatically set the start position around soma area (red arrow in Fig 2).
 
 ![figure 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/1.png)
 ![figure 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/brain-wide/2.png)
