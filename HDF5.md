@@ -2,7 +2,7 @@
 In order to observe local area of large image whose thickness is more than 512 pixels, GTree can creat HDF5 format data for large tif format data.
 
 #### Step 1
-Cut the tif format data from the z direction. The reference codes(python) are shown below.
+Slice the tif format data along z direction. The reference codes(python) are shown below.
 
 ```python
 import tifffile as tf
