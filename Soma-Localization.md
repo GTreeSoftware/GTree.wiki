@@ -31,11 +31,11 @@ If there are multiple neurons in the image stack, it will be a difficult task to
 
 #### Step 1
 Choose “Binary Option” in “dendrite” Panel.
-User shall input corresponding values, and click the “Preview” button, user can view the binary result of input image stack in the right visualization window.
+You shall input corresponding values and click the “Preview” button, then you can view the binary result of input image stack in the right visualization window.
 
 ![figure 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/6.png)
 
-If the user is satisfied with the binary result, one can run “NeuroGPS” later. The binary value is settled.
+If you are satisfied with the binary result, you can run “NeuroGPS” later. The binary value is settled.
 
 **Note** The low threshold set will cause the binary result with many background points. When the high threshold is set, a substantial proportion of the neuronal morphologies will be disregarded.
 
@@ -52,7 +52,7 @@ Input the parameter of “NeuroGPS"
 **radius**: Soma with radius under “radius” parameter will be removed. The unit of the radius is μm.
 
 #### Step 4 
-Run “NeuroGPS” and the soma locations are acquired (red arrows in the following figure). User can further save the soma files (“.pbo”) by choosing “save soma” in manubar.
+Run “NeuroGPS” and the soma locations are acquired (red arrows in the following figure). You can further save the soma files (“.pbo”) by choosing “save soma” in manubar.
 
 ![figure 9](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/9.png)
 
