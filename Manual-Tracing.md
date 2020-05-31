@@ -3,7 +3,7 @@ GTree provides draw mode to draw the branches that are missed in auto tracing. T
 ### Draw a line in 2D: 
 1. Single click on right mouse and choose “2DView” .
 2. Single click on right mouse and choose “Draw_Line”. 
-3. Single click on left mouse and trace along the image.
+3. Single click on left mouse to add manual traced points in areas with signals.
 4. Quit “Draw_Line” and the drawed lines is generated (Fig.3.6.20 right).
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/draw%20line/1.png)
