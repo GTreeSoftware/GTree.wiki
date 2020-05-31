@@ -10,8 +10,8 @@ GTree provides draw mode to draw the branches that are missed in auto tracing. T
 
 ### Draw a line in 3D:
 1. Single click on right mouse and choose “Draw_Line” .
-2. Double click on right mouse near the end of the traced reconstruction (Fig.3.6.21) 
-3. rotate the image and double click on right mouse near the red line in Fig.3.6.21 .
+2. Double click on left mouse near the end of the traced reconstruction (Fig.3.6.21) 
+3. rotate the image and double click on left mouse near the red line in Fig.3.6.21 .
 4. Repeat the last two steps to generated traced point in 3D .
 5. Quit “Draw_Line” and the drawed lines is generated.
 
