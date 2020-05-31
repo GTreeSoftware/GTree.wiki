@@ -1,6 +1,6 @@
-Soma detect includes manual and automatic methods.
+There are manual and automatic methods for soma localization .
 
-### Manually choose soma
+### Manually localize soma
 
 #### Step 1
 Single click on right mouse button in Visualization Window and choose “2DView”, shown in the following figure (red arrow).
@@ -26,7 +26,7 @@ Click the “Choose soma” and “2Dview” button again to quit “Choose soma
 
 ![figure 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/5.png)
 
-### Automatically choose soma
+### Automatically localize soma
 If there are multiple neurons in the image stack, it will be a difficult task to choose all the soma manually. Here, GTree implemented the soma location function in NeuroGPS (Quan et, al., Sci Rep., 2015) to locate soma automatically.
 
 #### Step 1
