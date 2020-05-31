@@ -6,7 +6,7 @@
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
 * [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
 * Neuron Trace
-    * [Local](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
+    * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
     * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide-Semi-automatica)
 * [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
 * Building Big-Data
