@@ -4,10 +4,10 @@
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
-* [Soma Detect](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
+* [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Detect)
 * Neuron Trace
-    * [Local Automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
-    * [Brain-wide Semi-automatica](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide-Semi-automatica)
+    * [Local](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)
+    * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide-Semi-automatica)
 * [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
 * Building Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
@@ -16,7 +16,7 @@
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 * [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
 * [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
-* [Draw Line](https://github.com/GTreeSoftware/GTree/wiki/Draw_Line)
+* [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Draw_Line)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Windows)
