@@ -13,7 +13,7 @@ Import image stack: Click the “open” button in the red square as shown below
 
 
 ### Step 2 
-Input the resolution of imported image stack in red square, then click “accept” button.
+Enter the appropriate resolution, then click “accept” button.
 
 **Note** the image resolution is determined by the imaging tool that user applies to acquire image stacks.
 
