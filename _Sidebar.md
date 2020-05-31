@@ -6,6 +6,7 @@
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
 * [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)
 * Neuron Tracing
+    * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Draw_Line)
     * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image)
     * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)
 * [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
@@ -16,7 +17,6 @@
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 * [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
 * [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
-* [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Draw_Line)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 * [Build On Windows](https://github.com/GTreeSoftware/GTree/wiki/Build-On-Windows)
