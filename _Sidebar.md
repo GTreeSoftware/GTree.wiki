@@ -1,14 +1,14 @@
 ## For Users
 * [Introduction](https://github.com/GTreeSoftware/GTree/wiki)
 * [User Manual](https://github.com/GTreeSoftware/GTree/wiki/User-Manual)
-* [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
-* [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
+* [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
+* [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
 * [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)
 * Neuron Tracing
-    * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing)
     * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image)
     * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)
+    * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing)
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
