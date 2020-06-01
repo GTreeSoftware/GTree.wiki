@@ -5,27 +5,33 @@
 #### Step 1 
 Import image stack: Click the “open” button in the red square to import large volume image stack (mostly over 3GB, “.mostd” format).
 
-
+fig1
 
 #### Step 2 
 Import corresponding reconstruction files: Click the “open” button in the red square (Fig.2) to import reconstruction files (“.sta” format).
+
+fig2
 
 **Note**： if it is the first time that user reconstructs the image, one can leave the “Stack Path” empty, then apply step 3 to achieve corresponding reconstruction.
 
 **Note**： the “.sta” file records the storage path of the reconstruction. If user revises the name or location of the reconstructs (“.swc” file), one should revise the corresponding “.sta” file. Revise the path in red square (Fig.3) to the current path.
 
-
+fig3
 
 #### Step 3 
 Set image range and achieve corresponding reconstruction:
 
-**a**. Open “Image Range” (red square in Fig.3.3.4) in the left panel of GTree. Usershall insert x, y, z coordinates of the interested region (ROI). Then single click on left mouse to import the ROI.
+**a**. Open “Image Range” (red square in Fig.4) in the left panel of GTree. Usershall insert x, y, z coordinates of the interested region (ROI). Then single click on left mouse to import the ROI.
 
-Note 1“Level” button applies image display in multiple resolution (from 1 to 8).
+**Note** 1“Level” button applies image display in multiple resolution (from 1 to 8).
 
-Note 2 The ROI shall include soma of the target neuron(red arrow in Fig.3.3.5).
+**Note** 2 The ROI shall include soma of the target neuron(red arrow in Fig.5).
 
-**b**.Follow steps 3.1.4, 3.1.6 and 3.2 to achieve final reconstruction of the dendrites in current ROI.
+fig4
+
+fig5
+
+**b**.Use [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization) and [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) Step 2 to achieve final reconstruction of the dendrites in current ROI.
 
 Step 4 Find the axon of the target neuron and add the direction on it. (red square in Fig.3.3.7)
 
