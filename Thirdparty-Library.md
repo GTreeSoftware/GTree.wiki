@@ -6,7 +6,7 @@ Official Qt 5 installer download site is [here](http://download.qt.io/). The pos
 
 The latest released GTree deploys Qt 5.11. Recently Qt 5.11 installer has been removed. Users can download Qt 5.11 from baidu netdisk mirror: https://pan.baidu.com/s/11te5382rFt4E7bMsjNGCEw code: zsdq.
 
-If user download newer Qt, please note that VTk library files bind to the Qt link library files. VTK is need to be rebuilt using different version of Qt.
+If user download newer Qt, please note that VTk library files bind to the Qt link library files. VTK is need to be rebuilt if use different version of Qt.
 
 ### Eigen 3
 Eigen 3 is a famous C++ template library for linear algebra. Due to the C++ template technique, Eigen 3 just includes header files. There is no need to compile to generate link library files. User can download Eigen 3 [here](http://eigen.tuxfamily.org/index.php?title=Main_Page).
@@ -35,8 +35,8 @@ Inifile is a light-weight opensource library for reading and writing .ini files.
 ### VTK 8
 The Visualization Toolkit (VTK) is open source software for manipulating and displaying scientific data. [Download site](https://vtk.org/download/). The version of current VTK deployed in GTree project is 8.2. VTK open-source installation project is organised with CMAKE. The latest CMAKE is needed and used to configure the VTK installation project. Please read the manual and install document in VTK archive carefully. In our long experience of using VTK, there is few errors occured in VTK building and installation. 
 
-#### Install OpenGL Dependency
-Install OpenGL development dependencies for compiling VTK. Run
+#### Install OpenGL Dependency on Linux
+OpenGL development dependencies are needed to install for compiling VTK on Linux. On CentOS, Run
 
 `yum install -y mesa*`
 
@@ -45,7 +45,7 @@ Install OpenGL development dependencies for compiling VTK. Run
 `yum install -y *GLEW*`
 
 #### Install CMAKE3
-Install latest cmake3 for compiling VTK. Run: "sudo yum install cmake3"
+Install latest cmake3 for compiling VTK. [Download Site](https://cmake.org/download/). On CentOS, Run: "sudo yum install cmake3"
 
 #### Compiling VTK
 Following the README in source directory. In building process, please note:
