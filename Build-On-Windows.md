@@ -1,9 +1,9 @@
 ## Build On Windows
 
-Following is the instruction to build 64-bit new GTree version. And its plugins on Windows using Visual Studio 2017 with corresponding QT VS tools.
+Following is the instruction to build 64-bit new GTree version. The compiling environment is Visual Studio 2017(VS2017) with QT VS tools. Please select Tools > Extensions and Updates > Online to install or update Qt VS Tools.
 
 ### Prerequisites
-+ Microsoft Visual Studio 2017.15.9 or later version - Free community version can be downloaded [here](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe).
++ Microsoft Visual Studio 2017 or later version - Free community version can be downloaded [here](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe).
 + [Qt5 source](https://download.qt.io/archive/qt/) - After download, [configure the environment](https://blog.csdn.net/yxy244/article/details/94971602?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522158908809219725256753921%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=158908809219725256753921&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~baidu_landing_v2~default-2-94971602.nonecase&utm_term=VS2017+Qt).
 
 ### Acquire GTree Source
