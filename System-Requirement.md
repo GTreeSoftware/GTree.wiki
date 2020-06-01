@@ -17,7 +17,7 @@ configurations of computing system are listed in the following table.
   <tr>
     <td>CPU</td>
     <td>Intel CPU</td>
-    <td>Intel Xeon E5</td>
+    <td>Intel I7</td>
   </tr>
   <tr>
     <td>Video Card</td>
