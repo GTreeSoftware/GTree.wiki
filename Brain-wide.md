@@ -5,7 +5,7 @@
 #### Step 1 
 Import image stack: Click the “open” button in the red square to import large volume image stack (mostly over 3GB, “.mostd” format).
 
-fig1
+![fig 1]()
 
 #### Step 2 
 Import corresponding reconstruction files: Click the “open” button in the red square (Fig.2) to import reconstruction files (“.sta” format).
@@ -33,11 +33,17 @@ fig5
 
 **b**.Use [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization) and [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) Step 2 to achieve final reconstruction of the dendrites in current ROI.
 
-Step 4 Find the axon of the target neuron and add the direction on it. (red square in Fig.3.3.7)
+#### Step 4 
+Find the axon of the target neuron and add the direction on it. (red square in Fig.7)
+
+fig7
 
 Step 5 Trace along the axon neurite: Single click on “Run” button (Shortcut is T) then the neurite is traced in the current ROI
 
-Step 6 Edit the reconstruction in current ROI (see specific details in section 3.6)
+Step 6 Edit the reconstruction in current ROI (see specific details in [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) and [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions))
 
-Step 7 Repeat steps 3.3.5-3.3.6 till no more neurite reconstruction is needed (Fig.3.3.8).
+Step 7 Repeat steps 3.3.5-3.3.6 till no more neurite reconstruction is needed (Fig.8).
+
+fig8
+
 
