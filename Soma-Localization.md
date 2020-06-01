@@ -30,7 +30,7 @@ Click the “Choose soma” and “2Dview” button again to quit “Choose soma
 If there are multiple neurons in the image stack, it will be a difficult task to choose all the soma manually. Here, GTree implemented the soma location function in NeuroGPS (Quan et, al., Sci Rep., 2015) to locate soma automatically.
 
 #### Step 1
-Choose “Binary Option” in “dendrite” Panel.
+Choose “Binary Option” in “NeuroGPS” Panel.
 You shall input corresponding values and click the “Preview” button, then you can view the binary result of input image stack in the right visualization window.
 
 ![figure 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/6.png)
@@ -56,6 +56,7 @@ Run “NeuroGPS” and the soma locations are acquired (red arrows in the follow
 
 ![figure 9](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/9.png)
 
-
+#### Note
+It is suggested that the ratio of x-,y- and z-axis resolution of real neuronal image is small. In this case, the anisotropy of cell body is small and it is better for automatic localization method.
 
 
