@@ -2,6 +2,8 @@
 TDat is a type of big data format for neuron image. We have not acquire the full authorization to generate TDat data. Now GTree can only read TDat data. Please contact 1109220518@qq.com.
 
 #### TDat creator
+ The TDat creator has been developed on Windows and Linux. It can be run on PC or distributed computing system. TDat creator is based on OpenMP. The generating speed will be improved after equiping with high speed CPU, SSD/RAID.
+
 If you get TDat creator software, please follow the steps:
 
 1.Edit configuration file "para_for_creat.dat":
@@ -25,9 +27,6 @@ TEST2.mostd // TDat metadata
 
 2. Open command line prompt and enter TDat creator execute directory. Input execute file name and enter. Just wait.
 
-3. TDat creator is based on OpenMP. The generating speed will be improved after equiping with high speed CPU, SSD/RAID.
-
-4. The TDat creator has been developed on Windows and Linux. It can be run on PC or distributed computing system.
 
 
 #### Reference 
