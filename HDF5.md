@@ -2,15 +2,15 @@
 In order to observe local area of large image whose thickness is more than 512 pixels, GTree can creat HDF5 format data for large tif format data.
 
 #### Step 1
-Slice the tif format data along z direction. The reference codes(python) are shown below.
+Please use fiji/imagej to slice the tif format data along z direction and save as tif image sequence in a empty directory.  Or you can use the following codes(python) shown below to carry on the work.
 
 ```python
 import tifffile as tf
 import numpy as np
 import os
 
-filePath = 'C:/Users/xxxx/Desktop/'
-savePath = 'C:/Users/xxxx/Desktop/HDF5/'
+filePath = 'D:/TIF/'
+savePath = 'D:/HDF5/'
 fileName = 'test.tif'
 
 image = tf.imread(os.path.join(filePath, fileName))
@@ -37,7 +37,7 @@ Import HDF5 format data(“.h5” format):the same as [Single Image](https://git
 
 
 #### Step 5
-Select image range and apply read：the image range options(blue square) can not exceed original image. At last,we need to click the "Apply Read" button to do local observation.
+Input image range or enter interactive mode to set the image reading range. click the "Apply Read" button to import the target image data.
 
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF5/5.png)
 
