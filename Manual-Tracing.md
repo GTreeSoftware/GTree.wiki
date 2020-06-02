@@ -1,7 +1,7 @@
 GTree provides draw mode to draw the branches that are missed in auto tracing. There are two modes：2D and 3D.
 
 ### Create a line and Draw: 
-If there is not other traced reconstruction, directly draw a new point following the below intruction. GTree will create a new curve. If there are traced reconstructions and one traced curve is set as active, user can just draw a new point near the end of the traced reconstruction. If user want to create a new curve, just set the current active curve as deactive from Tree mode context menu by right clicking mouse.
+If there is not other traced reconstruction, directly draw a new point following the below intruction. GTree will create a new curve. If there are traced reconstructions and one traced curve is set as active, user can just draw a new point near the end of the traced reconstruction. If user want to create a new curve, set the current active curve as deactive from Tree mode context menu by right clicking mouse.
 
 ### Draw a line in 2D: 
 1. Single click on right mouse and choose “2DView” .
