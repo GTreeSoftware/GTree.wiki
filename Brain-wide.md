@@ -1,4 +1,4 @@
-#### GTree’s trace module provides the function to reconstruct long projection of a target neuron in population.
+#### GTree’s trace module provides the function to reconstruct a long-range projection neuron in population.
 
 ### Brain wide tracing
 
