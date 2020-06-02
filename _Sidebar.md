@@ -12,7 +12,7 @@
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
-* [Contour Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Contour-Reconstruction)
+* [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
 * [Quantifying Discrepancies](https://github.com/GTreeSoftware/GTree/wiki/Quantifying-Discrepancies)
 * [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
 * [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
