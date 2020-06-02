@@ -4,7 +4,7 @@ In order to reconstruct a brain-wide neuronal morphology with high accuracy, two
 corresponding local images which include the discrepant reconstructions. Based on the image, user can easily compare and edit the difference among the reconstructions, then achieve a ground truth of the reconstructions.
 
 #### Step 1 
-Import the brain dataset (“.mostd”) and the corresponding reconstructions (same as [local automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica)). The brain-wide reconstructions (pink and green) are
+Import the brain dataset (“.mostd”) and the corresponding reconstructions (same as [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)). The brain-wide reconstructions (pink and green) are
 shown in the visualization window (Fig.3.5.1). In “Editor” interface (red arrow in Fig.3.5.1), the activate type of the reconstructions (tree 0 and tree 1) are shown. (red square in Fig.3.5.1)
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/1.png)
