@@ -1,4 +1,4 @@
-### On-line differences localization in reconstructions of same neuron
+### On-line differences matching and localization in reconstructions of same neuron
 
 In order to reconstruct a brain-wide neuronal morphology with high accuracy, two or more annotators shall trace the same neuron and achieve a ground truth. GTree can fastly locate the differences among the reconstructions and provide the
 corresponding local images which include the discrepant reconstructions. Based on the image, user can easily compare and edit the difference among the reconstructions, then achieve a ground truth of the reconstructions.
