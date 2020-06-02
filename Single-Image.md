@@ -1,6 +1,6 @@
 # Trace local neuronal population
 ---
-GTree’s trace module can trace the local neuronal population, and then the user can edit the tracing result under edit module(see [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf) section 3.6 for editing details).
+GTree’s trace module automatically provides initial reconstruction of local neuronal population, and then the user can edit the reconstruction result under edit module(see [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf) section 3.6 for editing details).
 ---
 ### Step 1 
 Import image stack: Click the “open” button in the red square shown as below to import image stack (8-bit or 16-bit gray-scale, “.tif” format).
