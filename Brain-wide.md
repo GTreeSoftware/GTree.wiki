@@ -8,7 +8,7 @@ Import image stack: Click the “open” button in the red square to import larg
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/1.png)
 
 #### Step 2 
-Import corresponding reconstruction files: Click the “open” button in the red square (Fig.2) to import reconstruction files (“.sta” format).
+Import corresponding reconstruction files: Click the “open” button in the red square (Fig.2) to import reconstruction files (a *.sta file or a series of swc files).
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/2.png)
 
