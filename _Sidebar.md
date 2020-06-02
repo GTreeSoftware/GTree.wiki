@@ -4,18 +4,18 @@
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
+* [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
 * [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)
 * Neuron Tracing
     * [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image)
     * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)
     * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing)
+* [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision)
+* [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
-* [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
 * [Quantifying Discrepancies](https://github.com/GTreeSoftware/GTree/wiki/Quantifying-Discrepancies)
-* [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
-* [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
