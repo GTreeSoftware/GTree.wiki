@@ -44,7 +44,7 @@ Find the axon of the target neuron and add the direction on it. (red square in F
 Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI
 
 #### Step 6 
-Edit the reconstruction in current ROI (see specific details in [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) and [Other Functions](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions))
+Edit the reconstruction in current ROI (see specific details in [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) and [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision))
 
 #### Step 7 
 Repeat step 5-6 till no more neurite reconstruction is needed (Fig.8).
