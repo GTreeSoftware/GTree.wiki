@@ -1,7 +1,7 @@
 ### GTree provides navigation mode to quickly screen through the brain-wide scale reconstruction. Under navigation mode, user can check and edit the errors through sub-blocks.
 
 #### Step 1 
-Load the image stack and its corresponding reconstruction: the same operations in [local automatica](https://github.com/GTreeSoftware/GTree/wiki/Local-Automatica) step 1 and step
+Load the image stack and its corresponding reconstruction: the same operations in [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide) step 1 and step
 2.
 
 #### Step 2 
