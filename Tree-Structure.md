@@ -40,6 +40,10 @@ The following is an example and the root's parent node number is -1.
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/1.png)
 
+
+#### Resolution
+ The unit of the swc files imported in GTree is micrometer (um) defaultly, instead of voxel. For example, we have a image of which the size is 100x100x100 voxels, and the voxel resolution is 0.5x0.5x1 um/voxel. It means that the space size of the image is  50x50x100 um. The coordination bounding box of corresponding swc file is [50,50,100].
+
 #### Tree structure of neurites
 The structure of neurites is consistent with that of multi-branched trees. We can regard the neuron cell body as the root node of the multi-branch tree, and the branches as sub-nodes. We can label each branch and process the data. The following is an example of tree structure and a corresponding multi-branch tree.
 
@@ -60,7 +64,5 @@ We can express the structure of any neurite in the form of a multi-branched tree
 
 3.Tree structure reconstruction：We can use some functions such as [Set_Tree_Root](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root), Sperate_Branch(see [Other Funcitons](https://github.com/GTreeSoftware/GTree/wiki/Other-Functions)), [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees) and [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) to change tree structure.
 
-#### Resolution
- The unit of the swc files imported in GTree is micrometer (um) defaultly, instead of voxel. For example, we have a image of which the size is 100x100x100 voxels, and the voxel resolution is 0.5x0.5x1 um/voxel. It means that the space size of the image is  50x50x100 um. The coordination bounding box of corresponding swc file is [50,50,100].
 
 
