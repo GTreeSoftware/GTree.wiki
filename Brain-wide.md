@@ -51,6 +51,6 @@ Repeat step 5-6 till no more neurite reconstruction is needed (Fig.8).
 
 ![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/8.png)
 
-**Note**： GTree also allows you to check and revise the brain-wide scale reconstruction in [Traversal-check-in-brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide).
+**Note**： GTree also allows you to check and revise the brain-wide scale reconstruction in [Traversal-check-in-brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Traversal check in brain-wide).
 
 
