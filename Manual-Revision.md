@@ -1,17 +1,19 @@
 #### GTree can edit the neuron reconstruction under several operands, including node, branch and tree. We will introduce the specific details of the above operands. The following are instructions of some important functions. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6. 
 
-### Operand: Node
-Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.3.6.1 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.3.6.1 right)
+### Operand: Tree
+Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.3.6.11). Single click on left mouse on the selected tree, and toggle "Toggle_Active" context button by right clicking. The active neurite is highlighted in green while deactive trees are in pink. Only active tree in green can be revised.
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/4.png)
+![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/6.png)
 
-1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.3.6.2).
+1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.3.6.12).
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/1.png)
+![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/7.png)
 
-2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.3.6.4) to a new position (red square in Fig.3.6.4). After the operation, quit “Move_point” with shortcut key M.
+2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/2.png)
+3.**Merge_2_Trees**：If a distance between the root node of a tree and a branch of another tree is less than 2-3 voxels. The branch can be assigned to the former tree. As a result, two trees are merged as a single tree(see [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees)).
+
+
 
 ### Operand: Branch
 Single click on right mouse in visualization window, and choose “Choose_Line” (red arrow in Fig.3.6.5). Single click on left mouse on the selected neurite (branch), the neurite is highlighted in red.
@@ -32,19 +34,15 @@ Single click on right mouse in visualization window, and choose “Choose_Line�
 
 6.**Smooth_Curve**: GTree automatically smoothed the selected branch, which adjusted the branch to the optimal position in the image. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6.4. 
 
-### Operand: Tree
-Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.3.6.11). Single click on left mouse on the selected tree, the neurite is highlighted in green.
+### Operand: Node
+Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.3.6.1 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.3.6.1 right)
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/6.png)
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/4.png)
 
-1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.3.6.12).
+1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.3.6.2).
 
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/7.png)
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/1.png)
 
-2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
+2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.3.6.4) to a new position (red square in Fig.3.6.4). After the operation, quit “Move_point” with shortcut key M.
 
-3.**Merge_2_Trees**：If a distance between the root node of a tree and a branch of another tree is less than 2-3 voxels. The branch can be assigned to the former tree. As a result, two trees are merged as a single tree(see [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees)).
-
-
-
-
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/2.png)
