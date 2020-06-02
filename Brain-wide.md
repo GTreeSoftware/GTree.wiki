@@ -51,4 +51,6 @@ Repeat step 5-6 till no more neurite reconstruction is needed (Fig.8).
 
 ![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/8.png)
 
+**Note**： After obtain the brain-wide reconstruction, you can check the result using [Traversal Check](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization).
+
 
