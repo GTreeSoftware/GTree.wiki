@@ -12,7 +12,7 @@ shown in the visualization window (Fig.3.5.1). In “Editor” interface (red ar
 **Note**: if a tree reconstruction is in “active” mode, user can edit any neurite in the reconstruction. Otherwise, the reconstruction will only be saved or deleted as a whole tree structure.
 
 #### Step 2
-Choose one reconstruction and single click on right mouse, choose “Toggle Visible” (red arrow in Fig.3.5.2) to display or hide the chosen reconstruction.
+Choose one reconstruction and single click on right mouse, choose “Toggle Visible” (red square in Fig.3.5.2) to display or hide the chosen reconstruction.
 
 ![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/2.png)
 
