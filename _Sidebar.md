@@ -15,7 +15,7 @@
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
-* [Quantifying Discrepancies](https://github.com/GTreeSoftware/GTree/wiki/Quantifying-Discrepancies)
+* [Differences Matching](https://github.com/GTreeSoftware/GTree/wiki/Differences-Matching)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
