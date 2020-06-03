@@ -10,7 +10,7 @@ In swc files, information such as annotation is usually added in the first few l
       </tr>
       <tr>
         <td>type</td>
-        <td>Current point number</td>
+        <td>Type of neurite</td>
       </tr>
       <tr>
         <td>x</td>
