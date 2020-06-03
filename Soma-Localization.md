@@ -5,7 +5,7 @@ GTree provides manual and automatic soma localization functions.
 #### Step 1
 Single click on right mouse button in Visualization Window and choose “2DView”, which is shown as below (red arrow).
 
-![figure 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d/1.png)
+![figure 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/soma-d2/1.png)
 
 #### Step 2
 In “2DView”, single click on right mouse button in Visualization Window and choose “Choose soma”, which is shown as below (red arrow).
