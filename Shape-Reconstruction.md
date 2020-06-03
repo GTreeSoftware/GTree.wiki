@@ -19,7 +19,6 @@ GTree provides shape reconstruction mode to quickly build the shape of neurites.
 **Save caliber data**: Click the "SaveCaliber" button in red square to save the shape reconstruction data(“.cbd” format).
 
 ![figure 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/shape%20reconstruction/5.png)
-![figure 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Contour-R/6.png)
 
 **Note**: We can open image and shape data in GTree. Stack path is the shape data(“.cbd” format) path.
 
