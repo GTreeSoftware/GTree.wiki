@@ -9,7 +9,7 @@ Import image stack: Click the “open” button in the red square shown as below
 
 **Note 2** The video memory of the user’s computer determines the maximum image size that can be imported and visualized.
 
-![image 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/1.png)
+![image 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/1.png)
 
 
 ### Step 2 
@@ -17,11 +17,11 @@ Input the corresponding image resolution, then click “accept” button.
 
 **Note** the image resolution is determined by the imaging tool you applied to acquire image stacks.
 
-![image 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/2.png)
+![image 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/2.png)
 
 The imported image stack can be visualized, which is shown as below.
 
-![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/3.png)
+![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/3.png)
 
 ### Step 3
 Automatically choose soma(see [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)).
@@ -29,11 +29,11 @@ Automatically choose soma(see [Soma Localization](https://github.com/GTreeSoftwa
 ### Step 4 
 Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square shown as below. 
 
-![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/5.png)
+![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/5.png)
 
 The automatic neuron tracing results are shown as below.
 
-![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/6.png)
+![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/6.png)
 
 
 
