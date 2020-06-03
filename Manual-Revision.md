@@ -1,13 +1,13 @@
 #### GTree can edit the neuron reconstruction under several operands, including node, branch and tree. We will introduce the specific details of the above operands. The following are instructions of some important functions. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6. 
 
 ### Operand: Tree
-Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.3.6.11). Single click on left mouse on the selected tree, and toggle "Toggle_Active" context button by right clicking. The active neurite is highlighted in green while deactive trees are in pink. Only active tree in green can be revised.
+Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.1). Single click on left mouse on the selected tree, and toggle "Toggle_Active" context button by right clicking. The active neurite is highlighted in green while deactive trees are in pink. Only active tree in green can be revised.
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/6.png)
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/1.png)
 
-1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.3.6.12).
+1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.2).
 
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/7.png)
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/2.png)
 
 2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
 
@@ -16,13 +16,13 @@ Single click on right mouse in visualization window, and choose “Choose_Tree�
 
 
 ### Operand: Branch
-Single click on right mouse in visualization window, and choose “Choose_Line” (red arrow in Fig.3.6.5). Single click on left mouse on the selected neurite (branch), the neurite is highlighted in red.
+Single click on right mouse in visualization window, and choose “Choose_Line” (red arrow in Fig.3). Single click on left mouse on the selected neurite (branch), the neurite is highlighted in red.
 
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/5.png)
+![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/3.png)
 
-1.**Toggle_Trace**: User can decide whether to trace the selected branch or not. If the current branch is selected to be traced, a blue arrow is shown (yellow circle in Fig.3.6.6) by choosing “Toggle_Trace”. Otherwise, if user decide not to trace the branch with blue arrow, then choose “Toggle_Trace” to cancel the procedure.
+1.**Toggle_Trace**: User can decide whether to trace the selected branch or not. If the current branch is selected to be traced, a blue arrow is shown (yellow circle in Fig.4) by choosing “Toggle_Trace”. Otherwise, if user decide not to trace the branch with blue arrow, then choose “Toggle_Trace” to cancel the procedure.
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/3.png)
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/4.png)
 
 2.**Sperate_Branch**： The selected branch will be sperated from the initial tree and become an independent tree.
 
@@ -35,14 +35,14 @@ Single click on right mouse in visualization window, and choose “Choose_Line�
 6.**Smooth_Curve**: GTree automatically smoothed the selected branch, which adjusted the branch to the optimal position in the image. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6.4. 
 
 ### Operand: Node
-Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.3.6.1 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.3.6.1 right)
+Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.5 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.5 right)
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/4.png)
+![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/5.png)
 
-1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.3.6.2).
+1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.6).
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/1.png)
+![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/6.png)
 
-2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.3.6.4) to a new position (red square in Fig.3.6.4). After the operation, quit “Move_point” with shortcut key M.
+2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/2.png)
+![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png)
