@@ -5,46 +5,46 @@ corresponding local images which include the discrepant reconstructions. Based o
 
 #### Step 1 
 Import the brain dataset (“.mostd”) and the corresponding reconstructions (same as [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)). The brain-wide reconstructions (pink and green) are
-shown in the visualization window (Fig.3.5.1). In “Editor” interface (red arrow in Fig.3.5.1), the activate type of the reconstructions (tree 0 and tree 1) are shown. (red square in Fig.3.5.1)
+shown in the visualization window (Fig.1). In “Editor” interface (red arrow in Fig.1), the activate type of the reconstructions (tree 0 and tree 1) are shown. (red square in Fig.1)
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/1.png)
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/1.png)
 
 **Note**: if a tree reconstruction is in “active” mode, user can edit any neurite in the reconstruction. Otherwise, the reconstruction will only be saved or deleted as a whole tree structure.
 
 #### Step 2
-Choose one reconstruction and single click on right mouse, choose “Toggle Visible” (red square in Fig.3.5.2) to display or hide the chosen reconstruction.
+Choose one reconstruction and single click on right mouse, choose “Toggle Visible” (red square in Fig.2) to display or hide the chosen reconstruction.
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/2.png)
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/2.png)
 
 #### Step 3 
-Choose tree 0 in “active” status and single click on right mouse on “deactivated” tree 1, choose “Compare” (red arrow in Fig.3.5.3)
+Choose tree 0 in “active” status and single click on right mouse on “deactivated” tree 1, choose “Compare” (red arrow in Fig.3)
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/3.png)
+![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/3.png)
 
 #### Step 4 
-Apply parameters in “Radius” and “Threshold” for comparison of the two reconstructions (red squares in Fig.3.5.4). Then press “ok” button
+Apply parameters in “Radius” and “Threshold” for comparison of the two reconstructions (red squares in Fig.4). Then press “ok” button
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/4.png)
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/4.png)
 
 **Note** The comparison operation is based on the evaluation method in our previous article (Quan et.al. Nature Methods, 2016). “Radius” represents the distance between a point on one reconstruction and its nearest point on the other reconstruction, the unit of the “Radius” is “μm”; “Threshold” represents the number of consecutive points that are in the set radius. If the consecutive points in the radius are less than “Threshold” value, and this is one difference between two reconstructions. The default value of “Radius” and “Threshold” are “2” and “5”. User can set these two parameters based on the characteristics of their data.
 
 #### Step 5
-The differences between two reconstructions are listed in the check list (red square in Fig.3.5.5). 
+The differences between two reconstructions are listed in the check list (red square in Fig.5). 
 
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/5.png)
+![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/5.png)
 
 Furthermore, every difference can be vastly checked and edited under the following procedures.
 
-a.Choose an error in the check list. Single click on right mouse and click “Goto” (red arrow in Fig.3.4.8). GTree will show user the corresponding image sub-block and the reconstruction (Fig.3.4.9).
+a.Choose an error in the check list. Single click on right mouse and click “Goto” (red arrow in Fig.6). GTree will show user the corresponding image sub-block and the reconstruction (Fig.7).
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/6.png)
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/7.png)
+![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/6.png)
+![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/7.png)
 
 b.Edit the reconstruction errors in the current block. The specific edit operations can be seen in [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf) section 3.6.4
 
-c.Choose the revised error in the check list, Single click on right mouse and click “Toggle Check” to change the checking status. The status of the revised error is “yes” (red square in Fig.3.4.10).
+c.Choose the revised error in the check list, Single click on right mouse and click “Toggle Check” to change the checking status. The status of the revised error is “yes” (red square in Fig.8).
 
-![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/Quantifying/8.png)
+![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/Differences-Matching/8.png)
 
 #### Step 6
 After comparing the differences in the check list, user shall run step 4 again. And then, new differences will be listed in the check list. Check and revise those differences.
