@@ -39,7 +39,7 @@ Import HDF5 format data(“.h5” format):the same as [Single Image](https://git
 #### Step 5
 Input image range or enter interactive mode to set the image reading range. click the "Apply Read" button to import the target image data.
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/5.png)
+![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/4.png)
 
 **Note**: you can select the image range in advance.
 
