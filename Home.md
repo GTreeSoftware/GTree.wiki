@@ -15,4 +15,4 @@ GTree used Revised MIT LICENSE for academic research.
 
 ## Authorization Contact
 zhou_hang@hust.edu.cn 
-quantingwei@mail.hust.edu.cn
+quantingwei@hust.edu.cn
