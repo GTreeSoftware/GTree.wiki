@@ -1,9 +1,10 @@
 ## Publications
-1. T. Quan, T. Zheng, Z. Yang, W. Ding, S. Li, J. Li, H. Zhou, Q. Luo, H. Gong, S. Zeng, NeuroGPS: automated localization of neurons for brain circuits using L1 minimization model, Sci Rep, 3 (2013) 1414.
-2. T. Quan, J. Li, H. Zhou, S. Li, T. Zheng, Z. Yang, Q. Luo, H. Gong, S. Zeng, Digital reconstruction of the cell body in dense neural circuits using a spherical-coordinated variational model, Sci Rep, 4 (2014) 4970.
+1. T. Quan, T. Zheng, Z. Yang, W. Ding, S. Li, J. Li, H. Zhou, Q. Luo, H. Gong, S. Zeng, NeuroGPS: automated localization of neurons for brain circuits using L1 minimization model, Scientific Reports, 3 (2013) 1414.
+2. T. Quan, J. Li, H. Zhou, S. Li, T. Zheng, Z. Yang, Q. Luo, H. Gong, S. Zeng, Digital reconstruction of the cell body in dense neural circuits using a spherical-coordinated variational model, Scientific Reports, 4 (2014) 4970.
 3. T. Quan, H. Zhou, J. Li, S. Li, A. Li, Y. Li, X. Lv, Q. Luo, H. Gong, S. Zeng, NeuroGPS-Tree: automatic reconstruction of large-scale neuronal populations with dense neurites, Nature Methods, 13 (2016) 51-54.
 4. S. Li, H. Zhou, T. Quan, J. Li, Y. Li, A. Li, Q. Luo, H. Gong, S. Zeng, SparseTracer: the Reconstruction of Discontinuous Neuronal Morphology in Noisy Images, Neuroinformatics, 15 (2017) 133-149.
 5. H. Zhou, S. Li, X. Feng, J. Han, H. Kang, Y. Chen, Y. Li, J. Li, L. Su, A. Li, H. Gong, S. Zeng, T. Quan, Q. Luo, Advanced NeuroGPS-Tree: dense reconstruction of brain-wide neuronal population close to ground truth, bioRxiv, DOI 10.1101/223834(2017) 223834.
 6. H. Zhou, S. Li, T. Quan, S. Zeng, Fast Quantifying Discrepancies Between Brain-wide Neuron Reconstructions,  International Conference on Photonics & Imaging in Biology & Medicine, 2017.
-7. H. Zhou, R. Cai, T. Quan, S. Liu, S. Li, Q. Huang, A. Ertürk, S. Zeng, 3D high resolution generative deep-learning network for fluorescence microscopy imaging, Opt Lett, 45 (2020) 1695-1698.
+7. H. Zhou, R. Cai, T. Quan, S. Liu, S. Li, Q. Huang, A. Ertürk, S. Zeng, 3D high resolution generative deep-learning network for fluorescence microscopy imaging, Optics Letters, 45 (2020) 1695-1698.
 8. S. Li, T. Quan, H. Zhou, F. Yin, A. Li, L. Fu, Q. Luo, H. Gong, S. Zeng, Identifying Weak Signals in Inhomogeneous Neuronal Images for Large-Scale Tracing of Sparsely Distributed Neurites, Neuroinformatics, 2019.
+9. S. Li, T. Quan, H. Zhou, Q. Huang, T. Guan, Y. Chen, C. Xu, H. Kang, A. Li, L. Fu, Brain-Wide Shape Reconstruction of a Traced Neuron Using the Convex Image Segmentation Method, Neuroinformatics, DOI (2019) 1-20.
