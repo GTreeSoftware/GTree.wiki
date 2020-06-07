@@ -16,7 +16,7 @@
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
 * [Batch Trace](https://github.com/GTreeSoftware/GTree/wiki/Batch-Tracing)
-* Error screening
+* Error Checking
     * [Traversal check](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide)
     * [Differences Matching](https://github.com/GTreeSoftware/GTree/wiki/Differences-Matching)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
