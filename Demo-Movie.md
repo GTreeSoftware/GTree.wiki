@@ -1,2 +1,3 @@
 ## Demo Movie
+[Brain-wide tracing demo](https://github.com/GTreeSoftware/GTree/releases/tag/brain-wide-demo1.0)
 Preparing...
