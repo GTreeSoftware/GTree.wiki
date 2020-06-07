@@ -36,7 +36,7 @@ Set image range and obtain corresponding reconstruction:
 ![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/6.png)
 
 #### Step 4 
-Find the axon of the target neuron and enable the tracing tag on it. (red square in Fig.7; Yellow cicle in the right, there are blue arrow on the end of axon). Near cell body there are dendrites and axon. Axon can project to the far end and distribute in brain-wide. Dendrites are shorter than axon and just distribute near the cell body. Usually the contour of axon is more smooth than dendrites.
+Find the axon of the target neuron and enable the tracing tag on it. (red square in Fig.7; Yellow cicle in the right, there are blue arrow on the end of axon). Near cell body there are dendrites and axon. Axon can project to the far end and distribute in brain-wide. Dendrites are shorter than axon and just distribute near the cell body. Usually the contour of axon is smoother than dendrites.
 
 ![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/7.png)
 
