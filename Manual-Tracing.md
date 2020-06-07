@@ -13,8 +13,8 @@ If there is not other traced reconstruction, directly draw a new point following
 
 ### Draw a curve in 3D:
 1. Single click on right mouse and choose “Draw_Line” .
-2. Double click on left mouse near the end of the traced reconstruction (Fig.2) 
-3. rotate the image and double click on left mouse near the red line in Fig.2 .
+2. Double click on left mouse near the end of the traced reconstruction (Fig.2). A red auxiliary line will be generated.
+3. rotate the image and double click on left mouse near the red line in Fig.2. The new point is determined by the intersection of two red auxiliary lines. 
 4. Repeat the last two steps to generated traced point in 3D .
 5. Quit “Draw_Line” and the drawed lines is generated.
 
