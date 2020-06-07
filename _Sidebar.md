@@ -11,14 +11,14 @@
     * [Brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Brain-wide)
     * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing)
 * [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision)
-* [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
+* Error Checking
+    * [Traversal check](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide)
+    * [Differences Matching](https://github.com/GTreeSoftware/GTree/wiki/Differences-Matching)
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
 * [Batch Trace](https://github.com/GTreeSoftware/GTree/wiki/Batch-Tracing)
-* Error Checking
-    * [Traversal check](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide)
-    * [Differences Matching](https://github.com/GTreeSoftware/GTree/wiki/Differences-Matching)
+* [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 ## For Developers
 * [Thirdparty Library](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
