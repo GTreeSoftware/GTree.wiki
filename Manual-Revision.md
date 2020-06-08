@@ -28,9 +28,9 @@ Single click on right mouse in visualization window, and choose “Choose_Line�
 
 3.**Conj_Child_Curve**: Connect two separate neurites (end to end) to a single neurite.
 
-4.**Set_Head_As_Root**: Set the head node of the selected neurite’s head as the root of the current tree.
+4.**Set_Head_As_Root**: Set the head node of the selected neurite’s head as the root of the current tree. [Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
 
-5.**Set_Tail_As_Root**: Set the tail node of the selected neurite’s tail as the root of the current tree.
+5.**Set_Tail_As_Root**: Set the tail node of the selected neurite’s tail as the root of the current tree.[Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
 
 6.**Smooth_Curve**: GTree automatically smoothed the selected branch, which adjusted the branch to the optimal position in the image. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6.4. 
 
