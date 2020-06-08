@@ -21,7 +21,7 @@ Import corresponding reconstruction files: Click the “open” button in the re
 #### Step 3 
 Set image range and obtain corresponding reconstruction:
 
-**a**. Open “Image Range” (red square in Fig.4) in the left panel of GTree. Input x, y, z boundary coordinates of the region of interest(ROI). Then single click "Apply Read" to import the ROI.
+**a**. Open “Image Range” (red square in Fig.4) in the left panel of GTree. Input x, y, z boundary coordinates of the region of interest(ROI). Or enable interactive mode to adjust the handle box and the x, y, z boundary coordinates will be generated auotmatically. Then single click "Apply Read" to import the ROI.
 
 **Note 1** “Level” button displays the image in multiple resolution (from 1 to 8).
 
@@ -30,6 +30,7 @@ Set image range and obtain corresponding reconstruction:
 ![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/4.png)
 
 ![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/5.png)
+![brain-wide handle](https://github.com/GTreeSoftware/GTree/blob/master/images/brain-wide-handle.gif)
 
 **b**.Use [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization) and [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) Step 2 to obtain final reconstruction of the dendrites in current ROI.
 
