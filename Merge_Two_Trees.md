@@ -17,7 +17,7 @@ Fig.1
 <div align=left>
 
 #### Step 2 
-**Merge Trees**：Click the "" button in red square,and the selected trees will be merged.
+**Merge Trees**：Click the "Merge_2_Trees" button in red square,and the selected trees will be merged.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/8.png" alt="fig 2"/>
