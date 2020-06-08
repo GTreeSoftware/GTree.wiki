@@ -100,7 +100,7 @@ Edit the reconstruction in current ROI (see specific details in [Manual Tracing]
 Repeat step 5-6 till no more neurite reconstruction is needed (Fig.10).
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide10.png" alt="fig 10"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/10.png" alt="fig 10"/>
 
 Fig.10
 
