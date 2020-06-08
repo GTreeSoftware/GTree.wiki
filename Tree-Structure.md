@@ -45,10 +45,8 @@ Note: The root's parent node number is -1.
 #### Tree structure of neurites
 The structure of neurites is consistent with that of multi-branched trees. We can regard the neuron cell body as the root node of the multi-branch tree, and the branches as sub-nodes. We can label each branch and process the data. The following is an example of tree structure and a corresponding multi-branch tree.
 
-< center>
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
-< /center>
 
+<div align=center>![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
 
 Reference numeral 2 represents the entire purple branch.
 
