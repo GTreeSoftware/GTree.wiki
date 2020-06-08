@@ -73,7 +73,7 @@ Fig.6
 
 <div align=left>
 
-2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
+2.**Move_point**: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png" alt="fig 7"/>
