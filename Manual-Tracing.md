@@ -41,5 +41,6 @@ Fig.2
 Fig.3
 
 <div align=left>
+
 ### Smart semi-auto tracing:
 Enabling Smart semi-auto tracing, user can draw two points on the neurite and GTree will generate a curve between the two points. The curve fit the skeleton of neurite. This function is based on A-start algorithm and sensitive to the SNR. If the SNR of target image is low, it is suggested disabling this function. It is not encouraged to draw two points far away, which results in long time computation. 
