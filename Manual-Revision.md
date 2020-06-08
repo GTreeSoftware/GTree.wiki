@@ -81,3 +81,7 @@ Fig.6
 Fig.7
 
 <div align=left>
+
+3.**Recon_parent**:reconnect the selected node from its former parent node to a new parent node.
+
+**Note**: the selected node should not be the head node of a branch.
