@@ -58,9 +58,9 @@ We can express the structure of any neurite in the form of a multi-branched tree
 
 ![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/3.png)
 
-2.Enter Choose_Tree mode, we can choose every single tree which has tree structure. 
+2.Enter Choose_Branch mode. When selecting a neurite, the whole branch is seleceted. All of child neurites connected to currect selected neurite will be set as selected. 
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/4.png) 
+![fig 4](https://github.com/GTreeSoftware/GTree/blob/master/images/SelectBranch.png) 
 
 3.Tree structure reconstruction：We can use some functions such as [Set_Tree_Root](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root), Sperate_Branch(see [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision)), [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees) and [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) to change tree structure.
 
