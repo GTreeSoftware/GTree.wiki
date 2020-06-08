@@ -49,8 +49,6 @@ The structure of neurites is consistent with that of multi-branched trees. We ca
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png" width="60%" alt=""/>
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
-
 Fig.1
 
 <div align=left>
