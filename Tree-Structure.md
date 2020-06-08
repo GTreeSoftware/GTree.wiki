@@ -52,11 +52,11 @@ Reference numeral 2 represents the entire purple branch.
 We can express the structure of any neurite in the form of a multi-branched tree, and the label and depth of each branch are known information.
 
 #### Examples in GTree
-1.Yellow and blue squares represent points, green and red lines represent branches, and the entire data has tree structure.
+1.Enter Choose_Node mode. Yellow and blue squares represent points, green and red lines represent branches. User can modify the node in current selected neurite. Other neurites will not be changed.
 
 ![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/3.png)
 
-2.Enter Choose_Branch mode. When selecting a neurite, the whole branch is seleceted. All of child neurites connected to currect selected neurite will be set as selected. 
+2.Enter Choose_Branch mode. When selecting a neurite, the whole branch is seleceted. All of child neurites connected to currect selected neurite will be set as selected and operated. 
 
 ![fig 4](https://github.com/GTreeSoftware/GTree/blob/master/images/SelectBranch.png) 
 
