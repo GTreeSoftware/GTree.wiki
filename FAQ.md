@@ -10,4 +10,4 @@ A: We plan to build client/server connection between GTree and Python-Pytorch ra
 
 Q: Will linux version continue to develop?
 
-A: Due to the public health emergency in China, we have to work from home. We have Windows laptop computer to continue developing GTree Windows version, but lack of linux server. The linux release will be delayed.
+A: Due to the public health emergency, we have to work from home. We have Windows laptop computer to continue developing GTree Windows version, but lack of linux server. The linux release will be delayed.
