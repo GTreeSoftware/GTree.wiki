@@ -54,7 +54,7 @@ We can express the structure of any neurite in the form of a multi-branched tree
 #### Examples in GTree
 1.Enter Choose_Node mode. Yellow and blue squares represent points, green and red lines represent branches. User can modify the node in current selected neurite. Other neurites will not be changed.
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/3.png)
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/3.png)
 
 2.Enter Choose_Branch mode. When selecting a neurite, the whole branch is seleceted. All of child neurites connected to currect selected neurite will be set as selected and operated, according to the tree structure of the neuron. 
 
