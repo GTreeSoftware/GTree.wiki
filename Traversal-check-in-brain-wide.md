@@ -10,7 +10,7 @@ Navigate the reconstruction:
 1.Single click on "Editor" and then click on “start traverse” button (red square in Fig 1). GTree will automatically set the start position around soma area (red arrow in Fig 2).
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/tree/master/Differences-Matching/1.png" alt="fig 1"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Differences-Matching/1.png" alt="fig 1"/>
 
 Fig.1
 
