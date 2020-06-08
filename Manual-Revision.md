@@ -3,7 +3,12 @@
 ### Operand: Tree
 Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.1). Single click on left mouse on the selected tree, and toggle "Toggle_Active" context button by right clicking. The active neurite is highlighted in green while deactive trees are in pink. Only active tree in green can be revised.
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/1.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/1.png" alt="fig 1"/>
+
+Fig.1
+
+<div align=left>
 
 1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.2).
 
