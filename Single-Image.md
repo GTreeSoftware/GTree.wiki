@@ -9,19 +9,33 @@ Import image stack: Click the “open” button in the red square shown as below
 
 **Note 2** The video memory of the user’s computer determines the maximum image size that can be imported and visualized.
 
-![image 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/1.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/8.png" alt="fig 1"/>
 
+Fig.1
+
+<div align=left>
 
 ### Step 2 
 Input the corresponding image resolution, then click “accept” button.
 
 **Note** the image resolution is determined by the imaging system you applied to acquire image stacks.
 
-![image 2](https://github.com/GTreeSoftware/GTree/blob/master/images/resolution.jpg)
+<div align=center>
+<img src="https://github.com/GTreeSoftware/GTree/blob/master/images/resolution.jpg" alt="fig 2"/>
+
+Fig.2
+
+<div align=left>
 
 The imported image stack can be visualized, which is shown as below.
 
-![image 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/3.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/9.png" alt="fig 3"/>
+
+Fig.3
+
+<div align=left>
 
 ### Step 3
 If there are somas, localiza somas automatically or manually.(see [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)).
@@ -32,16 +46,32 @@ Modify the binary threshold and click preview button. Check whether the binary s
 ### Step 5 
 Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square shown as below. 
 
-![image 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/5.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/10.png" alt="fig 4"/>
+
+Fig.4
+
+<div align=left>
 
 The automatic neuron tracing results are shown as below.
 
-![image 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/6.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/11.png" alt="fig 5"/>
+
+Fig.5
+
+<div align=left>
 
 ### Step 6 
 Although there is no soma, tracing operation can still be processed.
 
-![single-trace](https://github.com/GTreeSoftware/GTree/blob/master/images/single-trace.gif)
+<div align=center>
+<img src="https://github.com/GTreeSoftware/GTree/blob/master/images/single-trace.gif" alt="fig 6"/>
+
+Fig.6
+
+<div align=left>
+
 
 
 
