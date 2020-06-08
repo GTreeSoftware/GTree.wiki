@@ -16,3 +16,8 @@ GTree used Revised MIT LICENSE for academic research.
 ## Authorization Contact
 zhou_hang@hust.edu.cn 
 quantingwei@hust.edu.cn
+
+## Discussion Forums
+* [Help Discussion Forum](https://www.nitrc.org/forum/?group_id=1442)
+* [Bug Tracking](https://www.nitrc.org/tracker/?group_id=1442)
+* [Feature Request](https://www.nitrc.org/tracker/?group_id=1442)
