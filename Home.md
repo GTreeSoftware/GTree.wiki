@@ -21,3 +21,6 @@ quantingwei@hust.edu.cn
 * [Help Discussion Forum](https://www.nitrc.org/forum/?group_id=1442)
 * [Bug Tracking](https://www.nitrc.org/tracker/?group_id=1442)
 * [Feature Request](https://www.nitrc.org/tracker/?group_id=1442)
+
+### Tip
+Due to the public health emergency in China, we have to work from home. We have Windows laptop computer to continue developing GTree Windows version, but lack of linux server. The linux release will be delayed.
