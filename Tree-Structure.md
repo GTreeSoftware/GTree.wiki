@@ -36,10 +36,8 @@ In swc files, information such as annotation is usually added in the first few l
         <td>Parent node number</td>
       </tr>
     </table>
-The following is an example and the root's parent node number is -1.
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/1.png)
-
+Note: The root's parent node number is -1.
 
 #### Resolution
  The unit of the swc files imported in GTree is micrometer (um) defaultly, instead of voxel. For example, we have a image of which the size is 100x100x100 voxels, and the voxel resolution is 0.5x0.5x1 um/voxel. It means that the space size of the image is  50x50x100 um. The coordination bounding box of corresponding swc file is [50,50,100].
