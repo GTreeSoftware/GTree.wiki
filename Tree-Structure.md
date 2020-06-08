@@ -56,7 +56,6 @@ The structure of neurites is consistent with that of multi-branched trees. We ca
     padding: 2px;">这里输入题注</div>
 </center>
 
-
 Reference numeral 2 represents the entire purple branch.
 
 We can express the structure of any neurite in the form of a multi-branched tree, and the label and depth of each branch are known information.
