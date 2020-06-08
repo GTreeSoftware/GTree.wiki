@@ -46,3 +46,5 @@ Single click on right mouse in visualization window, and choose “Choose_Node�
 2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
 
 ![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png)
+
+![move_point](https://github.com/GTreeSoftware/GTree/blob/master/images/move_point.gif)
