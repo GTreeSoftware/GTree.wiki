@@ -45,7 +45,7 @@ Note: The root's parent node number is -1.
 #### Tree structure of neurites
 The structure of neurites is consistent with that of multi-branched trees. We can regard the neuron cell body as the root node of the multi-branch tree, and the branches as sub-nodes. We can label each branch and process the data. The following is an example of tree structure and a corresponding multi-branch tree.
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/2.png)
+![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
 
 Reference numeral 2 represents the entire purple branch.
 
@@ -54,11 +54,11 @@ We can express the structure of any neurite in the form of a multi-branched tree
 #### Examples in GTree
 1.Enter Choose_Node mode. Yellow and blue squares represent points, green and red lines represent branches. User can modify the node in current selected neurite. Other neurites will not be changed.
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/3.png)
+![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure2/3.png)
 
 2.Enter Choose_Branch mode. When selecting a neurite, the whole branch is seleceted. All of child neurites connected to currect selected neurite will be set as selected and operated, according to the tree structure of the neuron. 
 
-![fig 4](https://github.com/GTreeSoftware/GTree/blob/master/images/SelectBranch.png) 
+![fig 3](https://github.com/GTreeSoftware/GTree/blob/master/images/SelectBranch.png) 
 
 3.Tree structure reconstruction：We can use some functions such as [Set_Tree_Root](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root), Sperate_Branch(see [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision)), [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees) and [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) to change tree structure.
 
