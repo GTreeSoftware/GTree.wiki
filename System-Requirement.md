@@ -31,3 +31,9 @@ configurations of computing system are listed in the following table.
   </tr>
 </table>
 The laptop with the above configurations is also suitable for running GTree.
+
+### Windows C++ support
+Download and install “Microsoft VC++ redistribution 2013 x64” for old GTree while “Microsoft
+VC++ redistribution 2017 x64” for new GTree version. 
+
+![vs2017](https://github.com/GTreeSoftware/GTree/blob/master/images/vs2017.jpg)
