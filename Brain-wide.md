@@ -42,7 +42,9 @@ Find the axon of the target neuron and enable the tracing tag on it. (red square
 ![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/7.png)
 
 #### Step 5
-Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI
+Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI. User can also select a neurite and trace it at brain-wide.
+
+![continue-trace](https://github.com/GTreeSoftware/GTree/blob/master/images/continue-trace.gif)
 
 #### Step 6 
 Edit the reconstruction in current ROI (see specific details in [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) and [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision))
