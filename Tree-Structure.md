@@ -47,6 +47,7 @@ The structure of neurites is consistent with that of multi-branched trees. We ca
 
 
 <div align=center>
+
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/tree%20structure/2.png)
 
 Reference numeral 2 represents the entire purple branch.
