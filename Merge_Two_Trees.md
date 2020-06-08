@@ -10,7 +10,7 @@ The results of automatic tracking include errors in connection relationships suc
 Merge function can be performed under the conditions shown in the following figure(the green line is the first selected tree and the pink one is the second).
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/4.png" alt="fig 1"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/7.png" alt="fig 1"/>
 
 Fig.1
 
@@ -20,14 +20,14 @@ Fig.1
 **Merge Trees**：Click the "" button in red square,and the selected trees will be merged.
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/5.png" alt="fig 2"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/7.png" alt="fig 2"/>
 
 Fig.2
 
 <div align=left>
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/6.png" alt="fig 3"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/9.png" alt="fig 3"/>
 
 Fig.3
 <div align=left>
