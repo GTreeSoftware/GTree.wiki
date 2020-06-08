@@ -5,18 +5,33 @@
 #### Step 1 
 Import image stack: Click the “open” button in the red square to import large volume image stack (mostly over 3GB, “.mostd” format).
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/1.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/1.png" alt="fig 1"/>
+
+Fig.1
+
+<div align=left>
 
 #### Step 2 
 Import corresponding reconstruction files: Click the “open” button in the red square (Fig.2) to import reconstruction files (a *.sta file or a series of swc files).
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/2.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/2.png" alt="fig 2"/>
+
+Fig.2
+
+<div align=left>
 
 **Note**： if it is the first time you reconstruct the image, you can leave the “Stack Path” empty, then apply step 3 to obtain corresponding reconstruction.
 
 **Note**： the “.sta” file records the storage path of the reconstruction. If you change the name or location of the reconstruction (“.swc” file), you should also revise the corresponding “.sta” file. Change the path shown in red square (Fig.3) to the current path.
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/3.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/3.png" alt="fig 3"/>
+
+Fig.3
+
+<div align=left>
 
 #### Step 3 
 Set image range and obtain corresponding reconstruction:
@@ -27,32 +42,69 @@ Set image range and obtain corresponding reconstruction:
 
 **Note 2** The ROI should include soma of the target neuron(red arrow in Fig.5).
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/4.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/4.png" alt="fig 4"/>
 
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/5.png)
-![brain-wide handle](https://github.com/GTreeSoftware/GTree/blob/master/images/brain-wide-handle.gif)
+Fig.4
+
+<div align=left>
+
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/5.png" alt="fig 5"/>
+
+Fig.5
+
+<div align=left>
+
+<div align=center>
+<img src="https://github.com/GTreeSoftware/GTree/blob/master/images/brain-wide-handle.gif" alt="brain-wide handle"/>
+
+Fig.6
+
+<div align=left>
+
 
 **b**.Use [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization) and [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) Step 2 to obtain final reconstruction of the dendrites in current ROI.
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/6.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/7.png" alt="fig 7"/>
+
+Fig.7
+
+<div align=left>
 
 #### Step 4 
-Find the axon of the target neuron and enable the tracing tag on it. (red square in Fig.7; Yellow cicle in the right, there are blue arrow on the end of axon). Near cell body there are dendrites and axon. Axon can project to the far end and distribute in brain-wide. Dendrites are shorter than axon and just distribute near the cell body. Usually the contour of axon is smoother than dendrites.
+Find the axon of the target neuron and enable the tracing tag on it. (red square in Fig.8; Yellow cicle in the right, there are blue arrow on the end of axon). Near cell body there are dendrites and axon. Axon can project to the far end and distribute in brain-wide. Dendrites are shorter than axon and just distribute near the cell body. Usually the contour of axon is smoother than dendrites.
 
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/7.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/8.png" alt="fig 8"/>
+
+Fig.8
+
+<div align=left>
 
 #### Step 5
 Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI. User can also select a neurite and trace it at brain-wide.
 
-![continue-trace](https://github.com/GTreeSoftware/GTree/blob/master/images/continue-trace.gif)
+<div align=center>
+<img src="https://github.com/GTreeSoftware/GTree/blob/master/images/continue-trace.gif" alt="continue-trace"/>
+
+Fig.9
+
+<div align=left>
 
 #### Step 6 
 Edit the reconstruction in current ROI (see specific details in [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing) and [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision))
 
 #### Step 7 
-Repeat step 5-6 till no more neurite reconstruction is needed (Fig.8).
+Repeat step 5-6 till no more neurite reconstruction is needed (Fig.10).
 
-![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/wide/8.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide10.png" alt="fig 10"/>
+
+Fig.10
+
+<div align=left>
 
 **Note**： GTree also allows you to check and revise the brain-wide scale reconstruction in [Traversal check in brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide).
 
