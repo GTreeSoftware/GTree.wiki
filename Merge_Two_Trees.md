@@ -20,7 +20,7 @@ Fig.1
 **Merge Trees**：Click the "" button in red square,and the selected trees will be merged.
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/7.png" alt="fig 2"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/merge/8.png" alt="fig 2"/>
 
 Fig.2
 
