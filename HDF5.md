@@ -24,13 +24,29 @@ for i in range(0, m):
 #### Step 2
 Open GTree software and use creat HDF5 function：click “Creat HDF5” button in the red square.
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/1.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/HDF5/1.png" alt="fig 1"/>
+
+Fig.1
+
+<div align=left>
 
 #### Step 3
 Click the “Select Tiff” button and import the whole obtained pictures in step 1.
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/2.png)
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/3.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/HDF5/2.png" alt="fig 2"/>
+
+Fig.2
+
+<div align=left>
+
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/HDF5/3.png" alt="fig 3"/>
+
+Fig.3
+
+<div align=left>
 
 #### Step 4
 Import HDF5 format data(“.h5” format):the same as [Single Image](https://github.com/GTreeSoftware/GTree/wiki/Single-Image) step 1. 
@@ -39,7 +55,13 @@ Import HDF5 format data(“.h5” format):the same as [Single Image](https://git
 #### Step 5
 Input image range or enter interactive mode to set the image reading range. click the "Apply Read" button to import the target image data.
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/HDF52/4.png)
+
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/HDF5/4.png" alt="fig 4"/>
+
+Fig.4
+
+<div align=left>
 
 **Note**: you can select the image range in advance.
 
