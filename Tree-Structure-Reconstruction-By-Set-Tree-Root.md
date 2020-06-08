@@ -3,30 +3,65 @@ GTree provides set tree root function to reorganize tree structure of tracked da
 #### Step 1
 **Show root**: Press shortcut key “G” to enter **Choose_Tree** mode and active the tree you want to reorganize tree structure. Then press the "Show_Root" button in the red square(fig 1), the root of the actived tree(green lines) is shown by a red solid circle(fig 2).
 
-![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/1.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/1.png" width="60%" alt="fig 1"/>
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/2.png)
+Fig.1
+
+<div align=left>
+
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/2.png" width="60%" alt="fig 2"/>
+
+Fig.2
+
+<div align=left>
 
 #### Step 2
 **Reset root**: Press shortcut key “C” to enter **Choose_Branch** mode and choose the branch that contains the point you want to set as root. Then press the "Set_Head_As_Root" or "Set_Tail_As_Root" button in the red square to reorganize tree structure.
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/3.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/3.png" width="60%" alt="fig 3"/>
+
+Fig.3
+
+<div align=left>
 
 #### Step 3
 **Observe the new root**：Press the "Show_Root" button and the new root is shown by a red solid circle.
 
-The following is the result of Set_Head_As_Root(Fig.4) and Set_Tail_As_Root(Fig.5).
+The following is the result of Set_Head_As_Root(Fig.4 left) and Set_Tail_As_Root(Fig.4 right).
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/4.png)
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/5.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/4.png" width="60%" alt="fig 4"/>
+
+Fig.4
+
+<div align=left>
 
 #### Note1: The change of root node is accompanied by the change of tree structure. The saved swc files will also change.
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/6.png)
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/7.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/5.png" width="60%" alt="fig 5"/>
+
+Fig.5
+
+<div align=left>
+
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/6.png" width="60%" alt="fig 6"/>
+
+Fig.6
+
+<div align=left>
 
 #### Note2 : Swc format file change correspondingly
 
-![fig 8](https://github.com/tofukuai/GTree-figures/blob/master/figures/reorganization2/8.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Set%20Tree%20Root/7.png" width="60%" alt="fig 7"/>
+
+Fig.7
+
+<div align=left>
 
 
