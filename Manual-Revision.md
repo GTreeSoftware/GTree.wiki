@@ -12,7 +12,12 @@ Fig.1
 
 1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.2).
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/2.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/2.png" alt="fig 2"/>
+
+Fig.2
+
+<div align=left>
 
 2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
 
@@ -23,11 +28,21 @@ Fig.1
 ### Operand: Branch
 Single click on right mouse in visualization window, and choose “Choose_Line” (red arrow in Fig.3). Single click on left mouse on the selected neurite (branch), the neurite is highlighted in red.
 
-![fig 3](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/3.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/3.png" alt="fig 3"/>
+
+Fig.3
+
+<div align=left>
 
 1.**Toggle_Trace**: User can decide whether to trace the selected branch or not. If the current branch is selected to be traced, a blue arrow is shown (yellow circle in Fig.4) by choosing “Toggle_Trace”. Otherwise, if user decide not to trace the branch with blue arrow, then choose “Toggle_Trace” to cancel the procedure.
 
-![fig 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/4.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/4.png" alt="fig 4"/>
+
+Fig.4
+
+<div align=left>
 
 2.**Sperate_Branch**： The selected branch will be sperated from the initial tree and become an independent tree.
 
@@ -42,12 +57,27 @@ Single click on right mouse in visualization window, and choose “Choose_Line�
 ### Operand: Node
 Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.5 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.5 right)
 
-![fig 5](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/5.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/5.png" alt="fig 5"/>
+
+Fig.5
+
+<div align=left>
 
 1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.6).
 
-![fig 6](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/6.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/6.png" alt="fig 6"/>
+
+Fig.6
+
+<div align=left>
 
 2.Move_point: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
 
-![fig 7](https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png)
+<div align=center>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png" alt="fig 7"/>
+
+Fig.7
+
+<div align=left>
