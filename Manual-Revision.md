@@ -85,7 +85,7 @@ Fig.7
 3.**Recon_parent**:reconnect the selected node from its former parent node to a new parent node.
 
 <div align=center>
-<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/recon_parent.gif" alt="fig 8"/>
+<img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/recon_parent.gif" width="40%" alt="fig 8"/>
 
 Fig.8
 
