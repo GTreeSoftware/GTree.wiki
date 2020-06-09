@@ -1,4 +1,4 @@
-1. Update code comments based on Doxygen
+1. Update code comments based on rules such like Doxygen
 
 It is a time consuming work, we will release later.
 
