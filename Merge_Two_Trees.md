@@ -32,7 +32,7 @@ Fig.2
 Fig.3
 <div align=left>
 
-**Note**:If the distance between the root of the first selected tree and the second selected tree exceeds the threshold, merge function will fail. As shown in the following figure.
+**Note**: If the distance between the root of the first selected tree and the second selected tree exceeds the threshold, merge function will fail(Fig.4). 
 
 <div align=left>
 
