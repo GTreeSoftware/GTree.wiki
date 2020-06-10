@@ -72,7 +72,8 @@ Fig.6
 
 <div align=left>
 
-
+### Step 7
+User can click File menu-->OpenTree and import multiple swc files or one sta file to visualize the traced results.
 
 
 
