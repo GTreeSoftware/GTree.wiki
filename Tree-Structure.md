@@ -1,7 +1,7 @@
 GTree saves the tracing result as swc format file, and the neuron has tree structure which is consistent with swc format file.
 
 #### Swc format file instruction
-In swc files, information such as annotation is usually added in the first few lines, and the annotation begin with "#". The annotation information is followed by a series of point data, and each row is the information of one point. Each point has seven parameters， they are n,type,x,y,z,radius and parent.
+In swc files, information such as annotation may be added in the first few lines, and the annotation begin with "#". The annotation information is followed by a series of point data, and each row is the information of one point. Each point has seven parameters， they are n,type,x,y,z,radius and parent.
 
 <table>
       <tr>
