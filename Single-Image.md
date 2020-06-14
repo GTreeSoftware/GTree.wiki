@@ -5,9 +5,9 @@ GTree’s trace module automatically provides initial reconstruction of local ne
 ### Step 1 
 Import image stack: Click the “open” button in the red square shown as below to import image stack (8-bit or 16-bit gray-scale, “.tif” format).
 
-**Note 1** For best visualizing, the size of the image stack should be no more than 2000 voxel in each dimension (x, y and z).
+**Note 1**: For best visualizing, the size of the image stack should be no more than 2000 voxel in each dimension (x, y and z).
 
-**Note 2** The video memory of the user’s computer determines the maximum image size that can be imported and visualized.
+**Note 2**: The video memory of the user’s computer determines the maximum image size that can be imported and visualized.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/8.png" alt="fig 1"/>
@@ -19,7 +19,7 @@ Fig.1
 ### Step 2 
 Input the corresponding image resolution, then click “accept” button.
 
-**Note** the image resolution is determined by the imaging system you applied to acquire image stacks.
+**Note**: the image resolution is determined by the imaging system you applied to acquire image stacks.
 
 <div align=center>
 <img src="https://github.com/GTreeSoftware/GTree/blob/master/images/resolution.jpg" alt="fig 2"/>
@@ -41,10 +41,10 @@ Fig.3
 If there are somas, localiza somas automatically or manually.(see [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)).
 
 ### Step 4 
-Modify the binary threshold and click preview button. Check whether the binary segmentation result is best.
+Modify the binary threshold and click "Preview" button. Check whether the binary segmentation result is best.
 
 ### Step 5 
-Automatic reconstruction: Single click on “NGTree” button in the Tool bar, and then Single click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square shown as below. 
+Automatic reconstruction: Click on “NGTree” button in the tool bar, and then Click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square shown as below. 
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/single%20image/10.png" alt="fig 4"/>
@@ -73,7 +73,7 @@ Fig.6
 <div align=left>
 
 ### Step 7
-User can click File menu-->OpenTree and import multiple swc files or one sta file to visualize the traced results.
+User can click menu "File", "OpenTree" button and import multiple swc files or one sta file to visualize the traced results.
 
 
 
