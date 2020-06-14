@@ -10,7 +10,7 @@ Fig.1
 
 <div align=left>
 
-1.**Show_Root**: Display the root node of the current tree (red arrow in Fig.2).
+1. **Show_Root**: Display the root node of the current tree (red arrow in Fig.2).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/2.png" alt="fig 2"/>
@@ -19,9 +19,9 @@ Fig.2
 
 <div align=left>
 
-2.**Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
+2. **Toogle_active**: Set the chosen tree to “active” or “deactivate”. If the current tree is “active”, user can edit the any node or branch of it. Otherwise, the deactivate tree can only be operate as “tree”.
 
-3.**Merge_2_Trees**：If a distance between the root node of a tree and a branch of another tree is less than 2-3 voxels. The branch can be assigned to the former tree. As a result, two trees are merged as a single tree(see [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees)).
+3. **Merge_2_Trees**：If a distance between the root node of a tree and a branch of another tree is less than 2-3 voxels. The branch can be assigned to the former tree. As a result, two trees are merged as a single tree(see [Merge_2_Trees](https://github.com/GTreeSoftware/GTree/wiki/Merge_Two_Trees)).
 
 
 
@@ -35,7 +35,7 @@ Fig.3
 
 <div align=left>
 
-1.**Toggle_Trace**: User can decide whether to trace the selected branch or not. If the current branch is selected to be traced, a blue arrow is shown (yellow circle in Fig.4) by choosing “Toggle_Trace”. Otherwise, if user decide not to trace the branch with blue arrow, then choose “Toggle_Trace” to cancel the procedure.
+1. **Toggle_Trace**: User can decide whether to trace the selected branch or not. If the current branch is selected to be traced, a blue arrow is shown (yellow circle in Fig.4) by choosing “Toggle_Trace”. Otherwise, if user decide not to trace the branch with blue arrow, then choose “Toggle_Trace” to cancel the procedure.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/4.png" alt="fig 4"/>
@@ -44,15 +44,15 @@ Fig.4
 
 <div align=left>
 
-2.**Sperate_Branch**： The selected branch will be sperated from the initial tree and become an independent tree.
+2. **Sperate_Branch**： The selected branch will be sperated from the initial tree and become an independent tree.
 
-3.**Conj_Child_Curve**: Connect two separate neurites (end to end) to a single neurite.
+3. **Conj_Child_Curve**: Connect two separate neurites (end to end) to a single neurite.
 
-4.**Set_Head_As_Root**: Set the head node of the selected neurite’s head as the root of the current tree. [Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
+4. **Set_Head_As_Root**: Set the head node of the selected neurite’s head as the root of the current tree. [Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
 
-5.**Set_Tail_As_Root**: Set the tail node of the selected neurite’s tail as the root of the current tree.[Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
+5. **Set_Tail_As_Root**: Set the tail node of the selected neurite’s tail as the root of the current tree.[Details](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure-Reconstruction-By-Set-Tree-Root)
 
-6.**Smooth_Curve**: GTree automatically smoothed the selected branch, which adjusted the branch to the optimal position in the image. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6.4. 
+6. **Smooth_Curve**: GTree automatically smoothed the selected branch, which adjusted the branch to the optimal position in the image. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6.4. 
 
 ### Operand: Node
 Single click on right mouse in visualization window, and choose “Choose_Node” (red arrow in Fig.5 left). The neurite in the reconstruction will displayed as a series of blue node, single click on left mouse to select one node, which is highlighted in yellow (yellow circle in Fig.5 right)
@@ -64,7 +64,7 @@ Fig.5
 
 <div align=left>
 
-1.**Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.6).
+1. **Show_position**: show node’s coordinate in the image (global means the coordinate in the large volume dataset, local means the coordinate in a sub-block from the large volume dataset), node’s position in the tree structure (layer id and branch number), signal intensity value (see Fig.6).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/6.png" alt="fig 6"/>
@@ -73,7 +73,7 @@ Fig.6
 
 <div align=left>
 
-2.**Move_point**: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
+2. **Move_point**: pin the middle mouse and move the selected node (yellow square in Fig.7) to a new position (red square in Fig.7). After the operation, quit “Move_point” with shortcut key M.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/Manual-Revision/7.png" alt="fig 7"/>
@@ -82,7 +82,7 @@ Fig.7
 
 <div align=left>
 
-3.**Recon_parent**:reconnect the selected node from its former parent node to a new parent node.
+3. **Recon_parent**:reconnect the selected node from its former parent node to a new parent node.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/figures/other%20function/recon_parent.gif" width="60%" alt="fig 8"/>
