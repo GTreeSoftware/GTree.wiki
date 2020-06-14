@@ -1,7 +1,7 @@
 # Welcome to the GTree wiki!
 
 ## Introduction
-Global Tree Reconstruction System (GTree) software is an fast, cross-platform (Windows, Linux) and freely available neuronal image visulization & analysis software for neuroscience academic research. GTree can reconstruct neuronal population from single image or TB-size brain-wide image stacks precisely. GTree is also an powerful integrated software including soma localization, automatic/manual neuron tracing, neurite shape reconstruction and manual revision functions, etc. A laptop and a mobile hard disk with the capacity of tens of TBs are only required in the brain-wide reconstruction with GTree.
+Global Tree Reconstruction System (GTree) is an fast, cross-platform (Windows, Linux) and freely available neuronal image visualization & analysis software for neuroscience academic research. GTree can reconstruct neuronal population from single image or TB-size brain-wide image stacks precisely. GTree is also an powerful integrated software including soma localization, automatic/manual neuron tracing, neurite shape reconstruction and manual revision functions, etc. A laptop and a mobile hard disk with the capacity of tens of TBs are only required in the brain-wide reconstruction with GTree.
 
 The detailed installation and usage instructions can be found in Wiki. For any questions, feedback and comments in the usage of GTree, please contact the authors. (Github project collaborators' Email addresses are valid)
 
