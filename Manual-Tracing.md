@@ -1,7 +1,7 @@
 GTree provides draw mode to draw the neuron fibers. There are two modes：2D and 3D.
 
 ### Create curve: 
-If there is not other traced reconstruction, directly draw a new point following the below intruction. GTree will create a new curve. If there are traced reconstructions and one traced curve is set as active, user can just draw a new point near the end of the traced reconstruction. If user want to create a new curve, set the current active curve as deactive from Tree mode context menu by right clicking mouse.
+If there is no other traced reconstruction, directly draw a new point following the below instruction. GTree will create a new curve. If there are traced reconstructions and one traced curve is set as active, user can just draw a new point near the end of the traced reconstruction. If user want to create a new curve, set the current active curve as deactive by right clicking and clicking "Toggle_Active" button after entering "Choose_Tree" mode.
 
 ### Draw a curve in 2D: 
 1. Single click on right mouse and choose “2DView” .
@@ -31,7 +31,7 @@ Fig.2
 
 <div align=left>
 
-**Note 1**: When draw line, the first manually traced point should be close to the end of automatically traced line. If you want to undo your manual tracing, press key “U”.
+**Note 1**: When drawing line, the first manually traced point should be close to the end of automatically traced line. If you want to undo your manual tracing, press key “U”.
 
 **Note 2**: The “Draw_Line” operation can be helpful when confronted with the problem that the automated tacing cannot successfully tracing such as a prompt in Fig.3.
 
