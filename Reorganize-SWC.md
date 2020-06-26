@@ -1,4 +1,4 @@
-## Reorganize SWC
+## SWC Reorganization
 
 #### Background
 GTree reconstruct the neuron tree in tree topology and save each neuron tree data into corresponding SWC file. A SWC file just contains one neuron tree. This strategy is suitable for subsequent analysis.
@@ -10,7 +10,7 @@ However, some existed neuron reconstruction tools export multiple neuron reconst
 We provide Python script ( [Download](https://github.com/GTreeSoftware/GTree/blob/master/ReorganizeSWC/BreakAndClusterOtherSwc.py) ) to separate neuron reconstruction results in one SWC file. User can modify the Python script file and set the target directory which contains the target SWC files, and the prefix name of the saved SWC files. The Python script will make new directory under the target directory and save the separated neuron reconstruction results into multiple SWC files.
 
 
-#### Reorganise tree topology
+#### Reorganise Tree Topology of SWC
 
 Continue...
 
