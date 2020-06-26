@@ -3,7 +3,7 @@
 #### Background
 GTree reconstruct the neuron tree in tree topology and save each neuron tree data into corresponding SWC file. A SWC file just contains one neuron tree. This strategy is suitable for subsequent analysis.
 
-However, some existed neuron reconstruction tools export multiple neuron reconstruction results into one SWC file. And more, these tools do not reorganise the neuron reconstruction data into tree topology. The order of traced skeletons and connection information are chaotic. **GTree cannot import this type of SWC files and will report an error.**
+However, some existed neuron reconstruction tools export multiple neuron reconstruction results into one SWC file. And more, these tools do not reorganise the neuron reconstruction data into tree topology. The order of traced skeletons and connection information are chaotic. And there may be large gaps between the connected traced skeletons in SWC files exported by some existed neuron reconstruction tools. **GTree cannot import this type of SWC files and will report an error.**
 
 #### Seperate Neuron Tree
 
