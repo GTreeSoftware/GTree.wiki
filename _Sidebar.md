@@ -19,6 +19,7 @@
     * [HDF5](https://github.com/GTreeSoftware/GTree/wiki/HDF5)
 * [Batch Tracing](https://github.com/GTreeSoftware/GTree/wiki/Batch-Tracing)
 * [Shape Reconstruction](https://github.com/GTreeSoftware/GTree/wiki/Shape-Reconstruction)
+* [SWC Reorganization](https://github.com/GTreeSoftware/GTree/wiki/Reorganize-SWC)
 * [Shortcut Key](https://github.com/GTreeSoftware/GTree/wiki/Shortcut-Key)
 * [TODO](https://github.com/GTreeSoftware/GTree/wiki/TODO)
 ## For Developers
