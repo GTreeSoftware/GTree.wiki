@@ -14,7 +14,7 @@ We provide Python script ( [Download](https://github.com/GTreeSoftware/GTree/blo
 Continue...
 
 #### Other
-Some existed neuron reconstruction tools export SWC files in chaotic order(Fig 1). We suggest importing the SWC files into Amira software and saving as new SWC files. The exported SWC files will be rebuild according to SWC criterion.
+Some existed neuron reconstruction tools export SWC files in chaotic order(Fig 1). We suggest importing the SWC files into Amira software and saving as new SWC files. The exported SWC files will be rebuilt according to SWC criterion.
 
 ![Chaotic order in swc](https://github.com/GTreeSoftware/GTree/blob/master/images/chaoticswc.jpg)
 
