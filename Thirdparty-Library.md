@@ -51,7 +51,7 @@ zlib/1.2.11@conan/stable
 6. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library to other directory for better management.
 
 ### Other
-1. Conan download static library default. In older version of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in ProjectPropertiesC/C++PreprocessorPreprocessor Definitions. In latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
+1. Conan downloads static library default. In older version of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in Project->Properties->C/C++->Preprocessor->Preprocessor Definitions. In latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
 2. Boost, PCL, GLOG libraries are removed from 1.0.4 version.
 3. Tree.hh can be downloaded from http://tree.phi-sci.com/.
 4. Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
