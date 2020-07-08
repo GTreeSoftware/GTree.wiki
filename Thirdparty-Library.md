@@ -48,7 +48,7 @@ zlib/1.2.11@conan/stable
 ```
 
 5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better Release package management.
-6. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding debug library to other directory for better Debug package management. Please note that debug and release packages should be saved in different directories.
+6. [Optional, if need debug project] Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding debug library to other directory for better Debug package management. Please note that debug and release packages should be saved in different directories.
 
 ### Other
 1. Conan downloads static library default. In older version of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in Project->Properties->C/C++->Preprocessor->Preprocessor Definitions. In latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
