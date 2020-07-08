@@ -4,4 +4,5 @@ Q: Error information "error in GenerateDendritePopulation" pop-up after automati
 
 A: This error information means that GTree cannot reorganise the traced neurites into completed neuron with tree structure. This often happens when tracing high density neuronal images. We guess that tree structure of target neuron is broken in high density neuronal image. We will address it later. If needed we can also provide GTree which does not reorganise neuron tree structure and only output traced neurites.
 
-Q: Continue..
+Q: Cannot run GTree.exe, showing "cannot find VCOMP140.dll".
+A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max...
