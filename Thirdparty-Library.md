@@ -1,13 +1,12 @@
 ## Third-party Library
-We have introduced conan package manager to acquire the third-party compilation library quickly. However, two large libraries, Qt5 and VTK, are still not supported well. Thus these two libraries are installed using other ways.
-*Note*: As static libraries are acquired by conan defaultly, the configuration of GTree project is changed from version 1.0.4.
-## Windows
+We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt 5 _and _VTK_, are still not supported well. Thus these two libraries are installed using other ways.  *Note*: As static libraries are acquired by Conan in default, the configuration of GTree project is changed from version 1.0.4.
+## Windows 
 
-For Visual Studio 2017, all Debug/Release prebuilt binary packages , except Qt5, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1 . The archive file is only 70 MB.
+For Visual Studio 2017, all Debug/Release prebuilt binary packages, except _Qt 5_, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1. The archive file is only 70 MB.
+
 
 ### Qt 5
-Qt 5 is the cross-platform GUI framework for GTree. Qt 5 is free and open-source for community users. 
-Qt community provide official pre-built release for all platforms. We just need to download and install the Qt5 libraries. The compilation process of Qt5 is too long and require high performance computer.
+Qt 5 is the cross-platform GUI framework applied in GTree. _Qt 5_ is free and open-source for community users and the_ Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt5_ is too long and requires high-performance computer.
 1. Install Visual studio 2017 or higher.
 2. Go to http://download.qt.io/ and download Qt5 installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
 3. Run Qt5 installer and install Qt5.
@@ -15,10 +14,10 @@ Qt community provide official pre-built release for all platforms. We just need 
 5. Qt VS Tools menu->Qt Options, add the path of installed Qt. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
 6. Open GTree.sln. The Qt5 compiling environment is configured automatically.
 
-If user download newer Qt, please note that VTk library files bind to the Qt link library files. VTK is need to be rebuilt if use different version of Qt.
+If user download newer _Qt_, please note that _VTk_ library files bind to the _Qt_ link library files. _VTK _needs to be rebuilt if uses different versions of _Qt_.
 
 ### VTK installation
-The configuration of VTK should be specified or VTK will be not compatible with Qt5. The APIs of VTK are changed frequently, thus the version of VTK is specified as 8.2.0. 
+The configuration of _VTK_ should be specified or _VTK_ will be not compatible with _Qt 5._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download VTK 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
 3. Download cmake from https://cmake.org/download/. Open cmake.
@@ -34,7 +33,7 @@ The configuration of VTK should be specified or VTK will be not compatible with 
 13. User can move D:/VTK-source/library/ to any other directory for better management.
 
 ### Conan for other third-party libraries.
-Except Qt5 and VTK, GTree requires eigen3, libtiff, libsvm, hdf5 and zlib. These libraries can be acquired by conan, a C++ package manager.
+Except for _Qt 5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open anaconda powershell prompt and run command “pip install conan”.
 3. Go to C:\Users\\[username]\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
@@ -53,10 +52,10 @@ zlib/1.2.11@conan/stable
 6. [Optional, if need debug project] Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding debug library to other directory for better Debug package management. Please note that debug and release packages should be saved in different directories.
 
 ### Other
-1. Conan downloads static library default. In older version of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in Project->Properties->C/C++->Preprocessor->Preprocessor Definitions. In latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
-2. Boost, PCL, GLOG libraries are removed from 1.0.4 version.
-3. Tree.hh can be downloaded from http://tree.phi-sci.com/.
-4. Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
+1. _Conan_ downloads static library default. In older versions of GTree project, the _hdf5_ library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in Project->Properties->C/C++->Preprocessor->Preprocessor Definitions. In the latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
+2. _Boost_, _PCL_, _GLOG_ libraries are removed from 1.0.4 version.
+3. _Tree.hh_ can be downloaded from http://tree.phi-sci.com/.
+4. _Inifile_ is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. In default, inifile source codes have been put in GTree project.
 
 ## Linux (continue)
 
