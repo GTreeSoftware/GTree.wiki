@@ -35,7 +35,7 @@ The configuration of VTK should be specified or VTK will be not compatible with 
 Except Qt5 and VTK, GTree requires eigen3, libtiff, libsvm, hdf5 and zlib. These libraries can be acquired by conan, a C++ package manager.
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open anaconda powershell prompt and run command “pip install conan”.
-3. Go to C:\Users\[username]\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
+3. Go to C:\Users\\[username]\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
 4. Download the conanfile.txt from or save the following text as conanfile.txt:
 
 ```
