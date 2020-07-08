@@ -6,25 +6,25 @@ For Visual Studio 2017, all Debug/Release prebuilt binary packages, except _Qt_ 
 
 
 ### Qt 5
-_Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free and open-source for community users and the_ Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt_ _5_  is too long and requires high-performance computer.
+_Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free and open-source for community users and the _Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt_ _5_  is too long and requires high-performance computer.
 1. Install Visual studio 2017 or higher.
 2. Go to http://download.qt.io/ and download _Qt_ _5_  installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
 3. Run _Qt_ _5_ installer and install _Qt_ _5_.
 4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install Qt Visual Studio Tools. Restart Visual Studio.
 5. Qt VS Tools menu->Qt Options, add the path of installed Qt. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
-6. Open GTree.sln. The Qt5 compiling environment is configured automatically.
+6. Open GTree.sln. The _Qt_ _5_  compiling environment is configured automatically.
 
 If user download newer _Qt_, please note that _VTk_ library files bind to the _Qt_ link library files. _VTK _needs to be rebuilt if uses different versions of _Qt_.
 
 ### VTK installation
-The configuration of _VTK_ should be specified or _VTK_ will be not compatible with _Qt 5._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
-1. Download VTK 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
+The configuration of _VTK_ should be specified or _VTK_ will be not compatible with __Qt_ _5_._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
+1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
 3. Download cmake from https://cmake.org/download/. Open cmake.
 4. Set the source code directory and target directory in CMake. Set the CMake_Install_Prefix as D:/VTK-source/library/.
 5. Click configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait.
 6. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. The click configure button again.
-7. Set the Qt5_Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
+7. Set the _Qt_ _5_ Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
 8. If there is no configuration error, click Generate button. The VTK project is generated under D:/VTK-source/build/.
 9. Go to D:/VTK-source/build/ and open VTK.sln. Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait.
 10. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/debug.
@@ -33,7 +33,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 13. User can move D:/VTK-source/library/ to any other directory for better management.
 
 ### Conan for other third-party libraries.
-Except for _Qt 5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
+Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open anaconda powershell prompt and run command “pip install conan”.
 3. Go to C:\Users\\[username]\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
