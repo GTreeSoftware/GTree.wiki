@@ -3,7 +3,7 @@ We have introduced conan package manager to acquire the third-party compilation 
 *Note*: As static libraries are acquired by conan defaultly, the configuration of GTree project is changed from version 1.0.4.
 ## Windows
 
-All Debug/Release prebuilt binary packages except Qt5, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1 .
+For Visual Studio 2017, all Debug/Release prebuilt binary packages , except Qt5, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1 . The archive file is only 70 MB.
 
 ### Qt 5
 Qt 5 is the cross-platform GUI framework for GTree. Qt 5 is free and open-source for community users. 
