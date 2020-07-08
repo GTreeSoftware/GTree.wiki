@@ -1,36 +1,68 @@
 ## Third-party Library
-The dependencies of GTree include: Qt 5, Eigen 3, libsvm, hdf5 1.10, tree.hh, libtiff 4, glog, inifile, VTK 8. Most of them are not need to be pre-compiled to generate link library files. 
+We have introduced conan package manager to acquire the third-party compilation library quickly. However, two large libraries, Qt5 and VTK, are still not supported well. Thus these two libraries are installed using other ways.
+*Note*: As static libraries are acquired by conan defaultly, the configuration of GTree project is changed from version 1.0.4.
+## Windows
+
 ### Qt 5
 Qt 5 is the cross-platform GUI framework for GTree. Qt 5 is free and open-source for community users. 
-Official Qt 5 installer download site is [here](http://download.qt.io/). The postfix of windows installer is .exe and that of the linux installer is .run. The installer provides pre-built binary package directly.
-
-The latest released GTree deploys Qt 5.11. Recently Qt 5.11 installer has been removed. Users can download Qt 5.11 from baidu netdisk mirror: https://pan.baidu.com/s/11te5382rFt4E7bMsjNGCEw code: zsdq.
+Qt community provide official pre-built release for all platforms. We just need to download and install the Qt5 libraries. The compilation process of Qt5 is too long and require high performance computer.
+1. Install Visual studio 2017 or higher.
+2. Go to http://download.qt.io/ and download Qt5 installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
+3. Run Qt5 installer and install Qt5.
+4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install Qt Visual Studio Tools. Restart Visual Studio.
+5. Qt VS Tools menu->Qt Options, add the path of installed Qt. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
+6. Open GTree.sln. The Qt5 compiling environment is configured automatically.
 
 If user download newer Qt, please note that VTk library files bind to the Qt link library files. VTK is need to be rebuilt if use different version of Qt.
 
-### Eigen 3
-Eigen 3 is a famous C++ template library for linear algebra. Due to the C++ template technique, Eigen 3 just includes header files. There is no need to compile to generate link library files. User can download Eigen 3 [here](http://eigen.tuxfamily.org/index.php?title=Main_Page).
+### VTK installation
+The configuration of VTK should be specified or VTK will be not compatible with Qt5. The APIs of VTK are changed frequently, thus the version of VTK is specified as 8.2.0. 
+1. Download VTK 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
+2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
+3. Download cmake from https://cmake.org/download/. Open cmake.
+4. Set the source code directory and target directory in CMake. Set the CMake_Install_Prefix as D:/VTK-source/library/.
+5. Click configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait.
+6. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. The click configure button again.
+7. Set the Qt5_Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
+8. If there is no configuration error, click Generate button. The VTK project is generated under D:/VTK-source/build/.
+9. Go to D:/VTK-source/build/ and open VTK.sln. Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait.
+10. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/debug.
+11. Click Build menu->Batch build. Just tick ALL_BUILD Release/x64 and build. Wait.
+12. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Release/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/release.
+13. User can move D:/VTK-source/library/ to any other directory for better management.
 
-### libsvm
-libsvm is a famous support vector machine computing library. [Download site](https://www.csie.ntu.edu.tw/~cjlin/libsvm/). Offcial site provide windows pre-built binary package. User can put svm.cpp into the project directly without pre-compiling libsvm.lib, if under authorization. That also works well.
+### Conan for other third-party libraries.
+Except Qt5 and VTK, GTree requires eigen3, libtiff, libsvm, hdf5 and zlib. These libraries can be acquired by conan, a C++ package manager.
+1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
+2. Open anaconda powershell prompt and run command “pip install conan”.
+3. Go to C:\Users\XXXX\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
+4. Download the conanfile.txt from or save the following text as conanfile.txt:
 
-### HDF5
-HDF5 is a kind of scientific data format standard which makes possible the management of extremely large and complex data collections.[Download Site](https://support.hdfgroup.org/ftp/HDF5/releases/). User can download our pre-built binary package compiled on VS2017: https://pan.baidu.com/s/1hFHMdUsrR_KgeOyxrufo0g code: pviw 
+```
+[requires] 
+hdf5/1.12.0 
+libtiff/4.1.0 
+eigen/3.3.7@conan/stable
+libsvm/324 
+zlib/1.2.11@conan/stable
+```
 
-### tree.hh
-The tree.hh library for C++ provides an STL-like container class for n-ary trees, templated over the data stored at the nodes.[Download Site](http://tree.phi-sci.com/). Owing to C++ template technique, tree.hh just includes header files. Defaultly tree.hh has been import to C++ project directly.
+5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better management.
+6. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library to other directory for better management.
+
+### Other
+1. Conan download static library default. In older version of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in ProjectPropertiesC/C++PreprocessorPreprocessor Definitions. In latest version of GTree project, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
+2. Boost, PCL, GLOG libraries are removed from 1.0.4 version.
+3. Tree.hh can be downloaded from http://tree.phi-sci.com/.
+4. Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
+
+## Linux (continue)
 
 ### Libtiff 4
 Libtiff provides support for the Tag Image File Format (TIFF), a widely used format for storing image data. TIFF supports 3D stack image storage, thus is the main image format introduced in GTree. [SRC](http://download.osgeo.org/libtiff/). We do not recomment users to compile libtiff themselves. For Windows vs 2017, user can get libtiff prebuilt binary package using NuGet. For ubuntu user, user can get libtiff prebuilt binary package by inputing:
 `sudo apt-get update -y`
 
 `sudo apt-get install -y libtiff5-dev`
-
-### Glog
-Glog is the C++ implementation of the Google logging module.[Download Site](https://github.com/google/glog). For ordinary user, logging module is useless. User can comment the code lines in GTree which start with prefix "google::" or "LOG(". If do so, Glog can be removed from the project.
-
-### Inifile
-Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
 
 ### VTK 8
 The Visualization Toolkit (VTK) is open source software for manipulating and displaying scientific data. [Download site](https://vtk.org/download/). The version of current VTK deployed in GTree project is 8.2. VTK open-source installation project is organised with CMAKE. The latest CMAKE is needed and used to configure the VTK installation project. Please read the manual and install document in VTK archive carefully. In our long experience of using VTK, there is few errors occured in VTK building and installation. 
