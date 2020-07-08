@@ -1,15 +1,15 @@
 ## Third-party Library
-We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt 5 _and _VTK_, are still not supported well. Thus these two libraries are installed using other ways.  *Note*: As static libraries are acquired by Conan in default, the configuration of GTree project is changed from version 1.0.4.
+We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt_ _5_ and _VTK_, are still not supported well. Thus these two libraries are installed using other ways.  *Note*: As static libraries are acquired by _Conan _in default, the configuration of GTree project is changed from version 1.0.4.
 ## Windows 
 
-For Visual Studio 2017, all Debug/Release prebuilt binary packages, except _Qt 5_, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1. The archive file is only 70 MB.
+For Visual Studio 2017, all Debug/Release prebuilt binary packages, except _Qt_ _5_, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1. The archive file is only 70 MB.
 
 
 ### Qt 5
-Qt 5 is the cross-platform GUI framework applied in GTree. _Qt 5_ is free and open-source for community users and the_ Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt5_ is too long and requires high-performance computer.
+_Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free and open-source for community users and the_ Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt_ _5_  is too long and requires high-performance computer.
 1. Install Visual studio 2017 or higher.
-2. Go to http://download.qt.io/ and download Qt5 installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
-3. Run Qt5 installer and install Qt5.
+2. Go to http://download.qt.io/ and download _Qt_ _5_  installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
+3. Run _Qt_ _5_ installer and install _Qt_ _5_.
 4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install Qt Visual Studio Tools. Restart Visual Studio.
 5. Qt VS Tools menu->Qt Options, add the path of installed Qt. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
 6. Open GTree.sln. The Qt5 compiling environment is configured automatically.
