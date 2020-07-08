@@ -1,5 +1,5 @@
 ## Third-party Library
-We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt_ _5_ and _VTK_, are still not supported well. Thus these two libraries are installed using other ways.  *Note*: As static libraries are acquired by _Conan _in default, the configuration of GTree project is changed from version 1.0.4.
+We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt_ _5_ and _VTK_, are still not supported well. Thus these two libraries are installed using other ways.  *Note*: As static libraries are acquired by _Conan_ in default, the configuration of GTree project is changed from version 1.0.4
 ## Windows 
 
 For Visual Studio 2017, all Debug/Release prebuilt binary packages, except _Qt_ _5_, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.1. The archive file is only 70 MB.
