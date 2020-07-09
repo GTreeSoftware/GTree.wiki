@@ -68,6 +68,7 @@ OpenGL development dependencies are needed to install for compiling _VTK_ on Lin
 
 `yum install -y *GLEW*`
 
+
 We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt_ _5_ and _ VTK_, are still not supported well. Thus these two libraries are installed using other ways.
 
 ### GCC
@@ -94,6 +95,8 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 9. Go to D:/VTK-source/library/ and move the generated directory into ~/VTK-source/library/release/.
 10. [optional, if need Debug] Open a terminal and go to "~/VTK-source/build/". Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_. **Set the CMAKE_BUILD_TYPE as Debug**. The following steps are the same as steps 5-9.
 11. Users can move ~/VTK-source/library/ to any other directory for better management.
+
+**Note**: If showing "CMake Error, X11_Xt_LIB could not be found.  Required for VTK", run command "sudo apt-get install libxt-dev"
 
 ## Conan for other third-party libraries.
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_, _tree.hh_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
