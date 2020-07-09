@@ -10,8 +10,8 @@ _Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free 
 1. Install Visual studio 2017 or higher.
 2. Go to http://download.qt.io/ and download _Qt_ _5_  installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
 3. Run _Qt_ _5_ installer and install _Qt_ _5_.
-4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install Qt Visual Studio Tools. Restart Visual Studio.
-5. Qt VS Tools menu->Qt Options, add the path of installed Qt. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
+4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install _Qt_ Visual Studio Tools. Restart Visual Studio.
+5. _Qt _VS Tools menu->Qt Options, add the path of installed _Qt_. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
 6. Open GTree.sln. The _Qt_ _5_  compiling environment is configured automatically.
 
 If user download newer _Qt_, please note that _VTk_ library files bind to the _Qt_ link library files. _VTK _needs to be rebuilt if uses different versions of _Qt_.
@@ -60,7 +60,7 @@ zlib/1.2.11@conan/stable
 ## Linux 
 
 #### Install OpenGL Dependency on Linux
-OpenGL development dependencies are needed to install for compiling VTK on Linux. On CentOS, Run
+OpenGL development dependencies are needed to install for compiling _VTK_ on Linux. On CentOS, Run
 
 `yum install -y mesa*`
 
@@ -68,7 +68,7 @@ OpenGL development dependencies are needed to install for compiling VTK on Linux
 
 `yum install -y *GLEW*`
 
-We have introduced conan package manager to acquire the third-party compilation library quickly. However, two large libraries, Qt5 and VTK, are still not supported well. Thus these two libraries are installed using other ways.
+We have introduced the _Conan_ package manager to acquire the third-party compilation library quickly. However, two large libraries, _Qt_ _5_ and _ VTK_, are still not supported well. Thus these two libraries are installed using other ways.
 
 ### GCC
 Our environment is Ubuntu, GCC 8.4. Indeed GCC above 5.4 version is also OK.
