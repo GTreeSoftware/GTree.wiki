@@ -20,17 +20,17 @@ If user download newer _Qt_, please note that _VTk_ library files bind to the _Q
 The configuration of _VTK_ should be specified or _VTK_ will be not compatible with __Qt_ _5_._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
-3. Download cmake from https://cmake.org/download/. Open cmake.
-4. Set the source code directory and target directory in CMake. Set the CMake_Install_Prefix as D:/VTK-source/library/.
-5. Click configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait.
-6. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. The click configure button again.
+3. Download _cmake_ from https://cmake.org/download/. Open the _cmake_.
+4. Set the source code directory and target directory in _cmake_. Set the CMake_Install_Prefix as D:/VTK-source/library/.
+5. Click the configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait.
+6. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is _Opengl2_. Then click the configure button again.
 7. Set the _Qt_ _5_ Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
-8. If there is no configuration error, click Generate button. The VTK project is generated under D:/VTK-source/build/.
+8. If there is no configuration error, click the _Generate_ button. The _VTK_ project is generated under D:/VTK-source/build/.
 9. Go to D:/VTK-source/build/ and open VTK.sln. Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait.
 10. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/debug.
 11. Click Build menu->Batch build. Just tick ALL_BUILD Release/x64 and build. Wait.
 12. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Release/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/release.
-13. User can move D:/VTK-source/library/ to any other directory for better management.
+13. Users can move D:/VTK-source/library/ to any other directory for better management.
 
 ### Conan for other third-party libraries.
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
@@ -74,33 +74,33 @@ We have introduced the _Conan_ package manager to acquire the third-party compil
 Our environment is Ubuntu, GCC 8.4. Indeed GCC above 5.4 version is also OK.
 
 ### Qt5 Installation
-Qt community provide official pre-built release for all platforms. We just need to download and install the Qt5 libraries. The compilation process of Qt5 is too long and require high performance computer.
+_Qt _community provide official pre-built releases for all platforms. We just need to download and install the _Qt_ _5_ libraries. The compilation process of _Qt_ _5_ is too long and requires high-performance computers.
 
-1. Go to http://download.qt.io/ and download Qt5 installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.run
-2. Open terminal and go to the directory contains Qt5 installer. Run command “chmod 777 qt-opensource-windows-x86-5.12.5.run” and “./ qt-opensource-windows-x86-5.12.5.run” to install Qt5. Qt5 is installed under user home directory, i.e. /home/super/Qt5.12.5/. The QtCreator is also installed along with Qt5 library.
-3. Run QtCreator. Open project file named GTree.pro . Use the default configuration to re-configure the GTree project.
+1. Go to http://download.qt.io/ and download _Qt_ _5_ installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.run
+2. Open a terminal and go to the directory contains _Qt_ _5_ installer. Run command “chmod 777 qt-opensource-windows-x86-5.12.5.run” and “./ qt-opensource-windows-x86-5.12.5.run” to install Qt5. Qt5 is installed under user home directory, i.e. /home/super/Qt5.12.5/. The _Qt_ Creator is also installed along with _Qt_ _5_ library.
+3. Run QtCreator. Open project file named GTree.pro. Use the default configuration to re-configure the GTree project.
 4. Edit GTree.pro and set the current header/library files directories.
 
 ### VTK Installation
-The configuration of VTK should be specified or VTK will be not compatible with Qt5. The APIs of VTK are changed frequently, thus the version of VTK is specified as 8.2.0. 
-1. Download VTK 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
+The configuration of _VTK_ should be specified or _VTK_ will be not compatible with Qt5. The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
+1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. ~/VTK-source/. Make sub directory ~/VTK-source/build/, ~/VTK-source/library/debug and ~/VTK-source/library/release.
-3. Install cmake by running command “sudo apt install cmake”. User can also download and install cmake from https://cmake.org/download/. 
-4. Open terminal and go to ~/VTK-source/build/. Run command “ccmake ..”. Note the command is ccmake rather than cmake.
-5. Set the CMAKE_BUILD_TYPE as Release. Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. The click configure button again.
-6. Set the Qt5_Dir. I.e. ~\Qt5.12.5\5.12.5\gcc_64\lib\cmake\Qt5. Then click configure button again. Wait.
-7. If there is no configuration error, click Generate button. The VTK project is generated under ~/VTK-source/build/.
-8. Go to ~/VTK-source/build/ and run command “make”. If there is no error, run command “make install”.
+3. Install _cmake_ by running command “sudo apt install cmake”. User can also download and install _cmake_ from https://cmake.org/download/. 
+4. Open a terminal and go to ~/VTK-source/build/. Run command “ccmake ..”. Note the command is ccmake rather than cmake.
+5. Set the CMAKE_BUILD_TYPE as Release. Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. Then click the configure button again.
+6. Set the _Qt_ _5__Dir. I.e. ~\Qt5.12.5\5.12.5\gcc_64\lib\cmake\Qt5. Then click the configure button again. Wait.
+7. If there is no configuration error, click the Generate button. The _VTK_ project is generated under ~/VTK-source/build/.
+8. Go to ~/VTK-source/build/ and run command “make”. If there is no error, run the command “make install”.
 9. Go to D:/VTK-source/library/ and move the generated directory into ~/VTK-source/library/release/.
-10. [optional, if need Debug] Open terminal and go to "~/VTK-source/build/". Run command “ccmake ..”. Note the command is ccmake rather than cmake. **Set the CMAKE_BUILD_TYPE as Debug**. The following steps are the same as steps 5-9.
-11. User can move ~/VTK-source/library/ to any other directory for better management.
+10. [optional, if need Debug] Open terminal and go to "~/VTK-source/build/". Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_. **Set the CMAKE_BUILD_TYPE as Debug**. The following steps are the same as steps 5-9.
+11. Users can move ~/VTK-source/library/ to any other directory for better management.
 
 ## Conan for other third-party libraries.
-Except Qt5 and VTK, GTree requires eigen3, libtiff, libsvm, hdf5, tree.hh and zlib. These libraries can be acquired by conan, a C++ package manager.
+Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_, _tree.hh_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
-2. Open terminal and run command “pip install conan”.
+2. Open a terminal and run the command “pip install conan”.
 3. Go to ~/.conan directory and edit conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. ~/conan/.
-4. Download the conanfile.txt from https://github.com/GTreeSoftware/GTree/tree/master/conan/linux or save the following text as conanfile.txt. **Note**: The version of libtiff is 4.0.9 instead of 4.1.0. There are bugs in libtiff 4.1.0 linux version.
+4. Download the _conanfile.txt_ from https://github.com/GTreeSoftware/GTree/tree/master/conan/linux or save the following text as conanfile.txt. **Note**: The version of _libtiff_ is 4.0.9 instead of 4.1.0. There are seveal bugs in _libtiff_ 4.1.0 linux version.
 ```
 [requires]
 hdf5/1.12.0
@@ -109,10 +109,10 @@ eigen/3.3.7@conan/stable
 libsvm/324
 zlib/1.2.11@conan/stable
  ```
-5. Open terminal and go to the directory which contains conanfile.txt. Run command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. ~/conan/hdf5/1.12.0/_/_/package/abcd6e0d515a4c4276ad2833f4c668012847788f/) to other directory for better management.
-6. [Optional, if need Debug] Open terminal and go to the directory which contains conanfile.txt. Run command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library to other directory for better Debug management.
+5. Open terminal and go to the directory which contains _conanfile.txt_. Run the command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. ~/conan/hdf5/1.12.0/_/_/package/abcd6e0d515a4c4276ad2833f4c668012847788f/) to other directory for better management.
+6. [Optional, if need Debug] Open a terminal and go to the directory which contains _conanfile.txt_. Run the command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library to other directory for better Debug management.
 
 ### Other
-1. Boost, PCL, GLOG libraries are removed.
-2. Tree.hh can be downloaded from http://tree.phi-sci.com/.
-3. Inifile is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. Defaultly, inifile source codes have been put in GTree project.
+1. _Boost_, _PCL_, _GLOG_ libraries are removed.
+2. _Tree.hh_ can be downloaded from http://tree.phi-sci.com/.
+3. _Inifile_ is a light-weight opensource library for reading and writing .ini files. [Download site](https://github.com/Winnerhust/inifile2). The license allows users to put source code directly into the project. In default, _inifile_ source codes have been put in GTree project.
