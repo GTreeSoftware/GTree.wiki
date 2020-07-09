@@ -11,7 +11,7 @@ _Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free 
 2. Go to http://download.qt.io/ and download _Qt_ _5_  installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
 3. Run _Qt_ _5_ installer and install _Qt_ _5_.
 4. Tool menu -> Extensions and Updates, click Online button and search qt. Download and install _Qt_ Visual Studio Tools. Restart Visual Studio.
-5. _Qt _VS Tools menu->Qt Options, add the path of installed _Qt_. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
+5. _Qt_ VS Tools menu->Qt Options, add the path of installed _Qt_. The target path is i.e. “D:\Qt\Qt5.12.5\5.12.5\msvc2017_64”.
 6. Open GTree.sln. The _Qt_ _5_  compiling environment is configured automatically.
 
 If user download newer _Qt_, please note that _VTk_ library files bind to the _Qt_ link library files. _VTK _needs to be rebuilt if uses different versions of _Qt_.
