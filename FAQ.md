@@ -11,3 +11,7 @@ A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, 
 Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
 
 A: The reason is that GPU driver software is old or broken. Please Re-install corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. 
+
+Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
+
+A: The error message means that user's Linux version is low and GTree is compiled on higher version of Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on Linux of low version.
