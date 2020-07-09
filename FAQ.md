@@ -7,3 +7,7 @@ A: This error information means that GTree cannot reorganise the traced neurites
 Q: Cannot run GTree.exe, showing "cannot find VCOMP140.dll".
 
 A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max...
+
+Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
+
+A: The reason is that GPU driver software is old or broken. Please Re-install corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. 
