@@ -15,3 +15,7 @@ A: The reason is that GPU driver software is old or broken. Please Re-install co
 Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
 
 A: The error message means that user's Linux version is low and GTree is compiled on higher version of Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on Linux of low version.
+
+Q: Cannot run GTree in Linux, showing "Segment fault".
+
+A: In most cases the reasons are: 1. Reference to error libraries 2. Lost libraries 3. The GLIBC required by GTree is not found, or the glibc version is low.
