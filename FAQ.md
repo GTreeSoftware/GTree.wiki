@@ -6,7 +6,7 @@ A: This error information means that GTree cannot reorganise the traced neurites
 
 Q: Cannot run GTree.exe, showing "cannot find VCOMP140.dll".
 
-A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
+A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" above GTree windows 1.0.4 version (https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
 
 Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
 
