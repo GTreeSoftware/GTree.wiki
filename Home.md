@@ -21,3 +21,14 @@ quantingwei@hust.edu.cn
 * [Help Discussion Forum](https://www.nitrc.org/forum/?group_id=1442)
 * [Bug Tracking](https://www.nitrc.org/tracker/?group_id=1442)
 * [Feature Request](https://www.nitrc.org/tracker/?group_id=1442)
+
+## How to run
+
+### Windows
+Please make sure that Microsoft VC++ 2017 x64 redistribution is installed. Just double click GTree.exe and open GTree.
+
+### Linux
+Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". 
+
+### FAQ
+Please turn to https://github.com/GTreeSoftware/GTree/wiki/FAQ for more information.
