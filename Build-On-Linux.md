@@ -40,8 +40,6 @@ export  HDF5_DISABLE_VERSION_CHECK=1
 
 ./GTree
 
-#### Q: `GLIBC_2.18' not found 
-A: The reason is that some library files are compiled using different GCC version. User can copy all .so file in GTree_linux.zip to the binary directory.
 
-#### Q:Error while loading shared libraries: libnvidia-tls.so.384.130
-A: If the GPU brand of user's computer is NVidia, please install NVidia GPU driver version 384. 
+#### Q:Error while loading shared libraries: libnvidia-tls.so.XXX.XXX
+A: If the GPU brand of user's computer is NVidia, please reinstall NVidia GPU driver. 
