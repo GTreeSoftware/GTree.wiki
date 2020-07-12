@@ -28,7 +28,7 @@ quantingwei@hust.edu.cn
 Please make sure that Microsoft VC++ 2017 x64 redistribution is installed. Just double click GTree.exe and open GTree.
 
 ### Linux
-Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". 
+Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC version is 2.23.
 
 ### FAQ
 Please turn to https://github.com/GTreeSoftware/GTree/wiki/FAQ for more information.
