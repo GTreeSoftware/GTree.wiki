@@ -1,0 +1,15 @@
+## GUI Difference between Windows/Linux
+We introduce Qt5 as cross-platform GUI framework. Although the GUI codes in GTree are the same, there are GUI differences between Windows and Linux. The followings are examples.
+
+#### Menu Bar
+![menub](https://github.com/GTreeSoftware/GTree/blob/master/images/ubuntumenu.jpg)
+
+On Windows, the menu bar is at the top of GTree interface. On Ubuntu, the menu bar is at the top of the system interface.
+
+
+#### When working
+Sometimes, GTree may be busy with working and interface will not respond. On Windows when GTree is busy, the shape of mouse will be changed to an circle. On Ubuntu when GTree is busy, the interface of GTree will darken.
+
+#### Other
+1. The radius estimation module is developing and have not been introduced in Linux GTree.
+
