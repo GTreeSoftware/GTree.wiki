@@ -41,7 +41,7 @@ Fig.3
 If there are somas, localiza somas automatically or manually.(see [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)).
 
 ### Step 4 
-Modify the binary threshold and click "Preview" button. Check whether the binary segmentation result is best.
+Modify the binary threshold under "NeuroGPS" panel and click "Preview" button. Check whether the binary segmentation result is best.
 
 ### Step 5 
 Automatic reconstruction: Click on “NGTree” button in the tool bar, and then Click on “ ![image 4](https://github.com/tofukuai/GTree-figures/blob/master/figures/4.png)” button in the red square shown as below. 
