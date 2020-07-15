@@ -1,5 +1,7 @@
 ## GUI Difference between Windows/Linux
-We introduce Qt5 as cross-platform GUI framework. Although the GUI codes in GTree are the same, there are GUI differences between Windows and Linux. The followings are examples.
+We introduce Qt5 as cross-platform GUI framework. Although the GUI codes in GTree are the same, there are GUI differences between Windows and Linux. Most of description and figures in GTree Wiki are based on Windows GTree. In most cases the operations of Windows or Linux GTree are the same.
+
+The followings are examples.
 
 #### Menu Bar
 ![menub](https://github.com/GTreeSoftware/GTree/blob/master/images/ubuntumenu.jpg)
