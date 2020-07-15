@@ -4,6 +4,7 @@
 * [Demo Movie](https://github.com/GTreeSoftware/GTree/wiki/Demo-Movie)
 * [Testing Data](https://github.com/GTreeSoftware/GTree/wiki/Testing-Data)
 * [System Requirement](https://github.com/GTreeSoftware/GTree/wiki/System-Requirement)
+* [GUI Difference of Win/Linux](https://github.com/GTreeSoftware/GTree/wiki/GUI-Difference-between-Windows-Linux)
 * [Tree Structure](https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure)
 * [Soma Localization](https://github.com/GTreeSoftware/GTree/wiki/Soma-Localization)
 * Neuron Tracing
