@@ -34,5 +34,6 @@ Windows compilation
 
 5.3rd libaries are the same as Linux version needs.
 
-**Note** debug and release configuration requires corresponding 3rd link library files. i.e. there are Debug and Release modes when compiling VTK. Debug and Release link library files will be generated seperately. If configuring GTree Debug mode, please set path to VTK debug directory and fill corresponding debug link library files.
-
+**Note**:
+1 Debug and release configuration requires corresponding 3rd link library files. i.e. there are Debug and Release modes when compiling VTK. Debug and Release link library files will be generated seperately. If configuring GTree Debug mode, please set path to VTK debug directory and fill corresponding debug link library files.
+2 Conan downloads static library default. In older versions of GTree project, the hdf5 library is built as shared library. “H5_BUILT_AS_DYNAMIC_LIB” is added in Project->Properties->C/C++->Preprocessor->Preprocessor Definitions. If introduce the hdf5 library acquired by Conan, “H5_BUILT_AS_DYNAMIC_LIB” should be removed.
