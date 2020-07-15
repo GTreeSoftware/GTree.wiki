@@ -3,7 +3,7 @@
 ### Brain-wide tracing
 
 #### Step 1 
-Import image stack: Click the “open” button in the red square to import large volume image stack (mostly over 3GB, “.mostd” format).
+Import image stack: Click "OpenImage" under file menu or "OpenImage" button on tool bar. An "OpenImage" dialog will apear. Click the “open” button in the red square to import large volume image stack (mostly over 3GB, “.mostd” format).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Brain%20Wide/1.png" alt="fig 1"/>
