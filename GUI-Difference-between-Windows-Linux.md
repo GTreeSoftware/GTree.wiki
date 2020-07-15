@@ -8,7 +8,10 @@ On Windows, the menu bar is at the top of GTree interface. On Ubuntu, the menu b
 
 
 #### When working
-Sometimes, GTree may be busy with working and interface will not respond. On Windows when GTree is busy, the shape of mouse will be changed to an circle. On Ubuntu when GTree is busy, the interface of GTree will darken.
+Sometimes, GTree may be busy with working and interface will not respond. On Windows when GTree is busy, the shape of mouse will be changed to a circle. On Ubuntu when GTree is busy, the interface of GTree will darken.
+
+#### Console
+On Windows, When GTree is opened, a console is also opened for displaying the corresponding information. On Linux like Ubuntu, User need to open a terminal, go to GTree directory and run command "sh ./run_local.sh". The terminal plays the same role as the console in Windows, for printing the corresponding information.
 
 #### Other
 1. The radius estimation module is developing and have not been introduced in Linux GTree.
