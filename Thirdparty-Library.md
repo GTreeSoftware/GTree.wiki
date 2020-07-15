@@ -34,7 +34,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 
 ### Conan for other third-party libraries.
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
-1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
+1. Install Anaconda/Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open anaconda powershell prompt and run the command “pip install conan”.
 3. Go to C:\Users\\[username]\\.conan directory and open conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. D:/conan/.
 4. Download the conanfile.txt from https://github.com/GTreeSoftware/GTree/tree/master/conan/windows or save the following text as conanfile.txt:
@@ -48,7 +48,10 @@ libsvm/324
 zlib/1.2.11@conan/stable
 ```
 
-5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run the command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better Release package management.
+5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run the command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better Release package management, like the following figure.
+
+![WinLibrary](https://github.com/GTreeSoftware/GTree/blob/master/images/WinLibrary.jpg)
+
 6. [Optional, if need debug project] Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run the command “conan install . –s build_type=Debug”. The corresponding debug libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding debug library to other directory for better Debug package management. Please note that debug and release packages should be saved in different directories.
 
 ### Other
