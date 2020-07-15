@@ -22,7 +22,7 @@ OpenGL shading language version string: 4.60 NVIDIA
 
 #### Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
 
-A: The error message means that user's Linux version is low and GTree is compiled on higher version of Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on Linux of low version.
+A: The error message means that user's Linux version is low and GTree is compiled on higher version Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on low version Linux.
 
 #### Q: Cannot run GTree in Linux, showing "Segment fault".
 
