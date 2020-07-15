@@ -1,14 +1,14 @@
 ## FAQ
 
-Q: Error information "error in GenerateDendritePopulation" pop-up after automatic tracing. No neuron is traced.
+#### Q: Error information "error in GenerateDendritePopulation" pop-up after automatic tracing. No neuron is traced.
 
 A: This error information means that GTree cannot reorganise the traced neurites into completed neuron with tree structure. This often happens when tracing high density neuronal images. We guess that tree structure of target neuron is broken in high density neuronal image. We will address it later. If needed we can also provide GTree which does not reorganise neuron tree structure and only output traced neurites.
 
-Q: Cannot run GTree.exe, showing "cannot find VCOMP140.dll".
+#### Q: Cannot run GTree.exe, showing "cannot find VCOMP140.dll".
 
 A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" above GTree windows 1.0.4 version (https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
 
-Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
+#### Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
 
 A: 
 
@@ -16,10 +16,14 @@ A:
 
 2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed.
 
-Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
+#### Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
 
 A: The error message means that user's Linux version is low and GTree is compiled on higher version of Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on Linux of low version.
 
-Q: Cannot run GTree in Linux, showing "Segment fault".
+#### Q: Cannot run GTree in Linux, showing "Segment fault".
 
 A: In most cases the reasons are: 1. Reference to error libraries 2. Lost libraries 3. The GLIBC required by GTree is not found, or the glibc version is low.
+
+#### Q: When compiling, error "Unreferenced to _CxxFrameHandler4" shows.
+
+A: In most cases, user install both Visual Studio 2017 and 2019. The Conan will download the 3rd libraries for Visual Studio 2019 in default. If user introduces the libraries acquired from Conan and compiles GTree using Visual Studio 2017, this error ocurs. The solution is that uninstall Visual Studio 2019 and re-install 3rd libraries for Visual Studio 2017 using Conan. 
