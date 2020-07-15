@@ -3,7 +3,7 @@ We introduce Qt5 as cross-platform GUI framework. Although the GUI codes in GTre
 
 #### Menu Bar
 On Windows, the menu bar is at the top of GTree interface. On Ubuntu, the menu bar is at the top of the system interface.
-![menubar](https://github.com/GTreeSoftware/GTree/blob/master/images/ubuntuMenu.png)
+![menubar](https://github.com/GTreeSoftware/GTree/blob/master/images/ubuntumenu.jpg)
 
 #### When working
 Sometimes, GTree may be busy with working and interface will not respond. On Windows when GTree is busy, the shape of mouse will be changed to an circle. On Ubuntu when GTree is busy, the interface of GTree will darken.
