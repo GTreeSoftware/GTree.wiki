@@ -108,4 +108,6 @@ Fig.10
 
 **Note**： GTree also allows you to check and revise the brain-wide scale reconstruction in [Traversal check in brain-wide](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide).
 
+**Note**： The tiff image does not contain the information of global position. Thus the tiff image saved from GTree is just single image, though in brain-wide tracing mode.
+
 
