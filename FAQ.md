@@ -12,8 +12,12 @@ A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, 
 
 A: 
 
-1.The reason is that GPU driver software is old or broken. Please Re-install corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. 
-
+1.The reason is that GPU driver software is old or broken. Please Re-install corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. To check whether GPU driver is installed well, please run command "sudo apt-get install mesa-utils" to install glxinfo tool. Then run command "glxinfo | grep OpenGL" to get the GPU driver information. An example information of well installed GPU driver is as following:
+```
+OpenGL version string: 4.6.0 NVIDIA 440.100
+OpenGL shading language version string: 4.60 NVIDIA
+```
+ 
 2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed.
 
 #### Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
@@ -26,4 +30,4 @@ A: In most cases the reasons are: 1. Reference to error libraries 2. Lost librar
 
 #### Q: When compiling, error "Unreferenced to _CxxFrameHandler4" shows.
 
-A: In most cases, user install both Visual Studio 2017 and 2019. The Conan will download the 3rd libraries for Visual Studio 2019 in default. If user introduces the libraries acquired from Conan and compiles GTree using Visual Studio 2017, this error ocurs. The solution is that uninstall Visual Studio 2019 and re-install 3rd libraries for Visual Studio 2017 using Conan. 
+A: In most cases, user install both Visual Studio 2017 and 2019. The Conan will download the 3rd libraries for Visual Studio 2019 in default. If user introduces the libraries acquired from Conan and compiles GTree using Visual Studio 2017, this error ocurs. The solution is that compiling GTree using Visual Studio 2019, or uninstalling Visual Studio 2019 and re-installing 3rd libraries for Visual Studio 2017 using Conan. 
