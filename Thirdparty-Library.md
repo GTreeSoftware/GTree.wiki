@@ -22,6 +22,9 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
 3. Download _cmake_ from https://cmake.org/download/. Open the _cmake_.
 4. Set the source code directory and target directory in _cmake_. Set the CMake_Install_Prefix as D:/VTK-source/library/.
+
+![cmake-vtk-win-config](https://github.com/GTreeSoftware/GTree/blob/master/images/cmake-vtk-config.jpg)
+
 5. Click the configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait.
 6. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is _Opengl2_. Then click the configure button again.
 7. Set the _Qt_ _5_ Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
