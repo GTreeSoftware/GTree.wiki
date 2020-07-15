@@ -102,7 +102,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 **Note**: If showing "CMake Error, X11_Xt_LIB could not be found.  Required for VTK", run command "sudo apt-get install libxt-dev"
 
 ## Conan for other third-party libraries.
-Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_, _tree.hh_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
+Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_, _tree.hh_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager. The  _libtiff_ and _hdf5_ are acquired by Conan on Linux and rely on other dependencies: _xz_utils_, _libwebp_, _libjpeg_, _jbig_. These libraries will be downloaded by Conan automatically.  
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open a terminal and run the command “pip install conan”.
 3. Go to ~/.conan directory and edit conan.conf. Go to section [storage] and set the “path=./data” to any other directory for better management, i.e. ~/conan/.
