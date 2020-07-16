@@ -28,7 +28,7 @@ Fig.2
 <div align=left>
 
 #### Step 3 
-Choose tree 0 in “active” status and single click on right mouse on “deactivated” tree 1, choose “Compare” (red arrow in Fig.3)
+Choose tree 0 in “active” status and single click on right mouse on “deactivated” tree 1, choose “Compare” (red square in Fig.3)
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Differences-Matching/3.png" alt="fig 3"/>
