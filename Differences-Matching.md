@@ -38,7 +38,7 @@ Fig.3
 <div align=left>
 
 #### Step 4 
-Apply parameters in “Radius” and “Threshold” for comparison of the two reconstructions (red squares in Fig.4). Then press “ok” button
+Apply parameters in “Radius” and “Threshold” for comparison of the two reconstructions (Fig.4). Then press “ok” button
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Differences-Matching/4.png" alt="fig 4"/>
