@@ -88,6 +88,8 @@ Fig.8
 
 <div align=left>
 
+d.Check all the errors in the check list till the status are all turn to “yes”.
+
 #### Step 6
 After comparing the differences in the check list, user shall run step 4 again. And then, new differences will be listed in the check list. Check and revise those differences.
 
