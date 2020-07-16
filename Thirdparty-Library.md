@@ -91,9 +91,9 @@ _Qt _community provide official pre-built releases for all platforms. We just ne
 ### VTK Installation
 The configuration of _VTK_ should be specified or _VTK_ will be not compatible with Qt5. The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
-2. Decompress the archive file to target directory, i.e. ~/VTK-source/. Make sub directory ~/VTK-source/build/, ~/VTK-source/library/debug and ~/VTK-source/library/release.
+2. Decompress the archive file to target directory, i.e. ~/VTK-source/. **Make sub directory ~/VTK-source/build/, ~/VTK-source/library/debug and ~/VTK-source/library/release**.
 3. Install _cmake_ by running command “sudo apt install cmake”. User can also download and install _cmake_ from https://cmake.org/download/. 
-4. Open a terminal and go to ~/VTK-source/build/. Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_.
+4. Open a terminal and **go to "~/VTK-source/build/ "**. Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_.
 5. Set the CMAKE_BUILD_TYPE as Release. [Recommend] Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. Press "c" button to configure.
 6. Set the _Qt_ _5__Dir. I.e. ~\Qt5.12.5\5.12.5\gcc_64\lib\cmake\Qt5. Then Press "c" button to configure again. Wait.
 7. If there is no configuration error, Press "g" button to generate VTK project. The _VTK_ project is generated under ~/VTK-source/build/.
