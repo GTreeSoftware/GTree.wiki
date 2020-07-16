@@ -90,7 +90,7 @@ _Qt _community provide official pre-built releases for all platforms. We just ne
 4. Edit GTree.pro and set the current header/library files directories.
 
 ### VTK Installation
-The configuration of _VTK_ should be specified or _VTK_ will be not compatible with Qt5. The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
+The configuration of _VTK_ should be specified or _VTK_ will be not compatible with Qt5. The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. Please note that there are many differences between the building process of Windows and Linux.
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. ~/VTK-source/VTK-8.2.0/. **Make sub directory ~/VTK-source/VTK-8.2.0/build/, ~/VTK-source/VTK-8.2.0/library/debug and ~/VTK-source/VTK-8.2.0/library/release**.
 3. Install _cmake_ by running command “sudo apt install cmake”. User can also download and install _cmake_ from https://cmake.org/download/. 
