@@ -23,7 +23,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 3. Download _cmake_ from https://cmake.org/download/. Open the _cmake_.
 4. Set the source code directory and target directory in _cmake_. 
 5. Click the configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait. Click the configure button.
-6. Set the CMake_Install_Prefix as D:/VTK-source/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is _Opengl2_. Then click the configure button again.
+6. Set the CMake_Install_Prefix as D:/VTK-source/VTK-8.2.0/library/. **Enable VTK_GROUP_QT**. Ensure the VTK_RENDERING_BACKEND is _Opengl2_. Then click the configure button again.
 
 ![cmake-vtk-win-config](https://github.com/GTreeSoftware/GTree/blob/master/images/cmake-vtk-config.jpg)
 
@@ -94,7 +94,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 2. Decompress the archive file to target directory, i.e. ~/VTK-source/VTK-8.2.0/. **Make sub directory ~/VTK-source/VTK-8.2.0/build/, ~/VTK-source/VTK-8.2.0/library/debug and ~/VTK-source/VTK-8.2.0/library/release**.
 3. Install _cmake_ by running command “sudo apt install cmake”. User can also download and install _cmake_ from https://cmake.org/download/. 
 4. Open a terminal and **go to "~/VTK-source/VTK-8.2.0/build/ "**. Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_.
-5. Set the CMAKE_BUILD_TYPE as Release. [Recommend] Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/VTK-8.2.0/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. Press "c" button to configure.
+5. Set the CMAKE_BUILD_TYPE as Release. [Recommend] Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/VTK-8.2.0/library/. **Enable VTK_GROUP_QT**. Ensure the VTK_RENDERING_BACKEND is Opengl2. Press "c" button to configure.
 6. Set the _Qt_ _5__Dir. I.e. ~\Qt5.12.5\5.12.5\gcc_64\lib\cmake\Qt5. Then Press "c" button to configure again. Wait.
 7. If there is no configuration error, Press "g" button to generate VTK project. The _VTK_ project is generated under ~/VTK-source/VTK-8.2.0/build/.
 8. Go to ~/VTK-source/VTK-8.2.0/build/ and run the command “make”. If there is no error, run the command “make install”.
