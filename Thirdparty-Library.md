@@ -19,7 +19,7 @@ If user download newer _Qt_, please note that _VTk_ library files bind to the _Q
 ### VTK installation
 The configuration of _VTK_ should be specified or _VTK_ will be not compatible with __Qt_ _5_._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
-2. Decompress the archive file to target directory, i.e. D:/VTK-source/. Make sub directory D:/VTK-source/build/, D:/VTK-source/library/debug and D:/VTK-source/library/release.
+2. Decompress the archive file to target directory, i.e. D:/VTK-source/VTK-8.2.0. Make sub directory D:/VTK-source/VTK-8.2.0/build/, D:/VTK-source/VTK-8.2.0/library/debug and D:/VTK-source/VTK-8.2.0/library/release.
 3. Download _cmake_ from https://cmake.org/download/. Open the _cmake_.
 4. Set the source code directory and target directory in _cmake_. 
 5. Click the configure button and choose the default compiler. *Remember specifying the “optional platform for generator” as x64*. Click OK and wait. Click the configure button.
@@ -91,16 +91,16 @@ _Qt _community provide official pre-built releases for all platforms. We just ne
 ### VTK Installation
 The configuration of _VTK_ should be specified or _VTK_ will be not compatible with Qt5. The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
-2. Decompress the archive file to target directory, i.e. ~/VTK-source/. **Make sub directory ~/VTK-source/build/, ~/VTK-source/library/debug and ~/VTK-source/library/release**.
+2. Decompress the archive file to target directory, i.e. ~/VTK-source/VTK-8.2.0/. **Make sub directory ~/VTK-source/VTK-8.2.0/build/, ~/VTK-source/VTK-8.2.0/library/debug and ~/VTK-source/VTK-8.2.0/library/release**.
 3. Install _cmake_ by running command “sudo apt install cmake”. User can also download and install _cmake_ from https://cmake.org/download/. 
-4. Open a terminal and **go to "~/VTK-source/build/ "**. Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_.
+4. Open a terminal and **go to "~/VTK-source/VTK-8.2.0/build/ "**. Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_.
 5. Set the CMAKE_BUILD_TYPE as Release. [Recommend] Set the CMAKE_INSTALL_PREFIX as ~/VTK-source/library/. Tick VTK_GROUP_QT. Ensure the VTK_RENDERING_BACKEND is Opengl2. Press "c" button to configure.
 6. Set the _Qt_ _5__Dir. I.e. ~\Qt5.12.5\5.12.5\gcc_64\lib\cmake\Qt5. Then Press "c" button to configure again. Wait.
-7. If there is no configuration error, Press "g" button to generate VTK project. The _VTK_ project is generated under ~/VTK-source/build/.
-8. Go to ~/VTK-source/build/ and run the command “make”. If there is no error, run the command “make install”.
-9. Go to D:/VTK-source/library/ and move the generated directory into ~/VTK-source/library/release/.
-10. [optional, if need Debug] Open a terminal and go to "~/VTK-source/build/". Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_. **Set the CMAKE_BUILD_TYPE as Debug**. The following steps are the same as steps 5-9.
-11. Users can move ~/VTK-source/library/ to any other directory for better management.
+7. If there is no configuration error, Press "g" button to generate VTK project. The _VTK_ project is generated under ~/VTK-source/VTK-8.2.0/build/.
+8. Go to ~/VTK-source/VTK-8.2.0/build/ and run the command “make”. If there is no error, run the command “make install”.
+9. Go to ~/VTK-source/VTK-8.2.0/library/ and move the generated directory into ~/VTK-source/VTK-8.2.0/library/release/.
+10. [optional, if need Debug] Open a terminal and go to "~/VTK-source/VTK-8.2.0/build/". Run the command “ccmake ..”. Note the command is _ccmake_ rather than _cmake_. **Set the CMAKE_BUILD_TYPE as Debug**. The following steps are the same as steps 5-9. Go to ~/VTK-source/VTK-8.2.0/library/ and move the generated directory into ~/VTK-source/VTK-8.2.0/library/debug/.
+11. Users can move ~/VTK-source/VTK-8.2.0/library/ to any other directory for better management.
 
 **Note**: If showing "CMake Error, X11_Xt_LIB could not be found.  Required for VTK", run command "sudo apt-get install libxt-dev"
 
