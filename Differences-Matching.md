@@ -61,7 +61,7 @@ Fig.5
 
 Furthermore, every difference can be vastly checked and edited under the following procedures.
 
-a.Choose an error in the check list. Single click on right mouse and click “Goto” (red arrow in Fig.6). GTree will show user the corresponding image sub-block and the reconstruction (Fig.7).
+a.Choose an error in the check list. Single click on right mouse and click “Goto” (red square in Fig.6). GTree will show user the corresponding image sub-block and the reconstruction (Fig.7).
 
 
 <div align=center>
