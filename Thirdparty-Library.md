@@ -29,11 +29,12 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 
 7. Set the _Qt_ _5_ Dir. I.e. D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\lib\cmake\Qt5. Then click configure button again. Wait.
 8. If there is no configuration error, click the _Generate_ button. The _VTK_ project is generated under D:/VTK-source/build/.
-9. Go to D:/VTK-source/build/ and open VTK.sln. Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait.
-10. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/debug.
+9. Go to D:/VTK-source/VTK-8.2.0/build/ and open VTK.sln. Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait.
+10. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/VTK-8.2.0/library/debug.
 11. Click Build menu->Batch build. Just tick ALL_BUILD Release/x64 and build. Wait.
-12. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Release/x64 and build. Go to D:/VTK-source/library/ and move the generated directory into D:/VTK-source/library/release.
-13. Users can move D:/VTK-source/library/ to any other directory for better management.
+12. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Release/x64 and build. Go to D:/VTK-source/VTK-8.2.0/library/ and move the generated directory into D:/VTK-source/VTK-8.2.0/library/release.
+13. [Optional, if need debug project] Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/VTK-8.2.0/library/ and move the generated directory into D:/VTK-source/VTK-8.2.0/library/debug.
+14. Users can move D:/VTK-source/VTK-8.2.0/library/ to any other directory for better management.
 
 ### Conan for other third-party libraries.
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
