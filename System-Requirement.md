@@ -12,7 +12,7 @@ configurations of computing system are listed in the following table.
   </tr>
   <tr>
     <td>OS</td>
-    <td colspan="2">Windows 7/8/10 <b>x64, Ubuntu 16.04/ Centos 7 Linux  or higher </b></td>
+    <td colspan="2">Windows 10 <b>x64, Ubuntu 16.04 or higher </b></td>
   </tr>
   <tr>
     <td>CPU</td>
@@ -37,3 +37,5 @@ Download and install “Microsoft VC++ redistribution 2013 x64” for old GTree 
 VC++ redistribution 2017 x64” for new GTree version. 
 
 ![vs2017](https://github.com/GTreeSoftware/GTree/blob/master/images/vs2017.jpg)
+
+**Note**: Windows 7/8 and old version Linux are lack of official supports. And it is not easy to get old operation systems for testing. Thus we cannot guarantee that GTree run on old system normally.
