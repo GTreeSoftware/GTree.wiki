@@ -21,8 +21,8 @@ configurations of computing system are listed in the following table.
   </tr>
   <tr>
     <td>Video Card</td>
-    <td>NVidia dedicated video card CPU</td>
-    <td>Above NVidia GTX 960</td>
+    <td>NVidia/ATi dedicated video card CPU</td>
+    <td>Above NVidia GTX 960 or ATi video card at the same level</td>
   </tr>
   <tr>
     <td>Memory</td>
