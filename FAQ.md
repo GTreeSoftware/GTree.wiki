@@ -35,3 +35,7 @@ A: In most cases, user install both Visual Studio 2017 and 2019. The Conan will 
 #### Q: Compile GTree on Linux and error ocurs : ".so: file format not recognized; treating as linker script"
 
 A: This problem occurs when user uses the downloaded prebuilt binary libraries and: 1. User decompresses the library zip file on Windowns and copy the decompressed library files to Linux. The soft link of Linux library files will lost on Windows. 2. User right click the library zip file and decompress the file. As we know, there is a bug in old version Unzip software. The soft link of Linux library files will broken. We recommend user running the command "unzip " in terminal to decompress the prebuilt binary library zip file. More information please refer to https://github.com/binance-exchange/binacpp/issues/15 
+
+#### Q: Why I cannot trace and edit traced neurites under big data mode (TDat/Most, HDF5) ?
+
+A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under image level 1, which refer to the original images. Low resolution images (image level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest.
