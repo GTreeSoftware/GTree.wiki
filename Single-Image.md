@@ -2,6 +2,9 @@
 ---
 GTree trace module automatically provides initial reconstruction of local neuronal population, and then the user can edit the reconstruction result under edit module(see [User Manual](https://github.com/GTreeSoftware/GTree/blob/master/GTree_UserGuide_20191225.pdf) section 3.6 for editing details).
 ---
+
+**Note**: In single image mode, image level is useless and set as 1, which means original image.
+
 ### Step 1 
 Import image stack: Click "OpenImage" under file menu or "OpenImage" button on tool bar. An "OpenImage" dialog will apear. Click the “open” button in the red square shown as below to import image stack (8-bit or 16-bit gray-scale, “.tif” format).
 
