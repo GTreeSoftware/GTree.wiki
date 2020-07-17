@@ -13,7 +13,7 @@
     * [Manual Tracing](https://github.com/GTreeSoftware/GTree/wiki/Manual-Tracing)
 * [Manual Revision](https://github.com/GTreeSoftware/GTree/wiki/Manual-Revision)
 * Error Checking
-    * [Traversal check](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide)
+    * [Traversal Check](https://github.com/GTreeSoftware/GTree/wiki/Traversal-check-in-brain-wide)
     * [Differences Matching](https://github.com/GTreeSoftware/GTree/wiki/Differences-Matching)
 * Big-Data
     * [TDat](https://github.com/GTreeSoftware/GTree/wiki/TDat)
