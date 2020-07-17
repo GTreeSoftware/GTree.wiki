@@ -1,9 +1,7 @@
 ### WHY HDF5？
-In order to observe local area of large image whose thickness is more than 512 pixels, GTree can creat HDF5 format data for large tif format data. User can change the image level value to load original images or low resolution images. The operations under HDF5 mode are the same as that under TDat/Mostd mode except traversal check and differences matching.
+In order to observe local area of large image whose thickness is more than 512 pixels, GTree can creat HDF5 format data for large tif format data. User can change the image level value to view images of different resolution. Image level 1 refers to the original images. If image level is bigger than the maximum level, GTree will inform user to turn down the image level. The operations under HDF5 mode are the same as that under TDat/Mostd mode except traversal check and differences matching.
 
 HDF5 is not efficiency for large scale data more than hundred GB. Please applying TDat.
-
-**Note**: If image level is bigger than the maximum level, GTree will inform user to turn down the image level.
 
 **Note**: If any axial length of target image is smaller than 512, GTree will refuse to build HDF5 dataset. 
 
