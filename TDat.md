@@ -1,5 +1,5 @@
-## TDat
-TDat is a type of big data format for neuron image. We have not acquire the full authorization to generate TDat data. Now GTree can only read TDat data. Please contact 1109220518@qq.com.
+## TDat/Mostd
+TDat is a type of big data format for neuron image. It is also named Mostd. We have not acquire the full authorization to generate TDat/Mostd data. Now GTree can only read TDat/Mostd data. Please contact 1109220518@qq.com.
 
 #### TDat creator
  The TDat creator has been developed on Windows and Linux. It can be run on PC or distributed computing system. TDat creator is based on OpenMP. The generating speed will be improved after equiping with high speed CPU, SSD/RAID.
