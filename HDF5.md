@@ -1,6 +1,10 @@
 ### WHY HDF5？
 In order to observe local area of large image whose thickness is more than 512 pixels, GTree can creat HDF5 format data for large tif format data. HDF5 is not efficiency for large scale data more than hundred GB. Please applying TDat.
 
+**Note**: If image level is bigger than the maximum level, GTree will inform user to turn down the image level.
+
+**Note**: If any axial length of target image is smaller than 512, GTree will refuse to build HDF5 dataset. 
+
 #### Step 1
 Please use fiji/imagej to slice the tif format data along z direction and save as tif image sequence in a empty directory.  Or you can use the following codes(python) shown below to carry on the work.
 
@@ -63,7 +67,6 @@ Fig.4
 
 <div align=left>
 
-**Note**: you can select the image range in advance.
 
 
 
