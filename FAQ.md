@@ -18,7 +18,7 @@ OpenGL version string: 4.6.0 NVIDIA 440.100
 OpenGL shading language version string: 4.60 NVIDIA
 ```
  
-2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed.
+2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed. GTree for Windows does not require "xcbglintegrations" plugin directory.
 
 #### Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
 
