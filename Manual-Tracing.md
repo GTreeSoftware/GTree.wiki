@@ -1,6 +1,6 @@
 GTree provides draw mode to draw the neuron fibers. There are two modes：2D and 3D.
 
-**Note**: In big data mode, Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest. 
+**Note**: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest. 
 
 ### Create curve: 
 If there is no other traced reconstruction, directly draw a new point following the below instruction. GTree will create a new curve. If there are traced reconstructions and one traced curve is set as active, user can just draw a new point near the end of the traced reconstruction. If user want to create a new curve, set the current active curve as deactive by right clicking and clicking "Toggle_Active" button after entering "Choose_Tree" mode.
