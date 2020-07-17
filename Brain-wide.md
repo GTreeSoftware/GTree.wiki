@@ -1,6 +1,6 @@
 #### GTree’s trace module provides the function to reconstruct a long-range projection neuron in population.
 
-**Note**: In big data mode, User can load low resolution image (level 2~8, level 8 refer to the lowest resolution images) to locate the region of interest. Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images.
+**Note**: In big data mode, Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~8, level 8 refer to the lowest resolution images) are use to locate the region of interest. 
 
 ### Brain-wide tracing
 
