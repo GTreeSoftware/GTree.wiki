@@ -8,11 +8,11 @@ A: This error information means that GTree cannot reorganise the traced neurites
 
 A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" above GTree windows 1.0.4 version (https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
 
-#### Q: Cannot run GTree in Linux, showing "GLEW could not be initialized: Missing GL version".
+#### Q: Cannot run GTree, showing "GLEW could not be initialized: Missing GL version".
 
 A: 
 
-1.The reason is that GPU driver software is old or broken. Please Re-install the corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. To check whether GPU driver is installed well, please run command "sudo apt-get install mesa-utils" to install glxinfo tool. Then run command "glxinfo | grep OpenGL" to get the GPU driver information. An example information of well installed GPU driver is as following:
+1.The reason is that GPU driver software is old or broken. Please Re-install the corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. To check whether GPU driver is installed well on Linux, please run command "sudo apt-get install mesa-utils" to install glxinfo tool. Then run command "glxinfo | grep OpenGL" to get the GPU driver information. An example information of well installed GPU driver is as following:
 ```
 OpenGL version string: 4.6.0 NVIDIA 440.100
 OpenGL shading language version string: 4.60 NVIDIA
