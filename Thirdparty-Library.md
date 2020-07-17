@@ -54,7 +54,7 @@ libsvm/324
 zlib/1.2.11@conan/stable
 ```
 
-5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run the command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better Release package management, like the following figure.
+5. Open anaconda powershell prompt and go to the directory which contains conanfile.txt. Run the command "conan install ." Please note there is a dot after "install" in the command. The corresponding release libraries will be acquired under the specified directory, i.e. D:/conan/. Go to D:/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. D:\conan\hdf5\1.12.0\_\_\package\abcd6e0d515a4c4276ad2833f4c668012847788f\) to other directory for better Release package management, like the following figure.
 
 ![WinLibrary](https://github.com/GTreeSoftware/GTree/blob/master/images/WinLibrary.jpg)
 
@@ -121,7 +121,7 @@ eigen/3.3.7@conan/stable
 libsvm/324
 zlib/1.2.11@conan/stable
  ```
-5. Open a terminal and go to the directory which contains _conanfile.txt_. Run the command “conan install .”. The corresponding release libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. ~/conan/hdf5/1.12.0/_/_/package/abcd6e0d515a4c4276ad2833f4c668012847788f/) to other directory for better management, like the following figure. Note that Qt 5 is installed in its specific directory before and no need to change its path.
+5. Open a terminal and go to the directory which contains _conanfile.txt_. Run the command "conan install ." Please note there is a dot after "install" in the command. The corresponding release libraries will be acquired under the specified directory, i.e. ~/conan/. Go to ~/conan/ and copy the “include” and “lib” directory of corresponding library (I.e. ~/conan/hdf5/1.12.0/_/_/package/abcd6e0d515a4c4276ad2833f4c668012847788f/) to other directory for better management, like the following figure. Note that Qt 5 is installed in its specific directory before and no need to change its path.
 
 ![library1](https://github.com/GTreeSoftware/GTree/blob/master/images/LibraryDirectory1.jpg)
 
