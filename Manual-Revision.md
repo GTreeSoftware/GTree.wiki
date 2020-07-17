@@ -1,6 +1,6 @@
 #### GTree can edit the neuron reconstruction under several operands, including node, branch and tree. We will introduce the specific details of the above operands. The following are instructions of some important functions. More details for [User Manual](https://github.com/GTreeSoftware/TEST_DATA/releases/download/UserGuide/GTree_UserGuide_20191225.pdf) section 3.6. 
 
-**Note**: In big data mode, Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest. 
+**Note**: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest. 
 
 ### Operand: Tree
 Single click on right mouse in visualization window, and choose “Choose_Tree” (red arrow in Fig.1). Single click on left mouse on the selected tree, and toggle "Toggle_Active" context button by right clicking. The active neurite is highlighted in green while deactive trees are in pink. Only active tree in green can be revised.
