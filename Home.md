@@ -27,6 +27,8 @@ quantingwei@hust.edu.cn
 ### Windows
 Please make sure that **Microsoft VC++ 2017 x64 redistribution is installed**. Just double click GTree.exe and open GTree.
 
+**Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
+
 ### Linux
 Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". If showing "GTree: permission denied", please run command "sudo chmod 777 ./GTree" to acquire the executable permission. The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC version is 2.23.
 
