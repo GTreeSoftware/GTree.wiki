@@ -8,6 +8,12 @@ A: This error information means that GTree cannot reorganise the traced neurites
 
 A: According to https://github.com/GTreeSoftware/GTree/wiki/System-Requirement, The VC++ 2017 x64 redistribution should be installed first. It can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is very important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
 
+#### Q: Error occurs when install Microsoft VC++ 2017 redistribution on Windows.
+
+A: 1. please update the Windows system and install latest official patch. From VC++ 2015, the old version Windows systems are be not supported. For example, SP1 patch should be installed on Windows server 2012 for installing VC++2015. 
+
+2. If the Windows system is not old, please use DISM.exe to repair the system library and reboot the computer. Then install VC++ 2017 again.
+
 #### Q: Cannot run GTree, showing "GLEW could not be initialized: Missing GL version".
 
 A: 
@@ -39,9 +45,3 @@ A: This problem occurs when user uses the downloaded prebuilt binary libraries a
 #### Q: Why I cannot trace and edit traced neurites under big data mode (TDat/Most, HDF5) ?
 
 A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under image level 1, which refer to the original images. Low resolution images (image level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest.
-
-#### Q: Error occurs when install Microsoft VC++ 2017 redistribution on Windows.
-
-A: 1. please update the Windows system and install latest official patch. From VC++ 2015, the old version Windows systems are be not supported. For example, SP1 patch should be installed on Windows server 2012 for installing VC++2015. 
-
-2. If the Windows system is not old, please use DISM.exe to repair the system library and reboot the computer. Then install VC++ 2017 again.
