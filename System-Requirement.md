@@ -30,7 +30,7 @@ configurations of computing system are listed in the following table.
     <td>More than 4GB</td>
   </tr>
 </table>
-The laptop with the above configurations is also suitable for running GTree.
+The laptop with the above configurations is also suitable for running GTree. If GPU memory is small, large 3D image cannot be loaded totally into GTree at one time. 
 
 ### Windows Requirement
  "Microsoft VC++ redistribution 2013 x64" for old GTree while "Microsoft
