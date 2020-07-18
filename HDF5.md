@@ -36,7 +36,7 @@ Fig.1
 <div align=left>
 
 #### Step 3
-Click the “Select Tiff” button and import the whole obtained pictures in step 1. Set the resolutions of the target HDF5 file. The resolutions cannot be modified anymore in generated HDF5 file.
+Click the “Select Tiff” button and import the whole obtained pictures in step 1. Set the resolutions of the target HDF5 file. The resolutions cannot be modified in generated HDF5 file.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/HDF5/2.png" alt="fig 2"/>
