@@ -26,7 +26,11 @@ OpenGL shading language version string: 4.60 NVIDIA
  
 2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed. GTree for Windows does not require "xcbglintegrations" plugin directory.
 
-#### Q: Cannot run GTree in Linux, showing "GLIBC_2.XX not found".
+#### Q: Cannot run GTree on Linux, qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+
+A: It means that plugin directories "platforms" and "xcbglintegrations" are not existed. Please use the new version of GTree or download and install Qt 5 library from  http://download.qt.io/ .
+
+#### Q: Cannot run GTree on Linux, showing "GLIBC_2.XX not found".
 
 A: The error message means that user's Linux version is low and GTree is compiled on higher version Linux. GLIBC is the basic C runtime library of Linux and we do not recomment upgrading glibc beyond the official support. Please upgrade the Linux or compile the GTree project on low version Linux.
 
