@@ -2,6 +2,8 @@
 
 **Note**: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under level 1, which refer to the original images. Low resolution images (level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest. 
 
+**Note**: Resolution values are bound to the metadata file for TDat/Mostd and HDF5. It is not suggested modifying the resolution values in GTree when import TDat/Mostd and HDF5.
+
 ### Brain-wide tracing
 
 #### Step 1 
