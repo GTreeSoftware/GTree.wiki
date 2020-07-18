@@ -25,7 +25,7 @@ quantingwei@hust.edu.cn
 ## How to run
 
 ### Windows
-Please make sure that Microsoft VC++ 2017 x64 redistribution is installed. Just double click GTree.exe and open GTree.
+Please make sure that **Microsoft VC++ 2017 x64 redistribution is installed**. Just double click GTree.exe and open GTree.
 
 ### Linux
 Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". If showing "GTree: permission denied", please run command "sudo chmod 777 ./GTree" to acquire the executable permission. The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC version is 2.23.
