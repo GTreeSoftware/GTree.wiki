@@ -1,16 +1,5 @@
 ## Build On Linux
-The environment of the tutorial is CentOS 7, GCC 7
-
-### Install newer GCC 
-Run:
-
-`sudo yum install centos-release-scl`
-
-`sudo yum install devtoolset-7` #Install GCC 7
-
-`scl enable devtoolset-7 bash`
-
-Edit ~/.bashrc and add: source /opt/rh/devtoolset-7/enable
+The environment of the tutorial is Ubuntu, GCC 8.4
 
 ### Open Project
 Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. Set INCLUDE_PATH and LIBS to your library path. Configure other project setting following QtCreator tutorial and then click build.
