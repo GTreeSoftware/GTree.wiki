@@ -32,7 +32,7 @@ A: The error message means that user's Linux version is low and GTree is compile
 
 #### Q: Cannot run GTree in Linux, showing "Segment fault".
 
-A: In most cases the reasons are: 1. Reference to error libraries 2. Lost libraries 3. The GLIBC required by GTree is not found, or the glibc version is low.
+A: In most cases the reasons are: 1. Reference to error libraries 2. Lost libraries 3. The GLIBC required by GTree is not found, or the glibc version is low, which means the Linux version is low.
 
 #### Q: When compiling, error "Unreferenced to _CxxFrameHandler4" shows.
 
