@@ -41,4 +41,4 @@ The version of Linux C base runtime library, named GLIBC, should be equal to or 
 
 ![vs2017](https://github.com/GTreeSoftware/GTree/blob/master/images/vs2017.jpg)
 
-**Note**: Windows 7/8 and old version Linux are lack of official supports. And it is not easy to get old operation systems for testing. Thus we cannot guarantee that GTree run on old system normally.
+**Note**: Windows 7/8 and old version Linux are lack of official supports. And it is not easy to get old operation systems for testing. Thus we cannot guarantee that GTree runs on old system normally.
