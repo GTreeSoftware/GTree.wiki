@@ -39,3 +39,9 @@ A: This problem occurs when user uses the downloaded prebuilt binary libraries a
 #### Q: Why I cannot trace and edit traced neurites under big data mode (TDat/Most, HDF5) ?
 
 A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under image level 1, which refer to the original images. Low resolution images (image level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest.
+
+#### Q: Error occurs when install Microsoft VC++ 2017 redistribution on Windows.
+
+A: 1. please update the Windows system and install latest official patch. From VC++ 2015, the old version Windows systems are be not supported. For example, SP1 patch should be installed on Windows server 2012 for installing VC++2015. 
+
+2. If the Windows system is not old, please use DISM.exe to repair the system library and reboot the computer. Then install VC++ 2017 again.
