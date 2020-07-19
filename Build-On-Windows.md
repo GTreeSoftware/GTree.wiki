@@ -32,6 +32,8 @@ If user install Qt 5 under new path, Visual Studio will inform that Qt library f
 
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/1.png)
 
+![Fig2](https://github.com/GTreeSoftware/GTree/blob/master/images/Includedirectory.jpg)
+
 
 3.Change linker path(similar to including path). 3rd libaries are the same as Linux version needs.
 
