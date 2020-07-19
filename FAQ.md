@@ -48,7 +48,7 @@ A: This problem occurs when user uses the downloaded prebuilt binary libraries a
 
 #### Q: Why I cannot trace and edit traced neurites under big data mode (TDat/Most, HDF5) ?
 
-A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under image level 1, which refer to the original images. Low resolution images (image level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are use to locate the region of interest.
+A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editing operation should be performed under image level 1, which refer to the original images. Image level number N, refers to 2^(N-1) downsampled images. Low resolution images (image level 2~N, level N refer to the lowest resolution images. The maximum level can be seen in mostd directory) are only used to locate the region of interest.
 
 #### Q: Windows GTree will suspend after starting long time work. User must press "enter" button in CMD window of GTree to resume GTree.
 
