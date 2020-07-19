@@ -16,6 +16,8 @@ Click [here](https://github.com/GTreeSoftware/GTree/tree/master/Windows) for mor
 ### Open Project
 Extract GTree source archieve and enter the project directory. Open GTree_vs2017.sln file and start environmental configuration. The environment is already configured to disk D by default.
 
+If user install Qt 5 under new path, Visual Studio will inform that Qt library files cannot be found. Please right click on the "Solution GTree_VS2017" and click "Change solution's Qt version" to set the new Qt 5. 
+
 ### Windows compilation
 
 1.Open GTree.sln in Visual Studio 2017
