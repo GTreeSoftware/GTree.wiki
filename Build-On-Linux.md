@@ -1,10 +1,19 @@
 ## Build On Linux
 The environment of the tutorial is Ubuntu, GCC 8.4. As Visual Studio can export Qt project for Linux easily, we manager GTree codes in Visual Studio project (.sln) on Windows and Qt project (.pro) on Linux, rather than cmake.
 
-### Open Project
-Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. Set INCLUDE_PATH and LIBS to your library path. Configure other project setting following QtCreator tutorial and then click build.
+### Compilation
+1. Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. 
+2. Set INCLUDE_PATH and LIBS to user own library path. Configure other project setting following QtCreator tutorial.
+3. Click build button.
 
 ![snapshot](https://github.com/GTreeSoftware/GTree/blob/master/Linux/20200511114817.png)
+
+### Make Portable Package [option]
+User can run GTree from QtCreator directly, but may fail to run GTree by open GTree in QtCreator Release directory. The dynamic library files (.so) are not put into the start-up directory. User can make a new directory and put GTree and the corresponding dynamic library files (.so) into the directory. Make a Linux script to add library search path and run GTree. The directory is regard as the GTree portable package. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
+
+1. VTK dynamic library files  and soft link files (.so.X). I.e. they are located under ~/Library/debug/vtk/lib/ .
+2. Library files and soft link files, including libQt5Core.so.X, libQt5Gui.so.X, Qt5Widgets.so.X, libQt5DBus.so.X, libQt5X11Extras.so.X, libQt5XcbQpa.so.X. I.e. they are located under ~/Qt5.12.5/5.12.5/gcc_64/lib
+3. "platforms" and "xcbglintegrations" directory. Please copy the entire directory into the start-up directory rather than copy the library files. I.e. They are located under ~/Qt5.12.5/5.12.5/gcc_64/plugins
 
 
 ## FAQ
