@@ -34,7 +34,7 @@ Extract GTree source archieve and enter the project directory. Open GTree_vs2017
 
 ### Make Portable Package [option]
 
-User can run GTree from Visual Studio directly, but may fail to run GTree by open GTree.exe in Visual Studio x64/Release directory. The dynamic library files (*.dll) are not put into the start-up directory. User can make a new directory and put GTree.exe and the corresponding dynamic library files (*.dll) into the directory. Then user can open GTree.exe in the new directory directly, which is regard as the GTree portable package. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
+User can run GTree from Visual Studio directly, but may fail to run GTree by open GTree.exe in Visual Studio x64/Release directory. The dynamic library files (.dll) are not put into the start-up directory. User can make a new directory and put GTree.exe and the corresponding dynamic library files (.dll) into the directory. Then user can open GTree.exe in the new directory directly, which is regard as the GTree portable package. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
 
 1. VTK dynamic library files. I.e. they are located under D:\Library\VTK-8.2.0\library\release\bin\ .
 2. Qt5Core.dll, Qt5Gui.dll, Qt5Widgets.dll. I.e. they are located under D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\bin\
