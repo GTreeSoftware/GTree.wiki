@@ -56,7 +56,7 @@ A: In old version Windows, the program with CMD will be suspended automatically 
 
 #### Q: On Windows, Visual Studio warn "QDialog.h, QMessageBox et. al, not found".
 
-A: Please make sure that Qt 5 has been installed and Qt VS Tools in Visual Studio has been installed and well configured. Please right click on the "Solution GTree_VS2017" and click "Change solution's Qt version" to set the new Qt 5.
+A: Please make sure that Qt 5 has been installed and Qt VS Tools in Visual Studio has been installed and well configured. Please right click on the "Solution GTree_VS2017" and click "Change solution's Qt version" to set the new Qt 5. It is a bug of Qt VS Tools.
 
 #### Q: On Windows, Visual Studio warn "stdio.h, io.h, et. al, not found". 
 
