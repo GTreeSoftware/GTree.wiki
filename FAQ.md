@@ -18,7 +18,7 @@ A: 1. please update the Windows system and install latest official patch. From V
 
 A: 
 
-1.The reason is that GPU driver software is old or broken. GTree requires discrete graphics card (GPU) to visualize the 3D volume image. Please Re-install the corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. To check whether GPU driver is installed well on Linux, please run command "sudo apt-get install mesa-utils" to install glxinfo tool. Then run command "glxinfo | grep OpenGL" to get the GPU driver information. An example information of well installed GPU driver is as following:
+1.The reason is that GPU is weak or GPU driver software is broken. GTree requires discrete graphics card (GPU) to visualize the 3D volume image. Please Re-install the corresponding GPU driver. For Linux on virtual machine, the OpenGL version supported is limited, thus it is not suggested run GTree on virtual machine. To check whether GPU driver is installed well on Linux, please run command "sudo apt-get install mesa-utils" to install glxinfo tool. Then run command "glxinfo | grep OpenGL" to get the GPU driver information. An example information of well installed GPU driver is as following:
 ```
 OpenGL version string: 4.6.0 NVIDIA 440.100
 OpenGL shading language version string: 4.60 NVIDIA
