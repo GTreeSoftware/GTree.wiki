@@ -44,7 +44,7 @@ If user install Qt 5 under new path, Visual Studio will inform that Qt library f
 
 ### Make Executable Package 
 
-User cannot run GTree from Visual Studio directly. The dynamic library files (.dll) are not put into the start-up Debug/Release directory. User can put the corresponding dynamic library files (.dll) into the directory. Then user can run GTree through Visual Studio or directly double click GTree.exe. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
+User cannot run GTree from Visual Studio directly. The corresponding dynamic library files (.dll) are not put into the x64/Debug or x64/Release directory which contains the GTree.exe. User can put the corresponding dynamic library files (.dll) into the directory. Then user can run GTree through Visual Studio or directly double click GTree.exe. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
 
 1. VTK dynamic library files. I.e. they are located under D:\Library\VTK-8.2.0\library\release\bin\ .
 2. Qt5Core.dll, Qt5Gui.dll, Qt5Widgets.dll. I.e. they are located under D:\Qt\Qt5.12.5\5.12.5\msvc2017_64\bin\
