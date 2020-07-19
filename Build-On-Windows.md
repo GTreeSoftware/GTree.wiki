@@ -32,6 +32,9 @@ Extract GTree source archieve and enter the project directory. Open GTree_vs2017
 
 4. Set build type as x64/Release. Click Build-->Build Solution to compile GTree.
 
+5. If user introduce other version of libraries, please check Project Properties-->Linker-->Input->Additional Dependencies and change the name of imported library files.
+
+
 ### Make Portable Package [option]
 
 User can run GTree from Visual Studio directly, but may fail to run GTree by open GTree.exe in Visual Studio x64/Release directory. The dynamic library files (.dll) are not put into the start-up directory. User can make a new directory and put GTree.exe and the corresponding dynamic library files (.dll) into the directory. Then user can open GTree.exe in the new directory directly, which is regard as the GTree portable package. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
