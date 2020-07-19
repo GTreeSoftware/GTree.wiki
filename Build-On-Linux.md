@@ -11,7 +11,7 @@ The environment of the tutorial is Ubuntu, GCC 8.4. As Visual Studio can export 
 ### Make Executable Package
 User can run GTree from QtCreator directly, but may fail to run GTree by open GTree in QtCreator Release directory. The dynamic library files (.so) are not put into the Debug/Release directory which contains GTree program. User can make a new directory and put GTree and the corresponding dynamic library files (.so) into the directory. Make a Linux script "run_local.sh" to add library search path and run GTree. As Conan provide static link library rather than dynamic library, some 3rd dymnamic library files are not in need. The corresponding dynamic library files required by latest GTree are:
 
-1. VTK dynamic library files  and soft link files (.so.X). I.e. they are located under ~/Library/debug/vtk/lib/ .
+1. All VTK dynamic library files  and soft link files (.so.X). I.e. they are located under ~/Library/debug/vtk/lib/ .
 2. Library files and soft link files, including libQt5Core.so.X, libQt5Gui.so.X, Qt5Widgets.so.X, libQt5DBus.so.X, libQt5X11Extras.so.X, libQt5XcbQpa.so.X, libicudata.so.56, libicui18n.so.56, libicuuc.so.56. I.e. they are located under ~/Qt5.12.5/5.12.5/gcc_64/lib
 3. "platforms" and "xcbglintegrations" directory. Please copy the entire directory into the start-up directory rather than copy the library files. I.e. They are located under ~/Qt5.12.5/5.12.5/gcc_64/plugins
 
