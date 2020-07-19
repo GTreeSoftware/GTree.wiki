@@ -5,6 +5,8 @@ For Visual Studio 2017, most of Debug/Release prebuilt binary packages, includin
 
 For Ubuntu 16.04 or higher, GCC 8.4, most of Debug/Release prebuilt binary packages, including VTK, except _Qt_ _5_, can be downloaded from https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.2 . The archive file is about 195 MB.
 
+User can also install Qt 5, build VTk, and use Conan to acquire third-party libraries themselves by following the instruction. 
+
 ## Windows 
 
 ### Qt 5
