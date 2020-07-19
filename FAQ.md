@@ -53,3 +53,11 @@ A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editin
 #### Q: Windows GTree will suspend after starting long time work. User must press "enter" button in CMD window of GTree to resume GTree.
 
 A: In old version Windows, the program with CMD will be suspended automatically if there is no interactive operation for a long time. And if users select the words in CMD window, the program will also be suspended. Users need to press any key in CMD window to resume the program. There are 2 solutions: 1. Update Windows system. 2. Turn off the Quick Edit mode and insert mode of CMD window.
+
+#### Q: On Windows, Visual Studio warn "QDialog.h, QMessageBox et. al, not found".
+
+A: Please make sure that Qt 5 has been installed and Qt VS Tools in Visual Studio has been installed and well configured. Please right click on the "Solution GTree_VS2017" and click "Change solution's Qt version" to set the new Qt 5.
+
+#### Q: On Windows, Visual Studio warn "stdio.h, io.h, et. al, not found". 
+
+A: The Windows SDK kit of Visual Studio is not configured correctly. Please click Project-->Properties--->General-->Windows SDK Versions and set the installed SDK version.
