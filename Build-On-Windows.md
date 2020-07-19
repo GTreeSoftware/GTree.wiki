@@ -29,9 +29,9 @@ If user install Qt 5 under new path, Visual Studio will inform that Qt library f
    a.Open the properties of GTree project by short cut "alt + Enter"
 
    b.Change the default path to corresponding path.
+
 ![fig 1](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/1.png)
 
-![fig 2](https://github.com/tofukuai/GTree-figures/blob/master/figures/windows/2.png)
 
 3.Change linker path(similar to including path). 3rd libaries are the same as Linux version needs.
 
