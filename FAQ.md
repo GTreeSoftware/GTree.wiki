@@ -52,4 +52,4 @@ A: In big data mode (TDat/Mostd, HDF5), Soma location, tracing and manual editin
 
 #### Q: Windows GTree will suspend after starting long time work. User must press "enter" button in CMD window of GTree to resume GTree.
 
-A: In old version Windows, the program with CMD will be suspended automatically if there is no interactive operation for long time. And if user select the words in CMD window, the program will also be suspended. User need to press any key in CMD window to resume the program. There are 2 solutions: 1. Update Windows system. 2. Turn off the Quick Edit mode and Insert mode of CMD window.
+A: In old version Windows, the program with CMD will be suspended automatically if there is no interactive operation for a long time. And if users select the words in CMD window, the program will also be suspended. Users need to press any key in CMD window to resume the program. There are 2 solutions: 1. Update Windows system. 2. Turn off the Quick Edit mode and insert mode of CMD window.
