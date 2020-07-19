@@ -10,6 +10,8 @@ Following is the instruction to build 64-bit new GTree version. The compiling en
 
 + Third-party libraries. [help](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 
++ Windows SDK Kits. The GTree project introduces the latest Windows 10 SDK 10.0.17763.0. If user does not install this SDK version, Visual Studio will warn "stdio.h, io.h, et. al, not found". Please click Project-->Properties--->General-->Windows SDK Versions and set the installed SDK version.
+
 ### Acquire GTree Source
 Click [here](https://github.com/GTreeSoftware/GTree/tree/master/Windows) for more details. 
 
