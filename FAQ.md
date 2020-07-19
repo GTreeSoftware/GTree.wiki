@@ -60,4 +60,4 @@ A: Please make sure that Qt 5 has been installed and Qt VS Tools in Visual Studi
 
 #### Q: On Windows, Visual Studio warn "stdio.h, io.h, et. al, not found". 
 
-A: The Windows SDK kit of Visual Studio is not configured correctly. Please click Project-->Properties--->General-->Windows SDK Versions and set the installed SDK version.
+A: The Windows SDK kit of Visual Studio is not installed or configured correctly. Please click Project-->Properties--->General-->Windows SDK Versions and set the installed SDK version.
