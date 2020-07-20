@@ -88,7 +88,7 @@ Fig.8
 <div align=left>
 
 #### Step 5
-Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI. User can also select a neurite and trace it at brain-wide. The parameters under "Axon" panel in the left of GTree control the brain-wide tracing.
+Trace along the axon neurite: Single click on “Run” button (Shortcut: T) then the neurite is traced in the current ROI. User can also select a neurite and trace it at brain-wide. The parameters under "Axon" panel in the left of GTree control the brain-wide tracing. The functions of the paramters can be seen in user manual https://github.com/GTreeSoftware/GTree/wiki/User-Manual .
 
 <div align=center>
 <img src="https://github.com/GTreeSoftware/GTree/blob/master/images/continue-trace.gif" alt="continue-trace"/>
