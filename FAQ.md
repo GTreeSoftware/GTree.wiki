@@ -42,9 +42,9 @@ A: In most cases the reasons are: 1. Reference to error libraries 2. Lost librar
 
 A: In most cases, user install both Visual Studio 2017 and 2019. The Conan will download the 3rd libraries for Visual Studio 2019 in default. If user introduces the libraries acquired from Conan and compiles GTree using Visual Studio 2017, this error ocurs. The solution is that compiling GTree using Visual Studio 2019, or uninstalling Visual Studio 2019 and re-installing 3rd libraries for Visual Studio 2017 using Conan. 
 
-#### Q: Compile GTree on Linux and error ocurs : ".so: file format not recognized; treating as linker script"
+#### Q: Compile GTree on Linux and error ocurs : ".so: file format not recognized; treating as linker script"; Or "/usr/bin/ld: cannot find -lvtkXXXX"
 
-A: This problem occurs when user uses the downloaded prebuilt binary libraries and: 1. User decompresses the library zip file on Windowns and copy the decompressed library files to Linux. The soft link of Linux library files will lost on Windows. 2. User right click the library zip file and decompress the file. As we know, there is a bug in old version Unzip software. The soft link of Linux library files will broken. We recommend user running the command "unzip " in terminal to decompress the prebuilt binary library zip file. More information please refer to https://github.com/binance-exchange/binacpp/issues/15 
+A: This problem occurs when user uses the downloaded prebuilt binary libraries and: 1. User decompresses the library zip file on Windowns and copy the decompressed library files to Linux. The soft link of Linux library files will lost on Windows. 2. User right click the library zip file and decompress the file. Run "ls -al" command and user will find that the soft link ".so*-->[Real file]" is broken and terminal just shows ".so*". As we know, there is a bug in old version Unzip software. The soft link of Linux library files will broken. We recommend user running the command "sudo unzip [packagename]" in terminal to decompress the prebuilt binary library zip file and keep the soft link well. More information please refer to https://github.com/binance-exchange/binacpp/issues/15 
 
 #### Q: Why I cannot trace and edit traced neurites under big data mode (TDat/Most, HDF5) ?
 
