@@ -29,6 +29,10 @@ configurations of computing system are listed in the following table.
     <td>2GB</td>
     <td>More than 4GB</td>
   </tr>
+<tr>
+    <td>Software</td>
+<td colspan="2">NVidia GPU driver, Microsoft VC++ 2017 x64 Redistributable Packages (Windows) </b></td>
+  </tr>
 </table>
 The laptop with the above configurations is also suitable for running GTree. If GPU memory is small, large 3D image cannot be loaded totally into GTree at one time. 
 
