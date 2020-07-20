@@ -6,7 +6,7 @@ The followings are examples.
 #### Menu Bar
 ![menub](https://github.com/GTreeSoftware/GTree/blob/master/images/ubuntumenu.jpg)
 
-On Windows, the menu bar is at the top of GTree interface. On Ubuntu, the menu bar is at the top of the system interface.
+On Windows, the menu bar is at the top of GTree interface. On Ubuntu 16, the menu bar is at the top of the system interface.
 
 
 #### When working
