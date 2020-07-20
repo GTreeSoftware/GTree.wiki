@@ -61,3 +61,7 @@ A: Please make sure that Qt 5 has been installed and Qt VS Tools in Visual Studi
 #### Q: On Windows, Visual Studio warn "stdio.h, io.h, et. al, not found". 
 
 A: The Windows SDK kit of Visual Studio is not installed or configured correctly. Please click Project-->Properties--->General-->Windows SDK Versions and set the installed SDK version.
+
+#### Q: On Ubuntu, I cannot find the menu bar.
+
+A: Please see https://github.com/GTreeSoftware/GTree/wiki/GUI-Difference-between-Windows-Linux . The GUI interfaces of different version of Linux and Windows are different. GTree introduces Qt 5, the cross-platform GUI framework. The Qt 5 GUI on differenct system are determined by the corresponding system GUI component.
