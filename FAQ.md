@@ -28,7 +28,7 @@ OpenGL shading language version string: 4.60 NVIDIA
 
 #### Q: Cannot run GTree on Linux, qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
 
-A: It means that plugin directories "platforms" and "xcbglintegrations" are not existed. Please use the new version of GTree or download and install Qt 5 library from  http://download.qt.io/ .
+A: It means that plugin directories "platforms" and "xcbglintegrations" are not existed. Please (1) use the new version of GTree. Or (2) download and install Qt 5 library from  http://download.qt.io/ .
 
 #### Q: Cannot run GTree on Linux, showing "GLIBC_2.XX not found".
 
