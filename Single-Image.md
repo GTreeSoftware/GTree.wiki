@@ -66,7 +66,7 @@ Fig.5
 <div align=left>
 
 ### Step 6 
-Although there is no soma, tracing operation can still be processed.
+Although there is no soma, tracing operation can still be processed. The parameters under panel "NeuroGPS" in the left of GTree, control the location of soma and tracing of single image.
 
 <div align=center>
 <img src="https://github.com/GTreeSoftware/GTree/blob/master/images/single-trace.gif" alt="fig 6"/>
