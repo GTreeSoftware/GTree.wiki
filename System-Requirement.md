@@ -20,8 +20,8 @@ configurations of computing system are listed in the following table.
     <td>Intel I7</td>
   </tr>
   <tr>
-    <td>Video Card</td>
-    <td>NVidia/ATi dedicated video card CPU</td>
+    <td>Graphics Card</td>
+    <td>NVidia/ATi discrete graphics card CPU</td>
     <td>Above NVidia GTX 960 or ATi video card at the same level</td>
   </tr>
   <tr>
