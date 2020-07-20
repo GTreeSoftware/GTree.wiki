@@ -24,6 +24,8 @@ quantingwei@hust.edu.cn
 
 ## How to run
 
+On Windows and Linux, please install the corresponding GPU driver software correctly. Discrete GPU is required by GTree for 3D volume image rendering.
+
 ### Windows
 Please make sure that **Microsoft VC++ 2017 x64 redistribution is installed**. Just double click GTree.exe and open GTree.
 
