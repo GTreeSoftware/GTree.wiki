@@ -1,6 +1,16 @@
 ## Build On Linux
 The environment of the tutorial is Ubuntu, GCC 8.4. As Visual Studio can export Qt project for Linux easily, we manager GTree codes in Visual Studio project (.sln) on Windows and Qt project (.pro) on Linux, rather than cmake.
 
+### Prerequisites
+
++ GCC 8.4 compiler.
+
++ Qt5 library and QtCreator. They can be downloaded on https://download.qt.io/archive/qt/ . QtCreator is the C++ IDE, which is the same as Visual Studio on Windows.
+
++ Third-party libraries. [help](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
+
++ GPU driver. Please make sure that GPU driver software for the discrete graphics card is installed correctly on User's computer.
+
 ### Compilation
 1. Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. 
 2. Set INCLUDE_PATH and LIBS to user own library path. Configure other project setting following QtCreator tutorial.
