@@ -9,7 +9,7 @@ The environment of the tutorial is Ubuntu, GCC 8.4. As Visual Studio can export 
 
 + Third-party libraries. [help](https://github.com/GTreeSoftware/GTree/wiki/Thirdparty-Library)
 
-+ GPU driver. Please make sure that GPU driver software for the discrete graphics card is installed correctly on User's computer.
++ GPU driver. Please make sure that GPU driver software for the discrete graphics card is installed correctly on User's computer. Run command "sudo glxinfo | grep OpenGL" to check whether current GPU supports the OpenGL 4.
 
 ### Compilation
 1. Extract GTree source archieve and enter the project directory. Use QtCreator to open "GTree.pro" file. "GTree.pro" file is the project file the same as ".sln" file for visual studio. Open and edit "GTree.pro" file. 
