@@ -4,7 +4,7 @@ Following is the instruction to build 64-bit new GTree version. The compiling en
 
 ### Prerequisites
 + Microsoft Visual Studio 2017 or later version - Free community version can be downloaded [here](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe).
-+ [Qt5 source](https://download.qt.io/archive/qt/) - After download, click Tools Menu-->Extesions and Updates, search and install Qt VS Tools in Visual Studio. Restart Visual Studio and click Qt VS Tools --> Qt Options, and then add the path to the installed Qt 5.
++ [Qt5 library](https://download.qt.io/archive/qt/) - After download, click Tools Menu-->Extesions and Updates, search and install Qt VS Tools in Visual Studio. Restart Visual Studio and click Qt VS Tools --> Qt Options, and then add the path to the installed Qt 5.
 
 ![qtoption](https://github.com/GTreeSoftware/GTree/blob/master/images/qtoption.jpg)
 
