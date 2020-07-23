@@ -5,7 +5,7 @@ Global Tree Reconstruction System (GTree) is a fast, cross-platform (Windows, Li
 
 The detailed installation and usage instructions can be found in Wiki. For any questions, feedback and comments in the usage of GTree, please contact the authors. (Github project collaborators' Email addresses are valid)
 
-## How to run
+## How to Run GTree
 
 ### Prerequisite
 On Windows and Linux, please install the latest GPU driver software according to user's GPU model. Discrete GPU is required by GTree for 3D volume image rendering. The system requirement can be found on https://github.com/GTreeSoftware/GTree/wiki/System-Requirement .
