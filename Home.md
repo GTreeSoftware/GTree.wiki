@@ -8,7 +8,8 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 ## How to Run GTree
 
 ### Prerequisite
-On Windows and Linux, please install the latest GPU driver software according to user's GPU model. Discrete GPU is required by GTree for 3D volume image rendering. The system requirement can be found on https://github.com/GTreeSoftware/GTree/wiki/System-Requirement .
+1. On Windows and Linux, please install the latest GPU driver software according to user's GPU model. Discrete GPU is required by GTree for 3D volume image rendering. The system requirement can be found on https://github.com/GTreeSoftware/GTree/wiki/System-Requirement .
+2. Download GTree excutable package from https://github.com/GTreeSoftware/GTree/releases . The corresponding packages are named as "GTree_Linux_Portable_XXX" and "GTree_Windows_Portable_XXX"
 
 ### Windows
 1. Install **Microsoft VC++ 2017 x64 redistribution is installed**. **Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
