@@ -24,11 +24,11 @@ OpenGL version string: 4.6.0 NVIDIA 440.100
 OpenGL shading language version string: 4.60 NVIDIA
 ```
  
-2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" are existed. GTree for Windows does not require "xcbglintegrations" plugin directory.
+2. Check GTree directory and ensure whether plugin directories "platforms" and "xcbglintegrations" exist. GTree for Windows does not require "xcbglintegrations" plugin directory.
 
 #### Q: Cannot run GTree on Linux, qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
 
-A: It means that plugin directories "platforms" and "xcbglintegrations" are not existed. Please (1) use the new version of GTree above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). Or (2) download and install Qt 5 library from  http://download.qt.io/ .
+A: It means that plugin directories "platforms" and "xcbglintegrations" do not exist. Please (1) use the new version of GTree above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). Or (2) download and install Qt 5 library from  http://download.qt.io/ .
 
 #### Q: Cannot run GTree on Linux, showing "GLIBC_2.XX not found".
 
