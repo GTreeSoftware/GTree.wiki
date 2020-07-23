@@ -5,6 +5,26 @@ Global Tree Reconstruction System (GTree) is a fast, cross-platform (Windows, Li
 
 The detailed installation and usage instructions can be found in Wiki. For any questions, feedback and comments in the usage of GTree, please contact the authors. (Github project collaborators' Email addresses are valid)
 
+## How to run
+
+### Prerequisite
+On Windows and Linux, please install the latest GPU driver software according to user's GPU model. Discrete GPU is required by GTree for 3D volume image rendering. The system requirement can be found on https://github.com/GTreeSoftware/GTree/wiki/System-Requirement .
+
+### Windows
+1. Install **Microsoft VC++ 2017 x64 redistribution is installed**. **Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
+
+2. Just double click GTree.exe and open GTree.
+
+### Linux
+1. Install the corresponding GPU driver on user's computer. Run command "glxinfo | grep OpenGL" to check whether GPU driver is installed correctly. 
+2. Go to GTree directory, open terminal and run "sh ./run_local.sh". 
+3. If showing "GTree: permission denied", please run command "sudo chmod 777 ./GTree" to acquire the executable permission. 
+
+The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC (C base Runtime library of Linux) version is 2.23, refering to Ubuntu 16.04.
+
+### FAQ
+Please turn to https://github.com/GTreeSoftware/GTree/wiki/FAQ for more information.
+
 ## License
 GTree used Revised MIT LICENSE for academic research.
 
@@ -22,17 +42,3 @@ quantingwei@hust.edu.cn
 * [Bug Tracking](https://www.nitrc.org/tracker/?group_id=1442)
 * [Feature Request](https://www.nitrc.org/tracker/?group_id=1442)
 
-## How to run
-
-On Windows and Linux, please install the latest GPU driver software according to user's GPU model. Discrete GPU is required by GTree for 3D volume image rendering.
-
-### Windows
-Please make sure that **Microsoft VC++ 2017 x64 redistribution is installed**. Just double click GTree.exe and open GTree.
-
-**Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
-
-### Linux
-Please make sure that GPU driver is installed normally. Go to GTree directory, open terminal and run "sh ./run_local.sh". If showing "GTree: permission denied", please run command "sudo chmod 777 ./GTree" to acquire the executable permission. The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC (C base Runtime library of Linux) version is 2.23, refering to Ubuntu 16.04.
-
-### FAQ
-Please turn to https://github.com/GTreeSoftware/GTree/wiki/FAQ for more information.
