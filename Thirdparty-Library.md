@@ -9,7 +9,7 @@ User can also install Qt 5, build VTk, and use Conan to acquire third-party libr
 
 ## Windows 
 
-### Qt 5
+### Qt 5 Installation
 _Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free and open-source for community users and the _Qt_ community provides an official pre-built release for all platforms. So, We can download and install the Qt5 libraries freely. However, the compilation process of _Qt_ _5_  is too long and requires high-performance computer.
 1. Install Visual studio 2017 or higher.
 2. Go to http://download.qt.io/ and download _Qt_ _5_  installer, i.e. http://download.qt.io/official_releases/qt/5.12/5.12.5/qt-opensource-windows-x86-5.12.5.exe
@@ -20,7 +20,7 @@ _Qt_ _5_ is the cross-platform GUI framework applied in GTree. _Qt_ _5_ is free 
 
 If user download newer _Qt_, please note that _VTk_ library files bind to the _Qt_ link library files. _VTK _needs to be rebuilt if uses different versions of _Qt_.
 
-### VTK installation
+### VTK Installation
 The configuration of _VTK_ should be specified or _VTK_ will be not compatible with __Qt_ _5_._ The APIs of _VTK_ are changed frequently, thus the version of _VTK_ is specified as 8.2.0. 
 1. Download _VTK_ 8.2.0 source from https://www.vtk.org/files/release/8.2/VTK-8.2.0.tar.gz.
 2. Decompress the archive file to target directory, i.e. D:/VTK-source/VTK-8.2.0. Make sub directory D:/VTK-source/VTK-8.2.0/build/, D:/VTK-source/VTK-8.2.0/library/debug and D:/VTK-source/VTK-8.2.0/library/release.
@@ -40,7 +40,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 13. [Optional, if need debug project] Click Build menu->Batch build. Just tick ALL_BUILD Debug/x64 and build. Wait. If there is no errors, Click Build menu->Batch build. Just tick INSTALL Debug/x64 and build. Go to D:/VTK-source/VTK-8.2.0/library/ and move the generated directory into D:/VTK-source/VTK-8.2.0/library/debug.
 14. Users can move D:/VTK-source/VTK-8.2.0/library/ to any other directory for better management.
 
-### Conan for other third-party libraries.
+### Conan for other third-party libraries
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager.
 1. Install Anaconda/Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open anaconda powershell prompt and run the command “pip install conan”.
@@ -109,7 +109,7 @@ The configuration of _VTK_ should be specified or _VTK_ will be not compatible w
 
 **Note**: If showing "CMake Error, X11_Xt_LIB could not be found.  Required for VTK", run command "sudo apt-get install libxt-dev"
 
-## Conan for other third-party libraries.
+## Conan for other third-party libraries
 Except for _Qt_ _5_ and _VTK_, GTree requires _eigen3_, _libtiff_, _libsvm_, _hdf5_, _tree.hh_ and _zlib_. These libraries can be acquired by _Conan_, a C++ package manager. The  _libtiff_ and _hdf5_ are acquired by Conan on Linux and rely on other dependencies: _xz_utils_, _libwebp_, _libjpeg_, _jbig_. These libraries will be downloaded by Conan automatically.  
 1. Install Miniconda python3 from https://docs.conda.io/en/latest/miniconda.html.
 2. Open a terminal and run the command “pip install conan”.
