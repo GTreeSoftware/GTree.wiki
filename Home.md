@@ -23,6 +23,9 @@ The detailed installation and usage instructions can be found in Wiki. For any q
 
 The GTree has passed test on Ubuntu 16.04 and 18.04. The minimum GLIBC (C base Runtime library of Linux) version is 2.23, refering to Ubuntu 16.04.
 
+### Note for SWC
+In GTree, one SWC file can just store one neuron. This strategy is helpful for the subsequent analysis. If one SWC file includes multiple neuron, It will cause problems in GTree. We provide python script to split the SWC file into multiple SWC files which just include one neuron. It can be downloaded on https://github.com/GTreeSoftware/GTree/tree/master/ReorganizeSWC. More information can be found on https://github.com/GTreeSoftware/GTree/wiki/Tree-Structure.
+
 ### FAQ
 Please turn to https://github.com/GTreeSoftware/GTree/wiki/FAQ for more information.
 
