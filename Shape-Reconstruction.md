@@ -11,7 +11,7 @@ Fig.1
 <div align=left>
 
 #### Step 2 
-**Auto build caliber**: Click the "Build_Caliber" button in the red square to get the shape of chosen branch. The result of shape reconstruction can be visualized, which is shown as below(Fig.3).
+**Auto build caliber**: Click the "Build_Caliber" button in the red square to get the shape of the chosen branch. The result of shape reconstruction can be visualized, which is shown below(Fig.3).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Shape%20Reconstruct/2.png" alt="fig 2"/>
@@ -27,7 +27,7 @@ Fig.3
 
 <div align=left>
 
-**Note**: We can directly click the "Build_AllCaliber" button in red square to get completed shape of a activated tree.
+**Note**: We can directly click the "Build_AllCaliber" button in the red square to get the completed shape of an activated tree.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Shape%20Reconstruct/4.png" alt="fig 4"/>
@@ -46,7 +46,7 @@ Fig.5
 
 <div align=left>
 
-**Note**: We can open image and shape data in GTree. Stack path is the shape data(“.cbd” format) path.
+**Note**: We can open a image and shape data in GTree. The stack path is the shape data(“.cbd” format) path.
 
 
 
