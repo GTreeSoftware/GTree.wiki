@@ -3,7 +3,7 @@ GTree provides manual and automatic soma localization functions.
 ### Manually localize soma
 
 #### Step 1
-Right click in Visualization Window and choose “2DView”, which is shown as below (red arrow).
+Right-click in Visualization Window and choose “2DView”, which is shown below (red arrow).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/1.png" alt="fig 1"/>
@@ -13,7 +13,7 @@ Fig.1
 <div align=left>
 
 #### Step 2
-In “2DView”, single click on right mouse button in Visualization Window and choose “Choose soma”, which is shown as below (red arrow).
+In “2DView”, single click the right mouse button in Visualization Window and choose “Choose soma”, which is shown below (red arrow).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/2.png" alt="fig 2"/>
@@ -23,7 +23,7 @@ Fig.2
 <div align=left>
 
 #### Step3
-In "Choose_Soma" mode, scroll the middle mouse button to find soma(red square).Single click on left mouse button to apply soma position, which is shown as below(red dot).
+In "Choose_Soma" mode, scroll the middle mouse button to find soma(red square). Single click on the left mouse button to apply soma position, which is shown below(red dot).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/3.png" alt="fig 3"/>
@@ -44,7 +44,7 @@ Fig.4
 
 
 #### Step 4 
-Click “Choose_Soma” and “2Dview” again to quit “Choose soma” and “2DView” mode. The soma position is shown as below(red arrows).
+Click “Choose_Soma” and “2Dview” again to quit “Choose soma” and “2DView” mode. The soma position is shown below(red arrows).
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/5.png" alt="fig 5"/>
@@ -59,7 +59,7 @@ If there are multiple neurons in the image stack, it will be a difficult task to
 
 #### Step 1
 Choose "Binary Option" in "NeuroGPS" Panel.
-You shall input corresponding values and click the “Preview” button, then you can view the binary result of input image stack in the right visualization window.
+You shall input corresponding values and click the “Preview” button, then you can view the binary result of the input image stack in the right visualization window.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/6.png" alt="fig 6"/>
@@ -97,7 +97,7 @@ Fig.8
 **radius**: Soma with radius under “radius” parameter will be removed. The unit of the radius is μm.
 
 #### Step 4 
-Run "NeuroGPS" and the soma locations are acquired (red arrows shown below). You can further save the soma files (“.pbo”) by choosing "Save Soma" in menu bar.
+Run "NeuroGPS" and the soma locations are acquired (red arrows are shown below). You can further save the soma files (“.pbo”) by choosing "Save Soma" in the menu bar.
 
 <div align=center>
 <img src="https://github.com/tofukuai/GTree-figures/blob/master/Soma%20Localization/9.png" alt="fig 9"/>
@@ -108,6 +108,6 @@ Fig.9
 
 
 #### Note
-It is suggested that the ratio of x-,y- and z-axis resolution of real neuronal image is small. In this case, the anisotropy of cell body is small and it is better for automatic localization method.
+It is suggested that the ratio of x-,y- and z-axis resolution of the real neuronal image is small. In this case, the anisotropy of the cell body is small and it is better for the automatic localization method.
 
 
