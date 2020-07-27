@@ -2,8 +2,8 @@
 GTree software aims to reconstruct neuronal population from image stacks.
 During the reconstruction process, it is required to analyze the image stacks with large
 size and high spatial resolution, which involves heavy computation. Therefore, when
-running GTree software, we recommend high-powered computing platform. Some
-configurations of computing system are listed in the following table.
+running GTree software, we recommend high-performance computing platform. Some
+configurations of the computing systems are listed in the following table.
 <table>
   <tr>
     <td></td>
@@ -40,11 +40,11 @@ The laptop with the above configurations is also suitable for running GTree. If 
  "Microsoft VC++ redistribution 2013 x64" for old GTree while "Microsoft
 VC++ redistribution 2017 x64" for new GTree version should be installed first.
 
-**Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If error still ocurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
+**Microsoft VC++ 2017 x64 redistribution** can be downloaded from https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads. We also provide the corresponding VC++ runtime installer "vcredist_msvc2017_x64.exe" in GTree windows release archive file above 1.0.4 version (i.e. https://github.com/GTreeSoftware/GTree/releases/tag/1.0.4.3). If the error still occurs, install VC++ 2008-2019 together. This package is also important for Windows programs such as 3D game, Autocad, 3Ds-Max, et al.
 
 ### Linux Requirement
 The version of Linux C base runtime library, named GLIBC, should be equal to or higher than 2.23.
 
 ![vs2017](https://github.com/GTreeSoftware/GTree/blob/master/images/vs2017.jpg)
 
-**Note**: Windows 7/8 and old version Linux are lack of official supports. And it is not easy to get old operation systems for testing. Thus we cannot guarantee that GTree runs on old system normally.
+**Note**: Windows 7/8 and the old version Linux lack official supports. And it is not easy to get old operation systems for testing. Thus we cannot guarantee that GTree runs on the old system normally.
